@@ -1,0 +1,22 @@
+{
+  "scope": "Independent all-record structural, classical-assignment and strict-triangle audit; not full enumeration regeneration or geometry verification",
+  "sha256_entries_passed": 20,
+  "cases": {
+    "11": {
+      "retained": 4,
+      "records": 4
+    },
+    "12": {
+      "retained": 144,
+      "records": 158,
+      "triangle_excluded": 14
+    },
+    "13": {
+      "retained": 3732,
+      "records": 4267,
+      "triangle_excluded": 535
+    }
+  },
+  "seconds": 5.823,
+  "all_checks_passed": true
+}

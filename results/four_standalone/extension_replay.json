@@ -1,0 +1,29 @@
+{
+  "complete_root_and_branch_coverage": true,
+  "verified_nodes": 25122,
+  "verified_roots": 14826,
+  "verified_candidates": 1,
+  "candidate_graph6": [
+    "Q{fcw@@CXA@HWISKd@ooj@{?FKG"
+  ],
+  "status_counts": {
+    "expanded": 2547,
+    "cnd": 21604,
+    "isomorphic_duplicate": 902,
+    "theta": 68,
+    "uncolorable_candidate": 1
+  },
+  "root_status_counts": {
+    "expanded": 837,
+    "cnd": 13928,
+    "theta_local": 34,
+    "theta_global": 26,
+    "uncolorable_candidate": 1
+  },
+  "verified_theta_counts": {
+    "local": 42,
+    "global": 26
+  },
+  "trace_sha256": "a49a0834cb5c4357880f4525eb98a3bbadcbdb7ad332cdf04f4a92416b106a01",
+  "catalog_sha256": "2d15714b383f3b528f46473fe6afdfef73d48b29bc4c750a3916ab422d8103f9"
+}

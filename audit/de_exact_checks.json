@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "scope": "Exact algebra and constants expanded in appendix D/E; enumeration not rerun",
+  "template_sha256": "263ec0760cd5516e5653e4667c2a0deb0ba5bd537adc32b6d13f8e5d019ab1fc",
+  "certificates_sha256": "1252acd8687067844a90f98be70daed488a23440814c0b8128ef362a96201eb5",
+  "cross_determinants": [
+    "-3/5",
+    "-3/5",
+    "3/10",
+    "-3/5",
+    "-3/4",
+    "3/8",
+    "-3/4",
+    "3/8",
+    "-3/4",
+    "3/8"
+  ],
+  "metric_scales": [
+    "4/25",
+    "3/25",
+    "3/25",
+    "3/100",
+    "3/25"
+  ],
+  "completion": {
+    "rays": 21,
+    "gram_rank": 6,
+    "orthogonal_pairs": 105,
+    "bases": 7
+  },
+  "certificate_statistics": {
+    "exclusions": 1064,
+    "multipliers": 28164,
+    "maximum_rows": 99,
+    "maximum_multiplier_magnitude": 8
+  }
+}

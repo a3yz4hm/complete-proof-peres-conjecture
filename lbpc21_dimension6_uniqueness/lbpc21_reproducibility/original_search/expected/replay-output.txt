@@ -1,0 +1,7 @@
+Extension totals 69 382 51 115 2
+Extension totals 69 649 4 242 2
+H3 spanning context and all ten H4 context-pair spans verified.
+H5 constraints on |z0|^2, Re(conj(z0) z1), |z1|^2
+Matrix([[1, 0, -21], [0, 1, -3/2]])
+Both slopes give the same 21 rays. Orthogonality graph: L(K7).
+Both degree-at-most-9 candidates contain odd cycles of complementary 3-planes.

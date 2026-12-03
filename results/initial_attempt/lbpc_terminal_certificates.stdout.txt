@@ -1,0 +1,2 @@
+checked 1065 graphs; 1064 exact exclusions; {(2, 'constant'): 1001, (2, 'overlap'): 40, (3, 'constant'): 23}
+verified one surviving graph is L(K7) by a bijection of its rays to all edges of K7

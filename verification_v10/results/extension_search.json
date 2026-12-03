@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "completed_roots": 14826,
+  "input_roots": 14826,
+  "visited": 25122,
+  "unique_states": 24220,
+  "counts": {
+    "expanded": 2547,
+    "cnd": 21604,
+    "isomorphic_duplicate": 902,
+    "theta_local": 42,
+    "theta_global": 26,
+    "uncolorable_candidate": 1
+  },
+  "candidate_graph6": [
+    "Q{fcw@@CXA@HWISKd@ooj@{?FKG"
+  ],
+  "cnd_mode": "both",
+  "theta_enabled": true,
+  "elapsed_seconds": 29.77,
+  "limitation": "CND pruning assumes the full ten-ray classification. Uncolorable candidates need not be geometrically realizable."
+}

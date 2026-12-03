@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "scope": "All 608 shipped rational certificates and verifier input validation; no polynomial or enumeration rerun by this script",
+  "checker_sha256": "ba906caff29bc84e1b475f98c412e7a66e01611b5f0c5fe9b2239a37227cea07",
+  "stored_certificates_accepted": {
+    "12": 16,
+    "13": 592
+  },
+  "stored_term_counts": {
+    "distinct": 3998,
+    "slack": 776,
+    "cut": 1615,
+    "positive": 108
+  },
+  "malformed_controls_rejected": 23,
+  "controls": [
+    {
+      "control": "self_distinct",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "negative_distinct_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "out_of_range_distinct_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "non_integer_distinct_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "boolean_event_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "negative_positive_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "out_of_range_positive_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "positive_wrong_arity",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "distinct_wrong_arity",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "self_slack",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "nonedge_slack",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "marked_edge_slack",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "negative_slack_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "out_of_range_slack_index",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "cut_wrong_dimension",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "cut_invalid_rational",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "invalid_multiplier",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "nonfinite_multiplier",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "zero_multiplier",
+      "rejected": true,
+      "method": "False"
+    },
+    {
+      "control": "negative_multiplier",
+      "rejected": true,
+      "method": "False"
+    },
+    {
+      "control": "unknown_row_tag",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "empty_row_tag",
+      "rejected": true,
+      "method": "ValueError"
+    },
+    {
+      "control": "malformed_term",
+      "rejected": true,
+      "method": "ValueError"
+    }
+  ],
+  "unexpected_programming_errors_propagate": true
+}

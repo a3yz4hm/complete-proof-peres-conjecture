@@ -1,0 +1,214 @@
+{
+  "checks": [
+    {
+      "id": "global_ghz.universe",
+      "status": "pass",
+      "details": {
+        "input_records": 7783105,
+        "screen_records": 7783105,
+        "stream_sha256": "4b3d59444c5335e16091e2e6085316b4db4835a95cf77910f528b8751b40271a"
+      }
+    },
+    {
+      "id": "global_ghz.exact_five",
+      "status": "pass",
+      "details": {
+        "positive_families": 5,
+        "unresolved_families": 0,
+        "matched_five_templates": true
+      }
+    }
+  ],
+  "complete": true,
+  "screening": {
+    "graphs": 7783105,
+    "stable_transversal": 5971776,
+    "context_collision": 882502,
+    "candidate_graphs": 1515,
+    "candidate_families": 1654,
+    "pre_gram_graphs": 928827,
+    "pre_gram_families": 3847215,
+    "gram_rejected_graphs": 927312,
+    "gram_outcomes": {
+      "zero": 650124,
+      "collinear": 606512,
+      "inconsistent": 2091518,
+      "nonpsd": 497407,
+      "pass": 1654,
+      "overflow": 0
+    }
+  },
+  "remaining_exact_classifications": {
+    "affine_psd_dual": 1649,
+    "unique_psd": 5
+  },
+  "positive_matches": [
+    {
+      "graph6": "ICpdQiqZ?",
+      "contexts": [
+        "149",
+        "157",
+        "25A",
+        "268",
+        "36A",
+        "379",
+        "48"
+      ],
+      "matches": [
+        {
+          "template": "H1",
+          "mapping": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "A": "A"
+          }
+        }
+      ]
+    },
+    {
+      "graph6": "ICpdQiq^?",
+      "contexts": [
+        "149",
+        "157",
+        "25A",
+        "268",
+        "36A",
+        "379",
+        "48"
+      ],
+      "matches": [
+        {
+          "template": "H2",
+          "mapping": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "A": "A"
+          }
+        }
+      ]
+    },
+    {
+      "graph6": "ICpdQiq^O",
+      "contexts": [
+        "149",
+        "157",
+        "25A",
+        "268A",
+        "36A",
+        "379",
+        "48A"
+      ],
+      "matches": [
+        {
+          "template": "H3",
+          "mapping": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "A": "A"
+          }
+        }
+      ]
+    },
+    {
+      "graph6": "ICpdQjqNO",
+      "contexts": [
+        "149",
+        "157",
+        "25",
+        "268",
+        "36A",
+        "379",
+        "48A"
+      ],
+      "matches": [
+        {
+          "template": "H4",
+          "mapping": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "A": "A"
+          }
+        }
+      ]
+    },
+    {
+      "graph6": "IUZurzmmo",
+      "contexts": [
+        "1369",
+        "147A",
+        "2468",
+        "2579",
+        "358A"
+      ],
+      "matches": [
+        {
+          "template": "H5",
+          "mapping": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "A": "A"
+          }
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "source_sha256": {
+    "screen_ghz.cpp": "c9034d5eef771a84df1a241ca8dd32f2102c27034b25bde86d58b84f79df6121",
+    "gram_filter.hpp": "7e26b645eabd5b42b7a836307c48357b4b1844e552966223fa103bd110ebb110",
+    "global_ghz.py": "fb3871aa62856488104f495ecc847e31be2450bb070c7ec07a7e50ca20b20f1c",
+    "ghz.py": "bde1027f7443e6a97aac1862406f5b728c81e92257b18c8b5b3a06777f4febdd",
+    "affine_certificate.py": "f89e1e6b7882ca8570de838138deb519bf2c4b4b1e3336d19cbc55fa2277299d"
+  },
+  "input_command": [
+    "/usr/bin/geng",
+    "-c",
+    "-d2",
+    "-D7",
+    "10"
+  ],
+  "generator_stderr": ">A /usr/bin/geng -cd2D7 n=10 e=10-35\n>Z 7783105 graphs generated in 3.61 sec\n",
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "screening_seconds": 181.843,
+  "elapsed_seconds": 316.814,
+  "evidence": {
+    "candidates": "global_ghz_candidates.jsonl",
+    "decisions": "global_ghz_decisions.jsonl.gz"
+  },
+  "scope": "Unrestricted-rank real feasibility implies necessary complex feasibility; surviving templates have separate full Hermitian uniqueness checks."
+}

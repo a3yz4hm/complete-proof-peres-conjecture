@@ -1,0 +1,9 @@
+# Five ten-event Gram witnesses
+
+Run `python3 gram_check.py` here with Python 3 and SymPy. The program reads `templates.json` beside the script, or an alternate JSON supplied on its command line. The reference output is in `report.txt`. The checker raises exceptions on discrepancies even when Python assertions are disabled.
+
+The graph6 strings, selected contexts, event columns A, state coefficient b and positive diagonal D² reproduce the ten-event table and rational factorizations in the v10 manuscript. Vertices occur in the order 123456789A, with A denoting 10. The eleven columns of D[A|b] represent the projected vectors P_i h and the unit proof state h. The exact Gram matrix is [A|b]ᵀD²[A|b]. Its event diagonal entries are strictly positive, and every two-event principal minor is strictly positive. Removing the invertible real diagonal D preserves the span ranks tested at the end.
+
+For each template the checker constructs the affine equations for an arbitrary 11-by-11 Hermitian matrix G. On real symmetric and imaginary skew-symmetric parts separately it imposes zero on every graph edge, G[i,h]=G[i,i], the row-wise context equations sum(i in C)G[j,i]=G[j,h], and G[h,h]=1. A rational solution provided by the coordinates satisfies all equations. Ranks 66 and 55 prove uniqueness over the complex field. For H1 and H2 the zero overlaps beyond the input graph are added and the output permutation is then checked on the full graph, the entire selected context family and the full Gram matrix, including h. The H4 contexts used in the completion obstruction are 157, 149, 379, 36A and 48A. The checker verifies all ten pairwise-union ranks, the designated H3 context 268A, and all ten unions among H5's five contexts.
+
+These witnesses certify the five listed survivors and their labels. Exhaustiveness of the ten-event graph and context-family classification is a separate assertion.

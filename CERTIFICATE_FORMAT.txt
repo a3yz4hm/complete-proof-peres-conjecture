@@ -1,0 +1,93 @@
+EXACT CERTIFICATE CHECKS — appendix release 2026-12-03
+
+Integers and rationals are exact. Rational strings such as "-3/7" are parsed
+symbolically. No floating-point residual is an acceptance criterion. Graph6
+uses vertices 0..n-1; each producer documents any manuscript-label map.
+
+1. GHZ projected-event Gram certificates
+---------------------------------------
+verification_v10/data/ghz_templates.json and the LBPC package's
+gram_witnesses/templates.json store A, b and positive rational D_squared.
+Form G=[A b]^T diag(D_squared)[A b]. Check G_hh=1, G_ih=G_ii>0,
+edge zeros, context-vector sums equal h, exact rank and noncollinearity.
+Hermitian uniqueness solves both real-symmetric and imaginary-skew systems;
+a real solution alone does not establish complex uniqueness. The affine
+follow-up records in results/global_ghz_decisions.jsonl.gz provide exact
+decisions, including PSD separators. Reconstruct their affine systems from
+the graph and selected contexts, then verify Z>=0, Tr(ZG0)<0 and
+Tr(ZBk)=0 for every affine direction Bk. Negative quadratic witnesses and
+forced-zero or noninjective events have separate exact acceptance rules.
+Use code/replay_global_ghz.py to perform the checks, rather than accepting
+the stored decision tag. Full input-universe screening is a separate task.
+
+2. Weighted-theta and extension transcript
+-----------------------------------------
+verification_v10/results/extension_trace.jsonl binds each node to its graph6,
+root index, parent and added edge. Every expanded node declares its full set
+of admissible blocking edges; each edge must have a child. Duplicate records
+include an exact isomorphism witness. CND and theta stopping conditions are
+recomputed from the recorded node. Theta certificates have rational data;
+code/theta.py checks the PSD congruence and bound for the actual node and
+weights. A certificate for another graph or weight vector cannot be reused.
+Replay also checks all roots against the catalog and the uncolorability of
+the unique candidate. It does not by itself prove catalog exhaustiveness.
+
+3. LBPC21 integer projector-moment identities
+---------------------------------------------
+The gzip JSON checks/moment_witnesses/certificates.json.gz has version 1
+and one record per terminal graph, stored as 21 symmetric adjacency masks.
+Each exclusion record has terms=[mask, fixed_index[, fixed_index], coefficient].
+mask selects six vertices forming a context; coefficient is a nonzero integer.
+The verifier checks the six-clique directly. It expands
+  sum_(b in C) Re Tr(P_i [P_j] P_b) - Re Tr(P_i [P_j]) = 0
+with the supplied integer multiplier. Rank-one idempotence reduces repeated
+indices; an orthogonality edge makes the corresponding monomial zero.
+A valid exclusion reduces to a nonzero constant equal to zero, or fixes a
+distinct-ray overlap p_ij to a value outside 0<=p_ij<1. The sole surviving
+record instead contains all 21 distinct edge labels of K7 and verifies that
+ray adjacency holds exactly when those labels meet. The checker verifies
+coverage and uniqueness of all 1,065 terminal records.
+
+4. Three-dimensional GHZ3 and KS certificates
+-------------------------------------------
+The maintained g3_lower_bound_14/g3/verify.py checks the supplied GHZ3 lists.
+It applies exact polynomial sign/collision exclusions, rational Gram
+inequality certificates, and one unique Hermitian rank-four exclusion.
+The polynomial construction chooses a real coordinate frame and state
+h=(a,b,1), a,b>0, and only propagates rays forced by known real rays and
+marked pairs; arbitrary unknown complex rays are not assumed real.
+
+For the rational certificates, certificates.py expands a nonnegative
+rational combination of necessary inequalities: cut(v) is the squared norm
+of a rational linear combination; positive(i) is a strictly positive event
+probability; distinct(i,j) is a strictly positive squared distance for two
+different projected events; slack(i,j) is the strictly positive probability
+slack on an unmarked orthogonal pair. All free coefficients must cancel, and
+the resulting constant must be negative, or zero with a strictly positive
+term. The maintained checker validates tag arity, distinct vertex indices,
+index ranges and the required graph/pair conditions. The original ZIP is
+retained for provenance; SHA256SUMS.original and PATCH_NOTES.md record the
+small checker input-domain correction. The valid stored certificate data
+are unchanged. See docs/GHZ3_VERIFICATION.md for counts and actual replay.
+
+Earlier KS3 selected certificate:
+
+The supplied legacy survivor is graph6 plus an adjacency-mask record.
+Reconstruct its triangles, delete closed neighborhood of vertex 17 and
+subtract the five inherited-pair equations from the four retained-triangle
+equations. This gives 2*p_11=-1. The new local checker independently tests
+all 2^17 assignments and reconstructs this identity from survivor.g6.
+
+For the current v12 order-23/order-24 three-dimensional exclusions, the
+manuscript specifies these exact relations for unit rank-one projectors:
+  p_ij=Tr(P_i P_j), t_ijk=Re Tr(P_i P_j P_k),
+  sum_(k in C) t_ijk=p_ij,
+  1-p_ab-p_ac-p_bc+2*t_abc=0 for three neighbors of a common ray,
+  1-p_ab-p_ac-p_bc+2*t_abc>=0 for arbitrary three rays,
+  0<=p_ij<1 for distinct rays, and orthogonality-edge zero relations.
+The large archive containing the full rational combination lists, SAT
+clause/proof files, geometric side conditions and orbit coverage records for
+the m3>=25 searches is distributed separately because of its size and is
+available from the authors on request. This document summarizes the
+mathematical acceptance requirements; it does not embed that machine-readable
+archive. The current release did not replay the full m3>=25 computation.

@@ -1,0 +1,18 @@
+{
+  "source": "mmphys_peres_complex_full_manuscript_v10.tex equations ceg-coordinates-left/right, ceg-extra-edges, factor-h4; Table ghz-templates",
+  "labels": "All numeric labels are 1-based; A=10, B=11.",
+  "coordinate_rows": [
+    [1,0,0,0,0,1,1,1,1,0,0,1,1,1,-1,1,1,0],
+    [0,0,0,1,1,1,-1,0,1,1,0,1,-1,1,1,0,0,1],
+    [0,1,1,1,-1,-1,0,0,1,0,0,1,1,-1,1,-1,1,0],
+    [0,-1,1,0,0,-1,0,1,-1,0,1,1,-1,1,1,0,0,-1]
+  ],
+  "expected_extra_edges": [[1,18],[2,15],[3,13],[4,14],[5,12],[6,17],[7,11],[8,10],[9,16]],
+  "cnd_vertex": 11,
+  "h4": {
+    "graph6": "ICpdQjqNO",
+    "coordinate_rows_up_to_common_scale": [[2,2,2,0,0,-1,0,1,0,1],[0,2,0,2,0,1,2,-1,0,1],[0,0,2,2,2,1,0,1,0,-1],[0,0,0,0,2,1,0,1,2,1]],
+    "contexts": [[2,5],[1,5,7],[2,6,8],[1,4,9],[3,7,9],[3,6,10],[4,8,10]]
+  },
+  "search_table": {"catalog":14826,"root_cnd":13802,"root_global_theta":26,"root_local_theta":42,"branch_roots":956,"visited":34514,"internal":5327,"leaves":29187,"leaf_cnd":27043,"leaf_isomorphic":1493,"leaf_labeled":514,"leaf_degree_or_k5":0,"leaf_global_theta":26,"leaf_local_theta":105,"leaf_unblockable":5,"leaf_ks":1}
+}

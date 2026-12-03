@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "id": "census.degree_at_most_6",
+      "status": "pass",
+      "details": {
+        "observed": 3808699,
+        "claimed": 3808699
+      }
+    },
+    {
+      "id": "census.degree_exactly_7",
+      "status": "pass",
+      "details": {
+        "observed": 3974406,
+        "claimed": 3974406
+      }
+    }
+  ],
+  "streams": {
+    "6": {
+      "command": [
+        "/usr/bin/geng",
+        "-c",
+        "-d2",
+        "-D6",
+        "10"
+      ],
+      "count": 3808699,
+      "stream_sha256": "5165e0eb05c22eda0e80aef23715f3707b4432afa4e197b6d422066339c67093",
+      "elapsed_seconds": 1.379,
+      "stderr": ">A /usr/bin/geng -cd2D6 n=10 e=10-30\n>Z 3808699 graphs generated in 1.38 sec\n",
+      "archive": null
+    },
+    "7": {
+      "command": [
+        "/usr/bin/geng",
+        "-c",
+        "-d2",
+        "-D7",
+        "10"
+      ],
+      "count": 7783105,
+      "stream_sha256": "4b3d59444c5335e16091e2e6085316b4db4835a95cf77910f528b8751b40271a",
+      "elapsed_seconds": 2.284,
+      "stderr": ">A /usr/bin/geng -cd2D7 n=10 e=10-35\n>Z 7783105 graphs generated in 2.28 sec\n",
+      "archive": null
+    }
+  },
+  "executable_sha256": "4ff9853e556a0d49ef1127d3348d339c0716f44d9ef97744f37a82ae9736f2de",
+  "limitation": "No GHZ feasibility or completeness conclusion follows from these counts alone."
+}

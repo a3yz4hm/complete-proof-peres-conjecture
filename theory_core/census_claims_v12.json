@@ -1,0 +1,68 @@
+{
+  "provenance": {
+    "source": "mmphys_peres_complex_full_manuscript_v12.tex",
+    "sha256": "199dfa2943f1d81661d6bdcf2536ac95f4e0c8b0d29956ee987cce5643754b1f",
+    "source_lines": "814-906"
+  },
+  "status": "KS3 COUNTS TRANSCRIBED FROM V12; GHZ3 COUNTS REPRODUCED IN THIS RELEASE",
+  "ghz3": {
+    "candidate_counts": {
+      "11": 4,
+      "12": 144,
+      "13": 3732
+    },
+    "asserted_conclusion": "g3>=14",
+    "package": "../g3_lower_bound_14/",
+    "release_replay": "Both candidate catalogues regenerated and compared as complete colored marked-graph multisets; all larger-list exact exclusions checked",
+    "original_candidate_counts": {
+      "11": 4,
+      "12": 158,
+      "13": 4267
+    },
+    "maintained_checker_note": "Explicit certificate-tag domain validation added; supplied certificate data and enumeration algorithms unchanged"
+  },
+  "ks3_through23": {
+    "residue_classes": 3082,
+    "residual_inputs": 18865927082,
+    "uncolorable_visits": 5031665,
+    "isomorphism_classes": 2746014,
+    "ordinary_subgraph_exclusions": 2745923,
+    "terminal_identities": 91
+  },
+  "ks3_order24_low_degree": {
+    "skeletons": 7093,
+    "degree5_universally_valid_colorings": 10,
+    "degree5_direct_SAT": 7046,
+    "degree5_whole_skeleton_certificates": 35,
+    "degree5_exceptional_skeletons": 2,
+    "degree5_exceptional_branches": 8,
+    "degree5_total_SAT_files": 7089,
+    "degree4_colorings": 6548,
+    "degree4_SAT_files": 543,
+    "degree4_exceptional_cases": 2
+  },
+  "ks3_order24_high_degree": {
+    "degree_range": [
+      6,
+      11
+    ],
+    "residue_classes": 4675,
+    "residual_inputs": 6445904523,
+    "uncolorable_visits": 191149317,
+    "forbidden_pattern_exclusions": 191146002,
+    "remaining_visits": 3315,
+    "remaining_isomorphism_classes": 1996
+  },
+  "available_selected_certificate": "../legacy_ks3_independent_review/reference/survivor.g6; selected local exclusion from the complete earlier m3>=19 package retained at ../ks3-independent-review.zip",
+  "separately_distributed_m3_archive": {
+    "availability": "Available from the authors on request; not included in this repository because of its size",
+    "contents": [
+      "current complete search outputs",
+      "current exact terminal certificates",
+      "all degree4/degree5 SAT proof files",
+      "symmetry orbit and geometric-clause validation records"
+    ],
+    "release_replay": "Full m3>=25 enumeration not rerun in this release"
+  },
+  "ghz3_archive_distribution": "Complete package included; original ZIP retained and maintained checked ZIP provided"
+}

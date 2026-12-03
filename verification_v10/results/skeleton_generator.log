@@ -1,0 +1,35 @@
+processed=1000 accepted=4777 attempts=2226276 unique_checked=12039 seconds=2.71689
+processed=2000 accepted=8615 attempts=5236156 unique_checked=30321 seconds=5.20491
+processed=3000 accepted=10797 attempts=8135156 unique_checked=44943 seconds=6.96883
+processed=4000 accepted=12650 attempts=10710205 unique_checked=56347 seconds=8.60369
+processed=5000 accepted=13842 attempts=13762205 unique_checked=71560 seconds=10.2682
+processed=6000 accepted=15390 attempts=16814205 unique_checked=91083 seconds=11.9278
+processed=7000 accepted=16192 attempts=19866205 unique_checked=104702 seconds=13.2971
+processed=8000 accepted=16880 attempts=22837005 unique_checked=120025 seconds=14.6596
+processed=9000 accepted=17639 attempts=25889005 unique_checked=134469 seconds=16.2166
+processed=10000 accepted=18027 attempts=28911885 unique_checked=147373 seconds=17.479
+processed=11000 accepted=18283 attempts=31798685 unique_checked=156779 seconds=18.5154
+processed=12000 accepted=19322 attempts=34746919 unique_checked=168678 seconds=20.4387
+processed=13000 accepted=19681 attempts=37797919 unique_checked=176348 seconds=21.7008
+processed=14000 accepted=19929 attempts=40848919 unique_checked=187028 seconds=22.8186
+processed=15000 accepted=20097 attempts=43899919 unique_checked=198805 seconds=23.8894
+processed=16000 accepted=20221 attempts=46950919 unique_checked=208262 seconds=24.9199
+processed=17000 accepted=20357 attempts=49941439 unique_checked=217101 seconds=25.7591
+processed=18000 accepted=20432 attempts=52992439 unique_checked=225976 seconds=26.457
+processed=19000 accepted=20812 attempts=55989319 unique_checked=231532 seconds=27.5988
+processed=20000 accepted=20928 attempts=59039319 unique_checked=235212 seconds=28.2926
+processed=21000 accepted=21055 attempts=62052966 unique_checked=237113 seconds=28.8989
+{
+  "complete": true,
+  "max_order": 18,
+  "accepted": 21057,
+  "processed": 21058,
+  "frontier": 0,
+  "attempts": 62228060,
+  "cheap_reject": 60108260,
+  "isomorphic_duplicate": 1882672,
+  "obstruction_reject": 216071,
+  "elapsed_seconds": 28.9136,
+  "counts_by_order": {"4":1,"5":0,"6":1,"7":1,"8":5,"9":2,"10":13,"11":9,"12":54,"13":52,"14":230,"15":403,"16":1610,"17":3850,"18":14826},
+  "max_order_counts_by_degree": {"0":0,"1":0,"2":0,"3":0,"4":0,"5":16,"6":882,"7":13928}
+}

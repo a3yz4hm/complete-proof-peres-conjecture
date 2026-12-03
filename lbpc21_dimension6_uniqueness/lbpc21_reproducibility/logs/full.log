@@ -1,0 +1,127 @@
+checked 1065 graphs; 1064 exact exclusions; {(2, 'constant'): 1001, (2, 'overlap'): 40, (3, 'constant'): 23}
+verified one surviving graph is L(K7) by a bijection of its rays to all edges of K7
+All six positive-edge certificates and their uncolorability checks passed.
+H1 real=66 imaginary=55 rank=4 extra_zeros=['4A', '78']
+H2 real=66 imaginary=55 rank=4 extra_zeros=['78']
+H3 real=66 imaginary=55 rank=4 extra_zeros=[]
+H4 real=66 imaginary=55 rank=4 extra_zeros=[]
+H5 real=66 imaginary=55 rank=6 extra_zeros=[]
+H1 -> H4: 123456789A -> 183546927A
+  149 -> 157
+  157 -> 149
+  25A -> 48A
+  268 -> 268
+  36A -> 36A
+  379 -> 379
+  48 -> 25
+H2 -> H4: 123456789A -> 183546927A
+  149 -> 157
+  157 -> 149
+  25A -> 48A
+  268 -> 268
+  36A -> 36A
+  379 -> 379
+  48 -> 25
+H3: 1 spanning tests, rank 4
+H4: 10 spanning tests, rank 4
+H5: 10 spanning tests, rank 6
+All five labeled Hermitian systems and their span/closure witnesses passed.
+H3 spanning context and all ten H4 context-pair spans verified.
+H5 constraints on |z0|^2, Re(conj(z0) z1), |z1|^2
+Matrix([[1, 0, -21], [0, 1, -3/2]])
+Both slopes give the same 21 rays. Orthogonality graph: L(K7).
+Both degree-at-most-9 candidates contain odd cycles of complementary 3-planes.
+All 21 coordinate rows reproduced from H5.
+21 distinct rays; 210 pairs checked; 105 orthogonal pairs.
+B1: 12 13 14 15 16 17
+B2: 12 23 24 25 26 27
+B3: 13 23 34 35 36 37
+B4: 14 24 34 45 46 47
+B5: 15 25 35 45 56 57
+B6: 16 26 36 46 56 67
+B7: 17 27 37 47 57 67
+Every ray is in two of seven full bases: parity excludes a KS assignment.
+Built bundled nauty 2.9.3.
+3 1 0 0
+4 3 0 0
+5 11 1 0
+6 61 3 0
+7 507 32 0
+8 7442 593 3
+9 197772 23215 134
+10 7783105 1811329 31685
+0 10
+1 1
+10 1
+2 3
+3 13
+4 23
+5 28
+6 29
+7 22
+8 10
+9 4
+inconsistent 26729
+norm 4949
+all: OK
+survivors: OK
+ICpdQiqZ? contexts=[81, 136, 162, 265, 324, 530, 548], rank=4, additional edges=[(3, 9), (6, 7)]
+ICpdQiq^? contexts=[81, 136, 162, 265, 324, 530, 548], rank=4, additional edges=[(6, 7)]
+ICpdQiq^O contexts=[81, 265, 324, 530, 548, 648, 674], rank=4, additional edges=[]
+ICpdQjqNO contexts=[18, 81, 162, 265, 324, 548, 648], rank=4, additional edges=[]
+IUZurzmmo contexts=[170, 293, 338, 585, 660], rank=6, additional edges=[]
+9 dual 1
+10 dual 133
+10 nonPSD 5
+10 realized 5
+All free families excluded by exact positive-definite certificates.
+Five constraint pairs realized; three faithful pairs.
+All six positive-edge certificates and their uncolorability checks passed.
+canonical n= 6 roots=  1 calls=    1 candidates=0
+canonical n= 7 roots=  0 calls=    0 candidates=0
+canonical n= 8 roots=  1 calls=    1 candidates=0
+canonical n= 9 roots=  1 calls=    1 candidates=0
+canonical n=10 roots=  5 calls=    5 candidates=0
+canonical n=11 roots=  0 calls=    0 candidates=0
+canonical n=12 roots= 10 calls=   16 candidates=0
+canonical n=13 roots=  3 calls=    3 candidates=0
+canonical n=14 roots= 18 calls=   28 candidates=1
+canonical n=15 roots=  8 calls=   17 candidates=1
+canonical n=16 roots= 37 calls=  150 candidates=2
+canonical n=17 roots= 11 calls=   16 candidates=0
+canonical n=18 roots= 74 calls=  613 candidates=0
+canonical n=19 roots= 28 calls=   45 candidates=0
+canonical n=20 roots=148 calls= 1413 candidates=2
+labeled   n= 6 roots=  1 calls=    1 candidates=0
+labeled   n= 7 roots=  0 calls=    0 candidates=0
+labeled   n= 8 roots=  1 calls=    1 candidates=0
+labeled   n= 9 roots=  1 calls=    1 candidates=0
+labeled   n=10 roots=  5 calls=    5 candidates=0
+labeled   n=11 roots=  0 calls=    0 candidates=0
+labeled   n=12 roots= 10 calls=   16 candidates=0
+labeled   n=13 roots=  3 calls=    3 candidates=0
+labeled   n=14 roots= 18 calls=   28 candidates=1
+labeled   n=15 roots=  8 calls=   17 candidates=1
+labeled   n=16 roots= 37 calls=  232 candidates=2
+labeled   n=17 roots= 11 calls=   16 candidates=0
+labeled   n=18 roots= 74 calls= 6480 candidates=0
+labeled   n=19 roots= 28 calls=   45 candidates=0
+labeled   n=20 roots=148 calls=19169 candidates=2
+Both searches cover every order 6 through 20; all emitted graphs have certificates.
+Extension totals 69 382 51 115 2
+Extension totals 69 649 4 242 2
+H3 spanning context and all ten H4 context-pair spans verified.
+H5 constraints on |z0|^2, Re(conj(z0) z1), |z1|^2
+Matrix([[1, 0, -21], [0, 1, -3/2]])
+Both slopes give the same 21 rays. Orthogonality graph: L(K7).
+Both degree-at-most-9 candidates contain odd cycles of complementary 3-planes.
+Verified T(7) parameters (21,10,5,4), 105 edges, seven bases, two basis incidences per ray; vertex-critical KS.
+Independent 69-root extension replay: {'nodes': 250, 'terminal': 2, 'unblockable': 103}
+pending 0
+Extension totals 57966 734260 129679 182815 1065
+terminal 1062: h=1 H5=17,13,18,14,20,12,19,15,16,21 graph6=IUZurzmmo
+pair-inconsistent 1001
+invalid-overlap 40
+triple-inconsistent 23
+line-graph 1
+Full replay passed: source census, every terminal, and global unitary rigidity.

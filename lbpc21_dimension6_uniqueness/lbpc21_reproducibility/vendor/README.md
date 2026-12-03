@@ -1,0 +1,3 @@
+The nauty 2.9.3 source tarball is the exact copy from the project's appendix archive. Its full notices are in the tarball and its accompanying COPYRIGHT file. The replay builds the static library and geng locally.
+
+sympy_mpmath_sources.zip contains the Python trees and distribution metadata of SymPy 1.14.0 and mpmath 1.3.0 from the audited runtime. Their licenses and notices are preserved in their respective distribution metadata. The replay extracts these sources into temporary storage. Python 3.10+ is still required. The archive is a source snapshot, not an upstream wheel. No network downloads or floating-point solvers are needed for verification.

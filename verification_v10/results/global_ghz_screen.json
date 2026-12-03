@@ -1,0 +1,1 @@
+{"graphs":7783105,"stable_transversal":5971776,"context_collision":882502,"candidate_graphs":1515,"candidate_families":1654,"pre_gram_graphs":928827,"pre_gram_families":3847215,"gram_rejected_graphs":927312,"gram_outcomes":{"zero":650124,"collinear":606512,"inconsistent":2091518,"nonpsd":497407,"pass":1654,"overflow":0}}

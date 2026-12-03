@@ -1,0 +1,16 @@
+n	roots	canonical_calls	canonical_duplicates	canonical_unblockable	uncolorable	labeled_calls	labeled_duplicates	labeled_unblockable
+6	1	1	0	1	0	1	0	1
+7	0	0	0	0	0	0	0	0
+8	1	1	0	1	0	1	0	1
+9	1	1	0	1	0	1	0	1
+10	5	5	0	5	0	5	0	5
+11	0	0	0	0	0	0	0	0
+12	10	16	0	10	0	16	0	10
+13	3	3	0	3	0	3	0	3
+14	18	28	0	17	1	28	0	17
+15	8	17	0	7	1	17	0	7
+16	37	150	25	45	2	232	13	78
+17	11	16	0	11	0	16	0	11
+18	74	613	92	130	0	6480	123	1219
+19	28	45	0	28	0	45	0	28
+20	148	1413	298	286	2	19169	612	5345

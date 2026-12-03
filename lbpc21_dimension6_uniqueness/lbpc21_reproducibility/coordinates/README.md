@@ -1,0 +1,9 @@
+# Standard complex coordinates for the 21-ray set
+
+Each row of `rays.txt` consists of its two-digit ray label followed by its six unnormalized coordinates in the **standard** Hermitian inner product on C⁶. Write w = (−1+i√3)/2 and W = w² = conjugate(w). All entries are zero or units of the Eisenstein integers. Dividing a row by the square root of its number of nonzero entries normalizes it.
+
+The seven complete bases are numbered 1 through 7. The ray labeled ij lies in precisely bases i and j. For example, basis 1 is 12, 13, 14, 15, 16, 17. Rays are orthogonal exactly when their labels share a digit. Assigning exactly one 1 to each of seven bases would sum to seven, while each selected ray contributes two. This proves KS uncolorability.
+
+Run `python3 check.py` in any Python 3 environment. It performs exact arithmetic on integer pairs A+B*w, verifies positive norms, distinctness, all pairwise orthogonalities and all six-element bases, and checks the parity incidence count. `report.txt` contains its output.
+
+These coordinates are derived directly from the manuscript's H5 factorization and two complementary slopes. To repeat that derivation, install SymPy and run `python3 derive.py` with the sibling `gram_witnesses/templates.json` present. Initially the basis labels 1 and 2 denote the two bases through h; labels 3–7 denote the completions of 2468, 1369, 2579, 147A and 358A, in that order. The first five axes in this table are the rays 13–17, and the sixth is h=12. The derivation rescales the six chosen basis vectors to a common metric length, changes to that orthogonal basis, then fixes phases on axes and vectors. The standalone coordinate checker verifies existence and the parity obstruction. Uniqueness among all six-dimensional 21-ray KS sets uses the separate reduction and rigidity proof.

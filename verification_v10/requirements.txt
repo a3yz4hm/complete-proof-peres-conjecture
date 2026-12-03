@@ -1,0 +1,4 @@
+# Tested under Python 3.14.10; NetworkX requires Python >=3.12, !=3.14.1.
+sympy==1.14.0
+networkx==3.7
+mpmath==1.4.1

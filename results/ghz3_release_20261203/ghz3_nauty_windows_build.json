@@ -1,0 +1,23 @@
+{
+  "bundled_implementation_sources_equal_prior_configured_nauty_2_9_3": [
+    "geng.c",
+    "labelg.c",
+    "gtools.c",
+    "gtnauty.c",
+    "nauty.c",
+    "nautil.c",
+    "nausparse.c",
+    "naugraph.c",
+    "schreier.c",
+    "naurng.c",
+    "nautinv.c",
+    "naututil.c",
+    "traces.c"
+  ],
+  "windows_configuration_header_sha256": "9fae8bf097b6c48a7ad79b80fae17fc81cd7bad4395d2d34be857cf449610c22",
+  "note": "MSYS configure was unavailable in sandbox; reuse Windows configuration header with identical nauty implementation sources and compile natively.",
+  "additional_platform_headers": {
+    "gtools.h": "d6c5ed0a0e145b52dd03c15957bf1c6ca0c8147838707e88c5c872953a4bc0ed",
+    "naututil.h": "e6317b6c0797ef9b5005197f020d2a4ab85a0f27b1d608eeb1ad7ad756b40bf0"
+  }
+}

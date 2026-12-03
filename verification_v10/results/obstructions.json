@@ -1,0 +1,2417 @@
+{
+  "module": "obstructions",
+  "checks": [
+    {
+      "id": "O5_1_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5
+        },
+        "literal_label_match": true
+      }
+    },
+    {
+      "id": "O5_1_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 2,
+        "order": 5,
+        "edges": 8,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O7_1_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "2": 1,
+          "4": 3,
+          "6": 5,
+          "3": 2,
+          "5": 4,
+          "1": 6,
+          "7": 7
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O7_1_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 5,
+        "order": 7,
+        "edges": 12,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O7_2_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "6": 1,
+          "3": 2,
+          "2": 3,
+          "5": 4,
+          "1": 5,
+          "7": 6,
+          "4": 7
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O7_2_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 5,
+        "order": 7,
+        "edges": 12,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_1_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "6": 6,
+          "2": 2,
+          "3": 3,
+          "5": 5,
+          "4": 4,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": true
+      }
+    },
+    {
+      "id": "O8_1_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_2_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "5": 5,
+          "2": 2,
+          "4": 4,
+          "6": 6,
+          "3": 3,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": true
+      }
+    },
+    {
+      "id": "O8_2_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 8,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_3_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "5": 5,
+          "2": 4,
+          "7": 7,
+          "3": 2,
+          "4": 3,
+          "6": 6,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_3_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_4_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "3": 1,
+          "6": 5,
+          "4": 2,
+          "5": 6,
+          "1": 3,
+          "2": 4,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_4_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_5_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "6": 1,
+          "1": 2,
+          "5": 3,
+          "3": 4,
+          "4": 5,
+          "2": 6,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_5_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 10,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_6_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "2": 1,
+          "5": 4,
+          "1": 5,
+          "6": 6,
+          "3": 2,
+          "4": 3,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_6_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 11,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_7_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "3": 1,
+          "7": 5,
+          "4": 2,
+          "1": 3,
+          "2": 4,
+          "5": 6,
+          "6": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_7_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 8,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_8_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "4": 1,
+          "6": 4,
+          "5": 6,
+          "2": 2,
+          "3": 3,
+          "7": 5,
+          "1": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_8_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_9_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "5": 1,
+          "3": 2,
+          "1": 3,
+          "6": 4,
+          "4": 5,
+          "2": 6,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_9_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 6,
+        "order": 8,
+        "edges": 15,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_10_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "3": 1,
+          "6": 2,
+          "5": 4,
+          "7": 3,
+          "1": 5,
+          "4": 6,
+          "2": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_10_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 12,
+        "order": 8,
+        "edges": 15,
+        "minimum_degree": 3
+      }
+    }
+  ],
+  "certificates": {
+    "O5_1": {
+      "graph6": "Dr{",
+      "proof_label_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      },
+      "literal_label_match": true,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            4
+          ],
+          "rays": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 0,
+          "vertex": 5,
+          "basis": [
+            2,
+            3
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O7_1": {
+      "graph6": "FQo~g",
+      "proof_label_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "2": 1,
+        "4": 3,
+        "6": 5,
+        "3": 2,
+        "5": 4,
+        "1": 6,
+        "7": 7
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 4
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            3
+          ],
+          "rays": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            4,
+            6
+          ],
+          "target": 5
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 7,
+          "basis": [
+            4,
+            5
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O7_2": {
+      "graph6": "Fqdhw",
+      "proof_label_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "6": 1,
+        "3": 2,
+        "2": 3,
+        "5": 4,
+        "1": 5,
+        "7": 6,
+        "4": 7
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 4
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            3
+          ],
+          "rays": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            4,
+            6
+          ],
+          "target": 5
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 4,
+          "basis": [
+            5,
+            7
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_1": {
+      "graph6": "G?Nefs",
+      "proof_label_edges": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "1": 1,
+        "6": 6,
+        "2": 2,
+        "3": 3,
+        "5": 5,
+        "4": 4,
+        "7": 7,
+        "8": 8
+      },
+      "literal_label_match": true,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            6,
+            8
+          ],
+          "target": 7
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 4,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 6
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 1,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 8,
+          "basis": [
+            5,
+            7
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_2": {
+      "graph6": "G?svNg",
+      "proof_label_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "1": 1,
+        "5": 5,
+        "2": 2,
+        "4": 4,
+        "6": 6,
+        "3": 3,
+        "7": 7,
+        "8": 8
+      },
+      "literal_label_match": true,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 4,
+          "basis": [
+            5,
+            8
+          ],
+          "target": 7
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 6,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 1,
+          "basis": [
+            5,
+            7
+          ],
+          "target": 6
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            5,
+            7
+          ],
+          "target": 6
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 6,
+          "basis": [
+            5,
+            7
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_3": {
+      "graph6": "G?dffw",
+      "proof_label_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "1": 1,
+        "5": 5,
+        "2": 4,
+        "7": 7,
+        "3": 2,
+        "4": 3,
+        "6": 6,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 4,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 1,
+          "basis": [
+            5,
+            7
+          ],
+          "target": 6
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            5,
+            7
+          ],
+          "target": 6
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 8,
+          "basis": [
+            5,
+            6
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_4": {
+      "graph6": "G?o~fg",
+      "proof_label_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "3": 1,
+        "6": 5,
+        "4": 2,
+        "5": 6,
+        "1": 3,
+        "2": 4,
+        "7": 7,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 4,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 1,
+          "basis": [
+            5,
+            7
+          ],
+          "target": 6
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            5,
+            7
+          ],
+          "target": 6
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 5,
+          "basis": [
+            6,
+            8
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_5": {
+      "graph6": "Gk_ax{",
+      "proof_label_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "6": 1,
+        "1": 2,
+        "5": 3,
+        "3": 4,
+        "4": 5,
+        "2": 6,
+        "7": 7,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            7
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            3
+          ],
+          "rays": [
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            2,
+            3
+          ],
+          "rays": [
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 3,
+          "vertex": 1,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 8
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 3,
+          "vertex": 2,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 6
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 4,
+          "vertex": 3,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 4,
+          "vertex": 4,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 4,
+          "vertex": 8,
+          "basis": [
+            5,
+            7
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_6": {
+      "graph6": "GCDnVg",
+      "proof_label_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "2": 1,
+        "5": 4,
+        "1": 5,
+        "6": 6,
+        "3": 2,
+        "4": 3,
+        "7": 7,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            7
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            3
+          ],
+          "rays": [
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            8
+          ],
+          "rays": [
+            5,
+            6
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            2,
+            3
+          ],
+          "rays": [
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 4,
+          "vertex": 1,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 8
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 4,
+          "vertex": 2,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 6
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 5,
+          "vertex": 3,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 5,
+          "vertex": 4,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 5,
+          "vertex": 8,
+          "basis": [
+            5,
+            6
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_7": {
+      "graph6": "G?}reK",
+      "proof_label_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "3": 1,
+        "7": 5,
+        "4": 2,
+        "1": 3,
+        "2": 4,
+        "5": 6,
+        "6": 7,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            5,
+            7
+          ],
+          "target": 6
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 4,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 8,
+          "basis": [
+            5,
+            6
+          ],
+          "target": 7
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 1,
+          "basis": [
+            5,
+            6
+          ],
+          "target": 8
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            5,
+            6
+          ],
+          "target": 8
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 8,
+          "basis": [
+            5,
+            6
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_8": {
+      "graph6": "GCXsvK",
+      "proof_label_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "4": 1,
+        "6": 4,
+        "5": 6,
+        "2": 2,
+        "3": 3,
+        "7": 5,
+        "1": 7,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            4
+          ],
+          "rays": [
+            6,
+            8
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            2,
+            3
+          ],
+          "rays": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 2,
+          "vertex": 1,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            6
+          ],
+          "rays": [
+            4,
+            5
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            4,
+            5
+          ],
+          "rays": [
+            1,
+            6,
+            8
+          ]
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 4,
+          "vertex": 1,
+          "basis": [
+            6,
+            8
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    },
+    "O8_9": {
+      "graph6": "GqG]X{",
+      "proof_label_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "5": 1,
+        "3": 2,
+        "1": 3,
+        "6": 4,
+        "4": 5,
+        "2": 6,
+        "7": 7,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            4,
+            8
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            7
+          ],
+          "rays": [
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 1,
+          "vertex": 2,
+          "basis": [
+            4,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            2,
+            3
+          ],
+          "rays": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 2,
+          "vertex": 8,
+          "basis": [
+            6,
+            7
+          ],
+          "target": 5
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 1,
+          "vertex": 8,
+          "basis": [
+            4,
+            5
+          ]
+        }
+      ],
+      "symbolic_support_proof": {
+        "rule": "orthonormal_basis_support",
+        "basis": [
+          2,
+          4,
+          7,
+          8
+        ],
+        "required_edges": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "supports": {
+          "1": [
+            2,
+            7
+          ],
+          "6": [
+            4,
+            7
+          ],
+          "3": [
+            2,
+            8
+          ],
+          "5": [
+            4,
+            8
+          ]
+        },
+        "symbolic_coordinate_reduction_verified": true,
+        "complex_inner_product": "s*conjugate(q)",
+        "nonzero_reason": "q and s are nonzero by injectivity; conjugation preserves nonzero; C is a field.",
+        "contradictory_edge": [
+          3,
+          5
+        ]
+      }
+    },
+    "O8_10": {
+      "graph6": "GdLJK{",
+      "proof_label_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "proof_to_graph6_1based": {
+        "3": 1,
+        "6": 2,
+        "5": 4,
+        "7": 3,
+        "1": 5,
+        "4": 6,
+        "2": 7,
+        "8": 8
+      },
+      "literal_label_match": false,
+      "planar_trace": [
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 5,
+          "basis": [
+            7,
+            8
+          ],
+          "target": 4
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            3
+          ],
+          "rays": [
+            5,
+            8
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            8
+          ],
+          "rays": [
+            4,
+            5
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            2,
+            3
+          ],
+          "rays": [
+            6,
+            8
+          ]
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            3,
+            4
+          ],
+          "rays": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 4,
+          "vertex": 1,
+          "basis": [
+            5,
+            8
+          ],
+          "target": 6
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 4,
+          "vertex": 2,
+          "basis": [
+            6,
+            8
+          ],
+          "target": 5
+        },
+        {
+          "rule": "common_neighbors",
+          "pair": [
+            1,
+            2
+          ],
+          "rays": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 5,
+          "vertex": 3,
+          "basis": [
+            5,
+            6
+          ],
+          "target": 4
+        },
+        {
+          "rule": "orthogonal_to_plane",
+          "plane": 0,
+          "vertex": 3,
+          "basis": [
+            4,
+            8
+          ],
+          "target": 7
+        },
+        {
+          "rule": "zero_ray",
+          "plane": 5,
+          "vertex": 4,
+          "basis": [
+            5,
+            6
+          ]
+        }
+      ],
+      "symbolic_support_proof": null
+    }
+  },
+  "limitations": [
+    "Obstruction validity is proved. Subgraph-minimality of each listed obstruction is not claimed or tested.",
+    "Graph6 strings are treated as unlabeled graphs. Explicit maps are supplied because proof/figure labels generally differ from decoded order."
+  ]
+}

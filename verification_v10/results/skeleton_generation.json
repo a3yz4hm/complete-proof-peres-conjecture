@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "max_order": 18,
+  "accepted": 21057,
+  "processed": 21058,
+  "frontier": 0,
+  "attempts": 62228060,
+  "cheap_reject": 60108260,
+  "isomorphic_duplicate": 1882672,
+  "obstruction_reject": 216071,
+  "elapsed_seconds": 28.9136,
+  "counts_by_order": {"4":1,"5":0,"6":1,"7":1,"8":5,"9":2,"10":13,"11":9,"12":54,"13":52,"14":230,"15":403,"16":1610,"17":3850,"18":14826},
+  "max_order_counts_by_degree": {"0":0,"1":0,"2":0,"3":0,"4":0,"5":16,"6":882,"7":13928}
+}

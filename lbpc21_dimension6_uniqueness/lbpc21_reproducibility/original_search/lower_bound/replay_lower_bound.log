@@ -1,0 +1,32 @@
+All six positive-edge certificates and their uncolorability checks passed.
+canonical n= 6 roots=  1 calls=    1 candidates=0
+canonical n= 7 roots=  0 calls=    0 candidates=0
+canonical n= 8 roots=  1 calls=    1 candidates=0
+canonical n= 9 roots=  1 calls=    1 candidates=0
+canonical n=10 roots=  5 calls=    5 candidates=0
+canonical n=11 roots=  0 calls=    0 candidates=0
+canonical n=12 roots= 10 calls=   16 candidates=0
+canonical n=13 roots=  3 calls=    3 candidates=0
+canonical n=14 roots= 18 calls=   28 candidates=1
+canonical n=15 roots=  8 calls=   17 candidates=1
+canonical n=16 roots= 37 calls=  150 candidates=2
+canonical n=17 roots= 11 calls=   16 candidates=0
+canonical n=18 roots= 74 calls=  613 candidates=0
+canonical n=19 roots= 28 calls=   45 candidates=0
+canonical n=20 roots=148 calls= 1413 candidates=2
+labeled   n= 6 roots=  1 calls=    1 candidates=0
+labeled   n= 7 roots=  0 calls=    0 candidates=0
+labeled   n= 8 roots=  1 calls=    1 candidates=0
+labeled   n= 9 roots=  1 calls=    1 candidates=0
+labeled   n=10 roots=  5 calls=    5 candidates=0
+labeled   n=11 roots=  0 calls=    0 candidates=0
+labeled   n=12 roots= 10 calls=   16 candidates=0
+labeled   n=13 roots=  3 calls=    3 candidates=0
+labeled   n=14 roots= 18 calls=   28 candidates=1
+labeled   n=15 roots=  8 calls=   17 candidates=1
+labeled   n=16 roots= 37 calls=  232 candidates=2
+labeled   n=17 roots= 11 calls=   16 candidates=0
+labeled   n=18 roots= 74 calls= 6480 candidates=0
+labeled   n=19 roots= 28 calls=   45 candidates=0
+labeled   n=20 roots=148 calls=19169 candidates=2
+Both searches cover every order 6 through 20; all emitted graphs have certificates.

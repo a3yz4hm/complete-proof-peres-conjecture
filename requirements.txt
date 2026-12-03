@@ -1,0 +1,4 @@
+# Versions used for this release's exact certificate replay (Python 3.13.13).
+sympy==1.14.0
+mpmath==1.3.0
+networkx==3.7

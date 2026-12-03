@@ -1,0 +1,14 @@
+{
+  "archive": "ks_v12_small_verification.zip",
+  "entries": 22,
+  "zip_crc_test": "pass",
+  "all_archive_entries_match_extracted_four_directory": true,
+  "full_release_hash_manifest": "pass",
+  "compact_four_checks": true,
+  "top_level_checks": true,
+  "excluded_content": [
+    "nested .git metadata",
+    "Python __pycache__"
+  ],
+  "vendor_note": "Retained nauty/SymPy/mpmath archives are dependency sources, not compiled binaries."
+}

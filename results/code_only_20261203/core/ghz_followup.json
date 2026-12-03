@@ -1,0 +1,352 @@
+{
+  "scope": "Only retained-family follow-up coverage and exact reconstruction; this does not replay the nauty universe or any rejected C++ screening branches.",
+  "numerical_solver_used": false,
+  "complete": true,
+  "checks": [
+    {
+      "id": "replay.parse",
+      "status": "pass",
+      "details": []
+    },
+    {
+      "id": "replay.unique_candidates",
+      "status": "pass",
+      "details": []
+    },
+    {
+      "id": "replay.unique_decisions",
+      "status": "pass",
+      "details": []
+    },
+    {
+      "id": "replay.exact_coverage",
+      "status": "pass",
+      "details": {
+        "candidate_families": 1654,
+        "decision_families": 1654,
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    {
+      "id": "replay.reconstructed_exact_decisions",
+      "status": "pass",
+      "details": {
+        "verified": 1654,
+        "failures": []
+      }
+    },
+    {
+      "id": "replay.five_positive_pairs",
+      "status": "pass",
+      "details": {
+        "require_five": true,
+        "matched_exactly_five": true,
+        "positive_matches": [
+          {
+            "graph6": "ICpdQiqZ?",
+            "contexts": [
+              [
+                1,
+                4,
+                9
+              ],
+              [
+                1,
+                5,
+                7
+              ],
+              [
+                2,
+                5,
+                10
+              ],
+              [
+                2,
+                6,
+                8
+              ],
+              [
+                3,
+                6,
+                10
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                4,
+                8
+              ]
+            ],
+            "rank": 4,
+            "matches": [
+              {
+                "template": "H1",
+                "mapping": {
+                  "1": "1",
+                  "2": "2",
+                  "3": "3",
+                  "4": "4",
+                  "5": "5",
+                  "6": "6",
+                  "7": "7",
+                  "8": "8",
+                  "9": "9",
+                  "A": "A"
+                }
+              }
+            ]
+          },
+          {
+            "graph6": "ICpdQiq^?",
+            "contexts": [
+              [
+                1,
+                4,
+                9
+              ],
+              [
+                1,
+                5,
+                7
+              ],
+              [
+                2,
+                5,
+                10
+              ],
+              [
+                2,
+                6,
+                8
+              ],
+              [
+                3,
+                6,
+                10
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                4,
+                8
+              ]
+            ],
+            "rank": 4,
+            "matches": [
+              {
+                "template": "H2",
+                "mapping": {
+                  "1": "1",
+                  "2": "2",
+                  "3": "3",
+                  "4": "4",
+                  "5": "5",
+                  "6": "6",
+                  "7": "7",
+                  "8": "8",
+                  "9": "9",
+                  "A": "A"
+                }
+              }
+            ]
+          },
+          {
+            "graph6": "ICpdQiq^O",
+            "contexts": [
+              [
+                1,
+                4,
+                9
+              ],
+              [
+                1,
+                5,
+                7
+              ],
+              [
+                2,
+                5,
+                10
+              ],
+              [
+                2,
+                6,
+                8,
+                10
+              ],
+              [
+                3,
+                6,
+                10
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                4,
+                8,
+                10
+              ]
+            ],
+            "rank": 4,
+            "matches": [
+              {
+                "template": "H3",
+                "mapping": {
+                  "1": "1",
+                  "2": "2",
+                  "3": "3",
+                  "4": "4",
+                  "5": "5",
+                  "6": "6",
+                  "7": "7",
+                  "8": "8",
+                  "9": "9",
+                  "A": "A"
+                }
+              }
+            ]
+          },
+          {
+            "graph6": "ICpdQjqNO",
+            "contexts": [
+              [
+                1,
+                4,
+                9
+              ],
+              [
+                1,
+                5,
+                7
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6,
+                8
+              ],
+              [
+                3,
+                6,
+                10
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                4,
+                8,
+                10
+              ]
+            ],
+            "rank": 4,
+            "matches": [
+              {
+                "template": "H4",
+                "mapping": {
+                  "1": "1",
+                  "2": "2",
+                  "3": "3",
+                  "4": "4",
+                  "5": "5",
+                  "6": "6",
+                  "7": "7",
+                  "8": "8",
+                  "9": "9",
+                  "A": "A"
+                }
+              }
+            ]
+          },
+          {
+            "graph6": "IUZurzmmo",
+            "contexts": [
+              [
+                1,
+                3,
+                6,
+                9
+              ],
+              [
+                1,
+                4,
+                7,
+                10
+              ],
+              [
+                2,
+                4,
+                6,
+                8
+              ],
+              [
+                2,
+                5,
+                7,
+                9
+              ],
+              [
+                3,
+                5,
+                8,
+                10
+              ]
+            ],
+            "rank": 6,
+            "matches": [
+              {
+                "template": "H5",
+                "mapping": {
+                  "1": "1",
+                  "2": "2",
+                  "3": "3",
+                  "4": "4",
+                  "5": "5",
+                  "6": "6",
+                  "7": "7",
+                  "8": "8",
+                  "9": "9",
+                  "A": "A"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "candidate_families": 1654,
+    "decision_families": 1654,
+    "verified_decisions": 1654,
+    "classifications": {
+      "affine_psd_dual": 1649,
+      "unique_psd": 5
+    },
+    "positive_families": 5,
+    "failures": 0
+  },
+  "inputs": {
+    "candidates": "D:\\ProgramFiles\\Project\\KS_Research_Archive\\01_versions\\02_autor_ks_snapshot_2026-09-17\\output\\code_only_release_20261203\\repository\\verification_v10\\results\\global_ghz_candidates.jsonl",
+    "decisions": "D:\\ProgramFiles\\Project\\KS_Research_Archive\\01_versions\\02_autor_ks_snapshot_2026-09-17\\output\\code_only_release_20261203\\repository\\verification_v10\\results\\global_ghz_decisions.jsonl.gz"
+  },
+  "input_sha256": {
+    "candidates": "b9c3293ca4188a608ca952fd396c317a3711449e504399fc555e0b67ec46685d",
+    "decisions": "7329e78d90de724fae3b09569a83f74f36bfeb75b5cb0b70b3bbfb0965907ab1"
+  }
+}

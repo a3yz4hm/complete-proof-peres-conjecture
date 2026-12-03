@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+results/
+tmp_*/
+.venv/
+logs/
+.nauty/
+*.log
+/VERSION.md
+/cluster_run.sh

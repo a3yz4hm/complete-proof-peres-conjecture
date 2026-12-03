@@ -1,0 +1,2453 @@
+{
+  "check_counts": {
+    "pass": 92
+  },
+  "claim_counts": {
+    "verified": 30,
+    "issue": 3,
+    "unverified": 1
+  },
+  "checks": [
+    {
+      "id": "H1.factorization",
+      "status": "pass",
+      "details": {
+        "positive_metric": true,
+        "normalization": true,
+        "projection_equations": true,
+        "orthogonality": true,
+        "context_sums": true,
+        "maximal_contexts": true,
+        "cover": true,
+        "injectivity": true,
+        "rank": true,
+        "edges": true,
+        "all_valid": true
+      }
+    },
+    {
+      "id": "H1.hermitian_uniqueness",
+      "status": "pass",
+      "details": {
+        "real_rank": 66,
+        "imaginary_rank": 55,
+        "real_minor_determinant": "-8",
+        "imaginary_minor_determinant": "-4"
+      }
+    },
+    {
+      "id": "H1.imaginary_minor_magnitude",
+      "status": "pass",
+      "details": {
+        "computed": "-4",
+        "manuscript": -4,
+        "note": "Minor sign depends on ordered rows; see signed certificate."
+      }
+    },
+    {
+      "id": "H1.signed_imaginary_minor",
+      "status": "pass",
+      "details": {
+        "determinant": "-4"
+      }
+    },
+    {
+      "id": "H1.faithfulness_or_closure",
+      "status": "pass",
+      "details": {
+        "forced_extra_edges": [
+          "4A",
+          "78"
+        ],
+        "closure_to_H4_context_preserving_map": {
+          "1": "1",
+          "2": "8",
+          "3": "3",
+          "4": "5",
+          "5": "4",
+          "6": "6",
+          "7": "9",
+          "8": "2",
+          "9": "7",
+          "A": "A"
+        }
+      }
+    },
+    {
+      "id": "H1.minimal_context_family_count",
+      "status": "pass",
+      "details": {
+        "count": 1,
+        "expected": 1,
+        "maximal_cliques": [
+          "149",
+          "157",
+          "179",
+          "25A",
+          "268",
+          "26A",
+          "36A",
+          "379",
+          "48"
+        ],
+        "maximal_stable_sets": [
+          "123",
+          "138",
+          "16",
+          "18A",
+          "234",
+          "247",
+          "29",
+          "345",
+          "358",
+          "456",
+          "467",
+          "47A",
+          "569",
+          "589",
+          "78A",
+          "89A"
+        ]
+      }
+    },
+    {
+      "id": "H1.uncolorability_and_minimality",
+      "status": "pass",
+      "details": {
+        "maximum_contexts_hit_by_stable_set": 6,
+        "selected_context_count": 7
+      }
+    },
+    {
+      "id": "H1.family_classification",
+      "status": "pass",
+      "details": {
+        "unique_psd": 1
+      }
+    },
+    {
+      "id": "H1.unique_feasible_displayed_family",
+      "status": "pass",
+      "details": {
+        "feasible_families": [
+          [
+            "149",
+            "157",
+            "25A",
+            "268",
+            "36A",
+            "379",
+            "48"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "H2.factorization",
+      "status": "pass",
+      "details": {
+        "positive_metric": true,
+        "normalization": true,
+        "projection_equations": true,
+        "orthogonality": true,
+        "context_sums": true,
+        "maximal_contexts": true,
+        "cover": true,
+        "injectivity": true,
+        "rank": true,
+        "edges": true,
+        "all_valid": true
+      }
+    },
+    {
+      "id": "H2.hermitian_uniqueness",
+      "status": "pass",
+      "details": {
+        "real_rank": 66,
+        "imaginary_rank": 55,
+        "real_minor_determinant": "8",
+        "imaginary_minor_determinant": "4"
+      }
+    },
+    {
+      "id": "H2.imaginary_minor_magnitude",
+      "status": "pass",
+      "details": {
+        "computed": "4",
+        "manuscript": 4,
+        "note": "Minor sign depends on ordered rows; see signed certificate."
+      }
+    },
+    {
+      "id": "H2.signed_imaginary_minor",
+      "status": "pass",
+      "details": {
+        "determinant": "4"
+      }
+    },
+    {
+      "id": "H2.faithfulness_or_closure",
+      "status": "pass",
+      "details": {
+        "forced_extra_edges": [
+          "78"
+        ],
+        "closure_to_H4_context_preserving_map": {
+          "1": "1",
+          "2": "8",
+          "3": "3",
+          "4": "5",
+          "5": "4",
+          "6": "6",
+          "7": "9",
+          "8": "2",
+          "9": "7",
+          "A": "A"
+        }
+      }
+    },
+    {
+      "id": "H2.minimal_context_family_count",
+      "status": "pass",
+      "details": {
+        "count": 4,
+        "expected": 4,
+        "maximal_cliques": [
+          "149",
+          "157",
+          "179",
+          "25A",
+          "268",
+          "26A",
+          "36A",
+          "379",
+          "48",
+          "4A"
+        ],
+        "maximal_stable_sets": [
+          "123",
+          "138",
+          "16",
+          "18A",
+          "234",
+          "247",
+          "29",
+          "345",
+          "358",
+          "456",
+          "467",
+          "569",
+          "589",
+          "78A",
+          "89A"
+        ]
+      }
+    },
+    {
+      "id": "H2.uncolorability_and_minimality",
+      "status": "pass",
+      "details": {
+        "maximum_contexts_hit_by_stable_set": 6,
+        "selected_context_count": 7
+      }
+    },
+    {
+      "id": "H2.family_classification",
+      "status": "pass",
+      "details": {
+        "inconsistent": 3,
+        "unique_psd": 1
+      }
+    },
+    {
+      "id": "H2.unique_feasible_displayed_family",
+      "status": "pass",
+      "details": {
+        "feasible_families": [
+          [
+            "149",
+            "157",
+            "25A",
+            "268",
+            "36A",
+            "379",
+            "48"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "H3.factorization",
+      "status": "pass",
+      "details": {
+        "positive_metric": true,
+        "normalization": true,
+        "projection_equations": true,
+        "orthogonality": true,
+        "context_sums": true,
+        "maximal_contexts": true,
+        "cover": true,
+        "injectivity": true,
+        "rank": true,
+        "edges": true,
+        "all_valid": true
+      }
+    },
+    {
+      "id": "H3.hermitian_uniqueness",
+      "status": "pass",
+      "details": {
+        "real_rank": 66,
+        "imaginary_rank": 55,
+        "real_minor_determinant": "-8",
+        "imaginary_minor_determinant": "4"
+      }
+    },
+    {
+      "id": "H3.imaginary_minor_magnitude",
+      "status": "pass",
+      "details": {
+        "computed": "4",
+        "manuscript": 4,
+        "note": "Minor sign depends on ordered rows; see signed certificate."
+      }
+    },
+    {
+      "id": "H3.signed_imaginary_minor",
+      "status": "pass",
+      "details": {
+        "determinant": "4"
+      }
+    },
+    {
+      "id": "H3.faithfulness_or_closure",
+      "status": "pass",
+      "details": {
+        "forced_extra_edges": [],
+        "closure_to_H4_context_preserving_map": null
+      }
+    },
+    {
+      "id": "H3.minimal_context_family_count",
+      "status": "pass",
+      "details": {
+        "count": 2,
+        "expected": 2,
+        "maximal_cliques": [
+          "149",
+          "157",
+          "179",
+          "25A",
+          "268A",
+          "36A",
+          "379",
+          "48A"
+        ],
+        "maximal_stable_sets": [
+          "123",
+          "138",
+          "16",
+          "1A",
+          "234",
+          "247",
+          "29",
+          "345",
+          "358",
+          "456",
+          "467",
+          "569",
+          "589",
+          "78",
+          "7A",
+          "9A"
+        ]
+      }
+    },
+    {
+      "id": "H3.uncolorability_and_minimality",
+      "status": "pass",
+      "details": {
+        "maximum_contexts_hit_by_stable_set": 6,
+        "selected_context_count": 7
+      }
+    },
+    {
+      "id": "H3.family_classification",
+      "status": "pass",
+      "details": {
+        "inconsistent": 1,
+        "unique_psd": 1
+      }
+    },
+    {
+      "id": "H3.unique_feasible_displayed_family",
+      "status": "pass",
+      "details": {
+        "feasible_families": [
+          [
+            "149",
+            "157",
+            "25A",
+            "268A",
+            "36A",
+            "379",
+            "48A"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "H4.factorization",
+      "status": "pass",
+      "details": {
+        "positive_metric": true,
+        "normalization": true,
+        "projection_equations": true,
+        "orthogonality": true,
+        "context_sums": true,
+        "maximal_contexts": true,
+        "cover": true,
+        "injectivity": true,
+        "rank": true,
+        "edges": true,
+        "all_valid": true
+      }
+    },
+    {
+      "id": "H4.hermitian_uniqueness",
+      "status": "pass",
+      "details": {
+        "real_rank": 66,
+        "imaginary_rank": 55,
+        "real_minor_determinant": "-8",
+        "imaginary_minor_determinant": "-4"
+      }
+    },
+    {
+      "id": "H4.imaginary_minor_magnitude",
+      "status": "pass",
+      "details": {
+        "computed": "-4",
+        "manuscript": -4,
+        "note": "Minor sign depends on ordered rows; see signed certificate."
+      }
+    },
+    {
+      "id": "H4.signed_imaginary_minor",
+      "status": "pass",
+      "details": {
+        "determinant": "-4"
+      }
+    },
+    {
+      "id": "H4.faithfulness_or_closure",
+      "status": "pass",
+      "details": {
+        "forced_extra_edges": [],
+        "closure_to_H4_context_preserving_map": null
+      }
+    },
+    {
+      "id": "H4.minimal_context_family_count",
+      "status": "pass",
+      "details": {
+        "count": 6,
+        "expected": 6,
+        "maximal_cliques": [
+          "149",
+          "157",
+          "179",
+          "25",
+          "268",
+          "29",
+          "36A",
+          "379",
+          "48A",
+          "5A",
+          "68A"
+        ],
+        "maximal_stable_sets": [
+          "123",
+          "12A",
+          "138",
+          "16",
+          "234",
+          "247",
+          "27A",
+          "345",
+          "358",
+          "456",
+          "467",
+          "569",
+          "589",
+          "78",
+          "9A"
+        ]
+      }
+    },
+    {
+      "id": "H4.uncolorability_and_minimality",
+      "status": "pass",
+      "details": {
+        "maximum_contexts_hit_by_stable_set": 6,
+        "selected_context_count": 7
+      }
+    },
+    {
+      "id": "H4.family_classification",
+      "status": "pass",
+      "details": {
+        "unique_nonpsd": 5,
+        "unique_psd": 1
+      }
+    },
+    {
+      "id": "H4.unique_feasible_displayed_family",
+      "status": "pass",
+      "details": {
+        "feasible_families": [
+          [
+            "149",
+            "157",
+            "25",
+            "268",
+            "36A",
+            "379",
+            "48A"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "H5.factorization",
+      "status": "pass",
+      "details": {
+        "positive_metric": true,
+        "normalization": true,
+        "projection_equations": true,
+        "orthogonality": true,
+        "context_sums": true,
+        "maximal_contexts": true,
+        "cover": true,
+        "injectivity": true,
+        "rank": true,
+        "edges": true,
+        "all_valid": true
+      }
+    },
+    {
+      "id": "H5.hermitian_uniqueness",
+      "status": "pass",
+      "details": {
+        "real_rank": 66,
+        "imaginary_rank": 55,
+        "real_minor_determinant": "-8",
+        "imaginary_minor_determinant": "2"
+      }
+    },
+    {
+      "id": "H5.imaginary_minor_magnitude",
+      "status": "pass",
+      "details": {
+        "computed": "2",
+        "manuscript": 2,
+        "note": "Minor sign depends on ordered rows; see signed certificate."
+      }
+    },
+    {
+      "id": "H5.signed_imaginary_minor",
+      "status": "pass",
+      "details": {
+        "determinant": "2"
+      }
+    },
+    {
+      "id": "H5.faithfulness_or_closure",
+      "status": "pass",
+      "details": {
+        "forced_extra_edges": [],
+        "closure_to_H4_context_preserving_map": null
+      }
+    },
+    {
+      "id": "H5.minimal_context_family_count",
+      "status": "pass",
+      "details": {
+        "count": 248,
+        "expected": 248,
+        "maximal_cliques": [
+          "1369",
+          "13A",
+          "146",
+          "147A",
+          "179",
+          "2468",
+          "247",
+          "2579",
+          "258",
+          "269",
+          "358A",
+          "359",
+          "368",
+          "48A",
+          "57A"
+        ],
+        "maximal_stable_sets": [
+          "12",
+          "15",
+          "18",
+          "23",
+          "2A",
+          "34",
+          "37",
+          "45",
+          "49",
+          "56",
+          "67",
+          "6A",
+          "78",
+          "89",
+          "9A"
+        ]
+      }
+    },
+    {
+      "id": "H5.uncolorability_and_minimality",
+      "status": "pass",
+      "details": {
+        "maximum_contexts_hit_by_stable_set": 4,
+        "selected_context_count": 5
+      }
+    },
+    {
+      "id": "H5.family_classification",
+      "status": "pass",
+      "details": {
+        "parameter_negative": 20,
+        "unique_nonpsd": 107,
+        "unique_psd": 1,
+        "inconsistent": 120
+      }
+    },
+    {
+      "id": "H5.unique_feasible_displayed_family",
+      "status": "pass",
+      "details": {
+        "feasible_families": [
+          [
+            "1369",
+            "147A",
+            "2468",
+            "2579",
+            "358A"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "all_families.classification",
+      "status": "pass",
+      "details": {
+        "unique_psd": 5,
+        "inconsistent": 124,
+        "unique_nonpsd": 112,
+        "parameter_negative": 20
+      }
+    },
+    {
+      "id": "geometry.spanning_context_unions",
+      "status": "pass",
+      "details": [
+        {
+          "template": "H4",
+          "left": "157149",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "157379",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "15736A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "15748A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "149379",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "14936A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "14948A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "37936A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "37948A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H4",
+          "left": "36A48A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H3",
+          "left": "268A",
+          "right": "123456789A",
+          "left_rank": 4,
+          "right_rank": 4,
+          "union_rank": 4
+        },
+        {
+          "template": "H5",
+          "left": "24681369",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "24682579",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "2468147A",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "2468358A",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "13692579",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "1369147A",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "1369358A",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "2579147A",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "2579358A",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        },
+        {
+          "template": "H5",
+          "left": "147A358A",
+          "right": "123456789A",
+          "left_rank": 6,
+          "right_rank": 6,
+          "union_rank": 6
+        }
+      ]
+    },
+    {
+      "id": "geometry.three_dimensional_span_identities",
+      "status": "pass",
+      "details": [
+        {
+          "left": "157",
+          "right": "125678",
+          "left_rank": 3,
+          "right_rank": 3,
+          "union_rank": 3
+        },
+        {
+          "left": "157",
+          "right": "15678",
+          "left_rank": 3,
+          "right_rank": 3,
+          "union_rank": 3
+        }
+      ]
+    },
+    {
+      "id": "geometry.H3_orthogonal_complements",
+      "status": "pass",
+      "details": {
+        "coordinate_convention": "q=D z",
+        "z157": [
+          "0",
+          "-4",
+          "-1",
+          "1"
+        ],
+        "z25A": [
+          "-2",
+          "2",
+          "-1",
+          "1"
+        ],
+        "inner_product": "0"
+      }
+    },
+    {
+      "id": "ceg_rank_injective",
+      "status": "pass",
+      "details": {
+        "rank": 4,
+        "nonzero_pairwise_distinct_rays": true
+      }
+    },
+    {
+      "id": "ceg_context_skeleton_closure",
+      "status": "pass",
+      "details": {
+        "contexts": 9,
+        "skeleton_edges": 54,
+        "closure_edges": 63,
+        "closure_degrees": {
+          "1": 7,
+          "2": 7,
+          "3": 7,
+          "4": 7,
+          "5": 7,
+          "6": 7,
+          "7": 7,
+          "8": 7,
+          "9": 7,
+          "10": 7,
+          "11": 7,
+          "12": 7,
+          "13": 7,
+          "14": 7,
+          "15": 7,
+          "16": 7,
+          "17": 7,
+          "18": 7
+        }
+      }
+    },
+    {
+      "id": "ceg_extra_edges",
+      "status": "pass",
+      "details": [
+        [
+          1,
+          18
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "ceg_ks_parity",
+      "status": "pass",
+      "details": {
+        "context_count_odd": 9,
+        "each_ray_occurs": 2,
+        "exact_cover_solver_found_no_assignment": true
+      }
+    },
+    {
+      "id": "ceg_all_54_edge_deletions",
+      "status": "pass",
+      "details": "Every witness sets precisely the listed vertices to one, all others to zero; all surviving K4 contexts and edges are checked."
+    },
+    {
+      "id": "ceg_cnd_B_h4_graph_and_contexts",
+      "status": "pass",
+      "details": {
+        "deleted_closed_neighborhood": [
+          1,
+          4,
+          5,
+          7,
+          10,
+          11,
+          16,
+          17
+        ],
+        "remaining": [
+          2,
+          3,
+          6,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          18
+        ],
+        "residual_edges": 21,
+        "residual_contexts": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6,
+            12
+          ],
+          [
+            3,
+            9,
+            14
+          ],
+          [
+            6,
+            8,
+            13
+          ],
+          [
+            8,
+            9,
+            15
+          ],
+          [
+            12,
+            13,
+            18
+          ],
+          [
+            14,
+            15,
+            18
+          ]
+        ],
+        "ceg_to_h4_mapping": {
+          "6": 1,
+          "8": 4,
+          "2": 5,
+          "3": 2,
+          "14": 6,
+          "18": 3,
+          "12": 7,
+          "9": 8,
+          "13": 9,
+          "15": 10
+        }
+      }
+    },
+    {
+      "id": "ceg_cnd_state_contexts",
+      "status": "pass",
+      "details": "Exact projector sums equal the B state in every indexed residual context; all overlaps are nonzero; NCHV constraints are unsatisfiable."
+    },
+    {
+      "id": "search_table_arithmetic_only",
+      "status": "pass",
+      "details": {
+        "root_partition": true,
+        "after_cnd_1024": true,
+        "state_partition": true,
+        "leaf_partition": true
+      }
+    },
+    {
+      "id": "O5_1_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5
+        },
+        "literal_label_match": true
+      }
+    },
+    {
+      "id": "O5_1_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 2,
+        "order": 5,
+        "edges": 8,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O7_1_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "2": 1,
+          "4": 3,
+          "6": 5,
+          "3": 2,
+          "5": 4,
+          "1": 6,
+          "7": 7
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O7_1_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 5,
+        "order": 7,
+        "edges": 12,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O7_2_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "6": 1,
+          "3": 2,
+          "2": 3,
+          "5": 4,
+          "1": 5,
+          "7": 6,
+          "4": 7
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O7_2_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 5,
+        "order": 7,
+        "edges": 12,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_1_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "6": 6,
+          "2": 2,
+          "3": 3,
+          "5": 5,
+          "4": 4,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": true
+      }
+    },
+    {
+      "id": "O8_1_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_2_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "5": 5,
+          "2": 2,
+          "4": 4,
+          "6": 6,
+          "3": 3,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": true
+      }
+    },
+    {
+      "id": "O8_2_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 8,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_3_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "1": 1,
+          "5": 5,
+          "2": 4,
+          "7": 7,
+          "3": 2,
+          "4": 3,
+          "6": 6,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_3_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_4_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "3": 1,
+          "6": 5,
+          "4": 2,
+          "5": 6,
+          "1": 3,
+          "2": 4,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_4_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_5_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "6": 1,
+          "1": 2,
+          "5": 3,
+          "3": 4,
+          "4": 5,
+          "2": 6,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_5_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 10,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_6_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "2": 1,
+          "5": 4,
+          "1": 5,
+          "6": 6,
+          "3": 2,
+          "4": 3,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_6_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 11,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_7_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "3": 1,
+          "7": 5,
+          "4": 2,
+          "1": 3,
+          "2": 4,
+          "5": 6,
+          "6": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_7_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 8,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_8_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "4": 1,
+          "6": 4,
+          "5": 6,
+          "2": 2,
+          "3": 3,
+          "7": 5,
+          "1": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_8_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 7,
+        "order": 8,
+        "edges": 14,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_9_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "5": 1,
+          "3": 2,
+          "1": 3,
+          "6": 4,
+          "4": 5,
+          "2": 6,
+          "7": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_9_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 6,
+        "order": 8,
+        "edges": 15,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "O8_10_encoding",
+      "status": "pass",
+      "details": {
+        "isomorphic_under_explicit_mapping": {
+          "3": 1,
+          "6": 2,
+          "5": 4,
+          "7": 3,
+          "1": 5,
+          "4": 6,
+          "2": 7,
+          "8": 8
+        },
+        "literal_label_match": false
+      }
+    },
+    {
+      "id": "O8_10_obstruction",
+      "status": "pass",
+      "details": {
+        "proof_type": "planar closure with independent replay",
+        "trace_length": 12,
+        "order": 8,
+        "edges": 15,
+        "minimum_degree": 3
+      }
+    },
+    {
+      "id": "lbpc_exact_rank6_injective",
+      "status": "pass",
+      "details": {
+        "rank": 6,
+        "positive_pair_gram_minors": [
+          "1",
+          "12",
+          "16",
+          "3",
+          "4"
+        ],
+        "rank_certificate_columns": [
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17"
+        ]
+      }
+    },
+    {
+      "id": "lbpc_full_orthogonality_and_contexts",
+      "status": "pass",
+      "details": {
+        "edges": 105,
+        "degrees": [
+          10
+        ],
+        "complete_contexts": [
+          [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          [
+            "12",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27"
+          ],
+          [
+            "13",
+            "23",
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          [
+            "14",
+            "24",
+            "34",
+            "45",
+            "46",
+            "47"
+          ],
+          [
+            "15",
+            "25",
+            "35",
+            "45",
+            "56",
+            "57"
+          ],
+          [
+            "16",
+            "26",
+            "36",
+            "46",
+            "56",
+            "67"
+          ],
+          [
+            "17",
+            "27",
+            "37",
+            "47",
+            "57",
+            "67"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lbpc_ks_parity",
+      "status": "pass",
+      "details": "Seven six-ray contexts, every ray occurs twice; parity and exhaustive NCHV branching both exclude assignments."
+    },
+    {
+      "id": "lbpc_v10_figure_label_correspondence",
+      "status": "pass",
+      "details": {
+        "source_to_figure": {
+          "12": "B",
+          "13": "E",
+          "14": "C",
+          "15": "F",
+          "16": "D",
+          "17": "G",
+          "23": "L",
+          "24": "I",
+          "25": "K",
+          "26": "H",
+          "27": "J",
+          "34": "6",
+          "35": "2",
+          "36": "4",
+          "37": "8",
+          "45": "9",
+          "46": "1",
+          "47": "3",
+          "56": "7",
+          "57": "5",
+          "67": "A"
+        },
+        "figure_contexts": [
+          [
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          [
+            "B",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          [
+            "2",
+            "4",
+            "6",
+            "8",
+            "E",
+            "L"
+          ],
+          [
+            "1",
+            "3",
+            "6",
+            "9",
+            "C",
+            "I"
+          ],
+          [
+            "2",
+            "5",
+            "7",
+            "9",
+            "F",
+            "K"
+          ],
+          [
+            "1",
+            "4",
+            "7",
+            "A",
+            "D",
+            "H"
+          ],
+          [
+            "3",
+            "5",
+            "8",
+            "A",
+            "G",
+            "J"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lbpc_cnd_B_equals_H5_with_contexts",
+      "status": "pass",
+      "details": {
+        "closed_neighborhood_B": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "remaining_labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "A"
+        ],
+        "edges": 30,
+        "contexts": [
+          [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          [
+            "1",
+            "3",
+            "6",
+            "9"
+          ],
+          [
+            "2",
+            "5",
+            "7",
+            "9"
+          ],
+          [
+            "1",
+            "4",
+            "7",
+            "A"
+          ],
+          [
+            "3",
+            "5",
+            "8",
+            "A"
+          ]
+        ],
+        "H5_map": "identity on figure labels 1..9,A"
+      }
+    },
+    {
+      "id": "lbpc_cnd_state_and_rank",
+      "status": "pass",
+      "details": {
+        "rank": 6,
+        "rank_minor_labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "all_nonzero_state_overlaps": true,
+        "all_projector_sums_equal_state": true,
+        "residual_NCHV_unsatisfiable": true
+      }
+    },
+    {
+      "id": "theta.synthetic_exact_dual",
+      "status": "pass",
+      "details": "Synthetic K2 certificate validates verifier only; not a manuscript search certificate."
+    },
+    {
+      "id": "theta.ceg_global_equality",
+      "status": "pass",
+      "details": {
+        "target": 9,
+        "objective": "9"
+      }
+    },
+    {
+      "id": "theta.ceg_all_local_equalities",
+      "status": "pass",
+      "details": "Exact rescaled primal witnesses at all eighteen vertices; indexed residual contexts retained."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "manuscript_labels": [
+        "lem:cnd"
+      ],
+      "manuscript_lines": [
+        147,
+        150
+      ],
+      "claim": "CND of any full KS graph is a positive-overlap GHZ proof.",
+      "verification_method": "Direct extension-of-coloring and context-projection proof.",
+      "dependencies": [
+        "faithful orthogonality graph",
+        "complete contexts"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: CND proof",
+        "https://arxiv.org/pdf/2001.07656 Appendix A"
+      ]
+    },
+    {
+      "id": "C02",
+      "manuscript_labels": [
+        "lem:vertex-minimal-support"
+      ],
+      "manuscript_lines": [
+        225,
+        232
+      ],
+      "claim": "A vertex-minimal KS graph is connected and every vertex belongs to a complete context.",
+      "verification_method": "Logical proof: components split; uncovered vertex extends with value zero.",
+      "dependencies": [],
+      "status": "verified",
+      "evidence": [
+        "Manuscript proof checked."
+      ]
+    },
+    {
+      "id": "C03",
+      "manuscript_labels": [
+        "lem:cek",
+        "eq:cek-bound"
+      ],
+      "manuscript_lines": [
+        236,
+        247
+      ],
+      "claim": "Delta >= floor(3d/2) for vertex-minimal complex KS graphs.",
+      "verification_method": "Primary theorem and odd-cycle complementary-subspace argument.",
+      "dependencies": [
+        "C02",
+        "ChristofidesEtAl2013 Theorem 2"
+      ],
+      "status": "verified",
+      "evidence": [
+        "https://arxiv.org/pdf/1109.3092 p.2 Theorem 2",
+        "proof_audit.md: degree proof"
+      ]
+    },
+    {
+      "id": "C04",
+      "manuscript_labels": [
+        "lem:cnd-degree",
+        "eq:cnd-degree"
+      ],
+      "manuscript_lines": [
+        256,
+        266
+      ],
+      "claim": "Every n-ray KS graph has Delta <= n-11.",
+      "verification_method": "Deduction using CND and externally sourced minimum ten-event result.",
+      "dependencies": [
+        "C01",
+        "XuChenGuehne2020 GHZ minimum10"
+      ],
+      "status": "verified",
+      "evidence": [
+        "https://arxiv.org/pdf/2001.07656 p.3 after Eq.(5)"
+      ]
+    },
+    {
+      "id": "C05",
+      "manuscript_labels": [
+        "cor:preliminary"
+      ],
+      "manuscript_lines": [
+        269,
+        278
+      ],
+      "claim": "m4>=17, m5>=18, m6>=20; general md>=floor(3d/2)+11.",
+      "verification_method": "Integer bound combination.",
+      "dependencies": [
+        "C03",
+        "C04"
+      ],
+      "status": "verified",
+      "evidence": [
+        "Manuscript arithmetic checked."
+      ]
+    },
+    {
+      "id": "C06",
+      "manuscript_labels": [
+        "lem:ghz-irredundant",
+        "lem:ghz-min-support",
+        "lem:nonneighbor-transversal",
+        "lem:admissible-contexts"
+      ],
+      "manuscript_lines": [
+        366,
+        406
+      ],
+      "claim": "Minimum GHZ proofs reduce to connected covered maximal-context data with delta>=2; Delta>=8 and specified Delta7 graphs have stable transversals.",
+      "verification_method": "Logical proof and exact stable-set/context equivalence.",
+      "dependencies": [
+        "GHZ strict positive overlap",
+        "GHZ minimum order"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: Ten-ray reduction"
+      ]
+    },
+    {
+      "id": "C07",
+      "manuscript_labels": [
+        "app:ghz-enumeration"
+      ],
+      "manuscript_lines": [
+        404,
+        404
+      ],
+      "claim": "Input strata contain 3,808,699 degree<=6 graphs and 3,974,406 degree-exactly7 graphs.",
+      "verification_method": "Fresh nauty graph stream count and SHA-256.",
+      "dependencies": [
+        "nauty geng trusted enumeration implementation"
+      ],
+      "status": "verified",
+      "evidence": [
+        "results/census.json",
+        "data/generated/connected_n10_d2_D6.g6.gz",
+        "data/generated/connected_n10_d2_D7.g6.gz"
+      ]
+    },
+    {
+      "id": "C08",
+      "manuscript_labels": [
+        "lem:context-collision",
+        "lem:real-part"
+      ],
+      "manuscript_lines": [
+        411,
+        449
+      ],
+      "claim": "Context collisions are impossible; realification preserves unrestricted feasibility and injectivity.",
+      "verification_method": "Linear algebra and Cauchy-Schwarz proof.",
+      "dependencies": [
+        "positive diagonals",
+        "PSD"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: Gram systems"
+      ]
+    },
+    {
+      "id": "C09",
+      "manuscript_labels": [
+        "app:gram",
+        "tab:ghz-templates"
+      ],
+      "manuscript_lines": [
+        429,
+        451
+      ],
+      "claim": "All graphs in both strata have been decided; exactly the five displayed graph-context pairs survive.",
+      "verification_method": "Exhaustive nauty universe and exact C++ screening; all retained affine systems reconstructed and their rational PSD duals separately replayed.",
+      "dependencies": [
+        "C06",
+        "C07",
+        "C08"
+      ],
+      "status": "verified",
+      "evidence": [
+        "results/global_ghz.json: 7,783,105 input graphs, zero unresolved families",
+        "results/global_ghz_replay.json: all 1,654 retained families reconstructed, 1,649 dual certificates and five positive matches",
+        "reports/ghz_audit.md: global scope and precise certificate method"
+      ]
+    },
+    {
+      "id": "C10",
+      "manuscript_labels": [
+        "eq:gram-system-ranks",
+        "eq:factor-h12",
+        "eq:factor-h3",
+        "eq:factor-h4",
+        "eq:factor-h5",
+        "prop:tenray"
+      ],
+      "manuscript_lines": [
+        480,
+        566
+      ],
+      "claim": "Each displayed graph-context pair has unique real Hermitian Gram matrix of ranks (4,4,4,4,6), positive diagonals and distinct rays.",
+      "verification_method": "Exact rational systems, signed minors and factorizations for fixed inputs.",
+      "dependencies": [],
+      "status": "verified",
+      "evidence": [
+        "results/ghz_exact.json",
+        "code/ghz.py"
+      ]
+    },
+    {
+      "id": "C11",
+      "manuscript_labels": [
+        "app:gram"
+      ],
+      "manuscript_lines": [
+        451,
+        451
+      ],
+      "claim": "The five fixed graphs have (1,4,2,6,248) minimal admissible families; 124 inconsistent,112 nonPSD,20 affine infeasible,5 PSD.",
+      "verification_method": "Enumerate all families on five specified graphs; exact Gram analysis and affine witnesses.",
+      "dependencies": [
+        "fixed five graph6 strings"
+      ],
+      "status": "verified",
+      "evidence": [
+        "results/ghz_exact.json",
+        "code/ghz.py",
+        "Scope excludes other graphs."
+      ]
+    },
+    {
+      "id": "C12",
+      "manuscript_labels": [
+        "prop:tenray",
+        "eq:h3-span",
+        "eq:h4-span",
+        "eq:h3-fillers",
+        "app:ghz-geometry"
+      ],
+      "manuscript_lines": [
+        202,
+        215,
+        568,
+        593
+      ],
+      "claim": "H1/H2 closures are H4 as graph-context pairs; claimed spans, complement orthogonality and pairwise full-span certificates hold.",
+      "verification_method": "Exact finite matrix reduction and graph-context isomorphism.",
+      "dependencies": [
+        "displayed matrices"
+      ],
+      "status": "verified",
+      "evidence": [
+        "results/ghz_exact.json"
+      ]
+    },
+    {
+      "id": "C13",
+      "manuscript_labels": [
+        "lem:completion-packing"
+      ],
+      "manuscript_lines": [
+        607,
+        614
+      ],
+      "claim": "With Delta<=10, two residual contexts spanning ten rays have disjoint completion sets.",
+      "verification_method": "Eleven-distinct-neighbor contradiction.",
+      "dependencies": [
+        "original complete contexts",
+        "full CND"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: Completion bounds"
+      ]
+    },
+    {
+      "id": "C14",
+      "manuscript_labels": [
+        "thm:peres"
+      ],
+      "manuscript_lines": [
+        283,
+        294
+      ],
+      "claim": "No17-ray KS proof exists over C4 and the global Peres lower bound is18.",
+      "verification_method": "Audited completion argument with independently completed ten-ray classification and checked external lower bounds.",
+      "dependencies": [
+        "C05",
+        "C09",
+        "C10",
+        "C12",
+        "LiBrightGanesh2024",
+        "XuChenGuehne2020"
+      ],
+      "status": "verified",
+      "evidence": [
+        "reports/proof_audit.md: completion proof; C09 global classification completed."
+      ]
+    },
+    {
+      "id": "C15",
+      "manuscript_labels": [
+        "app:lower-bounds"
+      ],
+      "manuscript_lines": [
+        631,
+        645
+      ],
+      "claim": "m5>=19.",
+      "verification_method": "Audited H3/H4 completion and packing argument using verified C09/C10/C12.",
+      "dependencies": [
+        "C05",
+        "C09",
+        "C10",
+        "C12",
+        "C13"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: dimension5 argument"
+      ]
+    },
+    {
+      "id": "C16",
+      "manuscript_labels": [
+        "app:lower-bounds"
+      ],
+      "manuscript_lines": [
+        647,
+        663
+      ],
+      "claim": "m6=21.",
+      "verification_method": "Audited H3/H4/H5 exclusion and exact verification of the cited 21-ray upper bound.",
+      "dependencies": [
+        "C05",
+        "C09",
+        "C10",
+        "C12",
+        "C13",
+        "LisonekEtAl2014"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: dimension6 argument",
+        "https://arxiv.org/pdf/1308.6012 p.2 Sec.II Eqs.(1a)-(1g)",
+        "results/lbpc.json"
+      ]
+    },
+    {
+      "id": "C17",
+      "manuscript_labels": [
+        "sec:peres-proof",
+        "sec:uniqueness"
+      ],
+      "manuscript_lines": [
+        296,
+        329
+      ],
+      "claim": "An18-ray KS proof can occur only in dimension4.",
+      "verification_method": "Combines d3 bound, d5/d6 exclusions and general degree bound.",
+      "dependencies": [
+        "C03",
+        "C04",
+        "C15",
+        "C16",
+        "LiBrightGanesh2024"
+      ],
+      "status": "verified",
+      "evidence": [
+        "Audited dimension-three bound, verified C15/C16 and checked integer bound for d>=7."
+      ]
+    },
+    {
+      "id": "C18",
+      "manuscript_labels": [
+        "eq:basic-graph",
+        "sec:uniqueness"
+      ],
+      "manuscript_lines": [
+        301,
+        309
+      ],
+      "claim": "Every18-ray target has a relation-minimal spanning core whose basic graph covers every vertex and whose remaining edges create no newK4.",
+      "verification_method": "Closure contradiction with the17-ray exclusion.",
+      "dependencies": [
+        "C14"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: Basic-graph reduction"
+      ]
+    },
+    {
+      "id": "C19",
+      "manuscript_labels": [
+        "app:obstructions"
+      ],
+      "manuscript_lines": [
+        689,
+        786
+      ],
+      "claim": "All13 listed graph6 graphs forbid injective complex4-dimensional orthogonal realizations as subgraphs.",
+      "verification_method": "Logical plane/coordinate proofs and separately generated/replayed exact plane certificates.",
+      "dependencies": [
+        "injectivity",
+        "positive-definite inner product",
+        "ambient dimension4"
+      ],
+      "status": "verified",
+      "evidence": [
+        "reports/ceg_obstructions_audit.md",
+        "code/obstructions.py",
+        "Canonical graph6 labels require explicit isomorphism to proof labels."
+      ]
+    },
+    {
+      "id": "C20",
+      "manuscript_labels": [
+        "app:generation"
+      ],
+      "manuscript_lines": [
+        869,
+        877
+      ],
+      "claim": "Specified abstract clique-addition generator retains every valid target skeleton up to isomorphism.",
+      "verification_method": "New exhaustive C++ clique-addition generator, nauty deduplication, exact obstruction monomorphism; independent small-universe enumeration tests.",
+      "dependencies": [
+        "C04",
+        "C19",
+        "all allowed clique augmentations explored"
+      ],
+      "status": "verified",
+      "evidence": [
+        "code/generate_skeletons.cpp",
+        "results/skeleton_generation.json",
+        "data/generated/basic_skeletons_upto18.g6",
+        "reports/extension_audit.md"
+      ]
+    },
+    {
+      "id": "C21",
+      "manuscript_labels": [
+        "app:generation"
+      ],
+      "manuscript_lines": [
+        881,
+        881
+      ],
+      "claim": "Saturated CND pruning safely requires current residual to CONTAIN a spanning H1-H4 template.",
+      "verification_method": "Target-relative proof and independent context-support union graph calculation.",
+      "dependencies": [
+        "C09",
+        "C18",
+        "target's context skeleton already present",
+        "Delta<=7"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: numbered saturated-CND proof",
+        "Context-support edge counts19,19,21,19,30; H1/H2/H4 unions isomorphic H1."
+      ]
+    },
+    {
+      "id": "C22",
+      "manuscript_labels": [
+        "prop:global-theta",
+        "eq:theta-dual"
+      ],
+      "manuscript_lines": [
+        793,
+        826,
+        854,
+        864
+      ],
+      "claim": "Global theta equality and rational congruence dual bound are valid for positive target and nonnegative context multiplicities.",
+      "verification_method": "Direct Gram construction, clique-cover bound, dual trace calculation.",
+      "dependencies": [
+        "complete4-contexts",
+        "exact PSD slack verification"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: Weighted theta"
+      ]
+    },
+    {
+      "id": "C23",
+      "manuscript_labels": [
+        "prop:local-theta"
+      ],
+      "manuscript_lines": [
+        828,
+        851
+      ],
+      "claim": "Local theta equals indexed residual context count for every v.",
+      "verification_method": "Proof valid for positive target; missing explicit empty-instance convention.",
+      "dependencies": [],
+      "status": "issue",
+      "evidence": [
+        "Counterexample to literal displayed-SDP formulation: G=K4, one covering context, residual empty. Need theta(empty)=0 and separate zero-target proof."
+      ]
+    },
+    {
+      "id": "C24",
+      "manuscript_labels": [
+        "app:generation"
+      ],
+      "manuscript_lines": [
+        883,
+        883
+      ],
+      "claim": "Branching over all admissible pairs assigned1 is exhaustive; unblockable assignment prunes safely.",
+      "verification_method": "Fixed-context extension-of-coloring proof.",
+      "dependencies": [
+        "added edges create no newK4",
+        "all admissible pairs explored"
+      ],
+      "status": "verified",
+      "evidence": [
+        "proof_audit.md: Branch rule"
+      ]
+    },
+    {
+      "id": "C25",
+      "manuscript_labels": [
+        "app:audit",
+        "tab:search-audit"
+      ],
+      "manuscript_lines": [
+        888,
+        926
+      ],
+      "claim": "14826 skeletons,34514 states and exactly one returned KS core.",
+      "verification_method": "Independent regeneration and complete extension replay, compared with the historical claimed root predicate/counts.",
+      "dependencies": [
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C24"
+      ],
+      "status": "issue",
+      "evidence": [
+        "Catalog14826 independently reproduced.",
+        "Literal v10 contains test rejects13928 and leaves898; reported13802/1024 matches the archived reverse-direction test.",
+        "New independent complete search visits25122 states and returns exactly one CEG skeleton; old34514-state transcript unavailable.",
+        "results/root_cnd_directions.json",
+        "results/extension_search.json",
+        "results/extension_replay.json",
+        "reports/extension_audit.md"
+      ]
+    },
+    {
+      "id": "C26",
+      "manuscript_labels": [
+        "eq:ceg-coordinates-left",
+        "eq:ceg-coordinates-right",
+        "eq:ceg-extra-edges"
+      ],
+      "manuscript_lines": [
+        928,
+        956
+      ],
+      "claim": "Displayed CEG coordinates have rank4, nine contexts,54 skeleton and63 closure edges, stated9 extras; skeleton is edge-minimal uncolorable.",
+      "verification_method": "Exact integer inner products, finite NCHV solving,54 deletion witnesses.",
+      "dependencies": [],
+      "status": "verified",
+      "evidence": [
+        "reports/ceg_obstructions_audit.md",
+        "code/ceg.py"
+      ]
+    },
+    {
+      "id": "C27",
+      "manuscript_labels": [
+        "app:audit",
+        "thm:ceg-unique"
+      ],
+      "manuscript_lines": [
+        326,
+        326,
+        955,
+        955
+      ],
+      "claim": "The54-edge CEG skeleton has a unique complex realization up to global unitary.",
+      "verification_method": "Primary-source check and exact graph isomorphism to cited pair-label skeleton.",
+      "dependencies": [
+        "YuOh2011 rigidity proof",
+        "distinct rays"
+      ],
+      "status": "verified",
+      "evidence": [
+        "https://arxiv.org/pdf/1112.5513 p.2 Eq.(1),p.5 Appendix A.1-A.7",
+        "proof_audit.md: explicit18-label isomorphism"
+      ]
+    },
+    {
+      "id": "C28",
+      "manuscript_labels": [
+        "thm:ceg-unique"
+      ],
+      "manuscript_lines": [
+        320,
+        327
+      ],
+      "claim": "Every18-ray complex4D KS proof is CEG18 up to relabeling and unitary.",
+      "verification_method": "Independent exhaustive search and complete trace replay plus source-checked complex skeleton rigidity.",
+      "dependencies": [
+        "C14",
+        "C18",
+        "C33",
+        "C26",
+        "C27"
+      ],
+      "status": "verified",
+      "evidence": [
+        "results/extension_replay.json",
+        "reports/proof_audit.md: target-relative CND and cited complex rigidity",
+        "The independent search C33 supplies the premise; historical accounting C25 remains an issue."
+      ]
+    },
+    {
+      "id": "C29",
+      "manuscript_labels": [
+        "fig:ceg18-cnd-h4"
+      ],
+      "manuscript_lines": [
+        620,
+        627
+      ],
+      "claim": "CND at B of displayed CEG18 is H4 including inherited context data.",
+      "verification_method": "Exact CND/context/projector check.",
+      "dependencies": [
+        "displayed coordinates"
+      ],
+      "status": "verified",
+      "evidence": [
+        "reports/ceg_obstructions_audit.md"
+      ]
+    },
+    {
+      "id": "C30",
+      "manuscript_labels": [
+        "fig:lbpc21-cnd-h5"
+      ],
+      "manuscript_lines": [
+        665,
+        672
+      ],
+      "claim": "CND at B of LBPC21 is H5.",
+      "verification_method": "Exact cyclotomic arithmetic using primary-source coordinates and labeled CND comparison.",
+      "dependencies": [
+        "LisonekEtAl2014 construction"
+      ],
+      "status": "verified",
+      "evidence": [
+        "results/lbpc.json: six checks pass",
+        "code/lbpc.py"
+      ]
+    },
+    {
+      "id": "C31",
+      "manuscript_labels": [],
+      "manuscript_lines": [
+        121,
+        132
+      ],
+      "claim": "LP wording and automatic state-independent GHZ statement agree with the stated definitions.",
+      "verification_method": "Definition check with explicit examples.",
+      "dependencies": [],
+      "status": "issue",
+      "evidence": [
+        "Strict overlap fails at a context-ray state.",
+        "Ordinary fractional edge/context LP is not equivalent to deterministic feasibility; stable-set polytope required."
+      ]
+    },
+    {
+      "id": "C32",
+      "manuscript_labels": [
+        "tab:search-audit"
+      ],
+      "manuscript_lines": [
+        898,
+        924
+      ],
+      "claim": "Root and leaf arithmetic balances in v10 are correct.",
+      "verification_method": "Integer sums only.",
+      "dependencies": [],
+      "status": "verified",
+      "evidence": [
+        "reports/ceg_obstructions_audit.md",
+        "This claim intentionally excludes actual enumeration."
+      ]
+    },
+    {
+      "id": "C33",
+      "manuscript_labels": [
+        "thm:ceg-unique",
+        "app:audit"
+      ],
+      "manuscript_lines": [
+        320,
+        327,
+        888,
+        926
+      ],
+      "claim": "Independent generator/extension pipeline has21057 total skeletons,14826 order18 roots,and one surviving uncolorable class identified with CEG18.",
+      "verification_method": "Complete regenerated augmentation plus separately replayed finite extension search; theta certificates bound to actual nodes.",
+      "dependencies": [
+        "C09",
+        "C18",
+        "C19",
+        "C21",
+        "C22",
+        "C24"
+      ],
+      "status": "verified",
+      "evidence": [
+        "results/skeleton_generation.json",
+        "results/extension_search.json",
+        "results/extension_replay.json",
+        "data/extension_ceg_identification.json",
+        "results/global_ghz_replay.json: separate CND classification premise verified."
+      ]
+    },
+    {
+      "id": "C34",
+      "manuscript_labels": [
+        "app:gram"
+      ],
+      "manuscript_lines": [
+        432,
+        451
+      ],
+      "claim": "Every globally rejected positive-dimensional affine family in the described historical method has a single exact negative quadratic witness.",
+      "verification_method": "Compare the stated rejection method with the independently completed global screen and its published certificates.",
+      "dependencies": [],
+      "status": "unverified",
+      "evidence": [
+        "The independent complete classification C09 uses general rational PSD trace-separator matrices for 1,649 final affine families, plus exact noninjectivity screening.",
+        "The 20 fixed-template parameter-independent vector witnesses are verified separately in C11.",
+        "No original global single-vector witness archive was supplied; absence of a single-vector certificate here is not a proof that none exists.",
+        "Recommended methods wording: permit exact PSD dual/trace-separation certificates and explicit zero/collinearity obstructions."
+      ]
+    }
+  ],
+  "publication_ready": false,
+  "interpretation": "Passing executable checks do not resolve unverified searches, conditional claims, or manuscript issues."
+}

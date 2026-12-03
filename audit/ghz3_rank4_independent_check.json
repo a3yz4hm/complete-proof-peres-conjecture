@@ -1,0 +1,32 @@
+{
+  "scope": "12-event case 123; full 13x13 event/state Hermitian equations",
+  "case_source_sha256": "42c0dfcd58f1252d93097fbae33168a5c75b53b69da023c46c110128fa3dee21",
+  "real_system_rank": 91,
+  "imaginary_system_rank": 78,
+  "real_rows": 151,
+  "imaginary_rows": 150,
+  "imaginary_part_forced_zero": true,
+  "unique_Gram_rank": 4,
+  "positive_event_diagonal": true,
+  "distinct_event_rays": true,
+  "PSD_by_positive_principal_block_and_zero_Schur_complement": true,
+  "principal_indices_zero_based": [
+    0,
+    1,
+    2,
+    6
+  ],
+  "positive_principal_minors": [
+    "1/2",
+    "7/64",
+    "3/256",
+    "5/4096"
+  ],
+  "representation_conventions": {
+    "edges": "orthogonality",
+    "field": "C",
+    "full_input_graph": "faithful",
+    "fixed-edge equations": "may allow extra zeros",
+    "excluded_dimension": "ambient dimension / Hermitian Gram rank at most 3"
+  }
+}

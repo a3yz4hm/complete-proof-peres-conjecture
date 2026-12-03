@@ -1,0 +1,9 @@
+21 distinct rays; 210 pairs checked; 105 orthogonal pairs.
+B1: 12 13 14 15 16 17
+B2: 12 23 24 25 26 27
+B3: 13 23 34 35 36 37
+B4: 14 24 34 45 46 47
+B5: 15 25 35 45 56 57
+B6: 16 26 36 46 56 67
+B7: 17 27 37 47 57 67
+Every ray is in two of seven full bases: parity excludes a KS assignment.

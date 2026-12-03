@@ -1,0 +1,30 @@
+{
+  "source_archive": "verification_v10.zip",
+  "source_archive_sha256": "a380becbe1bea9b800f0f9457be3f0f6cb2a60fc0d53b36fd0030085385f8488",
+  "assembly": "This release assembled four/ from unchanged verification_v10 source, data, catalog and extension records. check_four.py and README are release wrappers.",
+  "source_files": {
+    "verification_v10/data/ghz_templates.json": "4d4a5f697a3ab7d86b8eed49d6a3016374331339823e2e924d338d48e2bb28df",
+    "verification_v10/data/ceg18.json": "3d4442a2cfd20deab58e9df6b75a5d433236c2fb867657cd7abda2bc1a35ff8b",
+    "verification_v10/data/obstructions.json": "dbf8dec0dabb747ef78982e42195d60daeb7756536d98a11a7e8bbab6d52fe5d",
+    "verification_v10/data/generated/basic_skeletons_upto18.g6": "2d15714b383f3b528f46473fe6afdfef73d48b29bc4c750a3916ab422d8103f9",
+    "verification_v10/data/README.md": "5705ef0ab1a485bbd6dc7f72030b03f759e652017cb7bb9e0fe9a4d7ae69e46f",
+    "verification_v10/data/extension_ceg_identification.json": "70e26e89d7618c4203e189e569d2826ce7bc154ec73910f93fab78c44d73a245",
+    "verification_v10/code/ghz.py": "bde1027f7443e6a97aac1862406f5b728c81e92257b18c8b5b3a06777f4febdd",
+    "verification_v10/code/ceg.py": "414ff7202a870d3b1458855eeb47366fefe8134022e7f143924d28f424e1261a",
+    "verification_v10/code/obstructions.py": "6b38257ea6e12853730395e7b7dddd2aa407aca1860c102cf3425d04e0c796dc",
+    "verification_v10/code/theta.py": "ba60b93d90b2a89f1748ca1ae4b2d7c1492ab64e178c45b6a16f1d8320e00f89",
+    "verification_v10/code/gram_filter.hpp": "7e26b645eabd5b42b7a836307c48357b4b1844e552966223fa103bd110ebb110",
+    "verification_v10/code/generate_skeletons.cpp": "00b9dd9a7f6cdb783f1a068065195f256474c2bd9c896bd86fd0ed7bd44e3a6e",
+    "verification_v10/code/audit_skeleton_catalog.py": "3b515c114c1d0295a2a6b67c6d0664a0e4993835f5326b808ca6d4d14b4a54a7",
+    "verification_v10/code/theta_search.py": "33ea2b7382afa7cae062481e7301579e31b611286ff581d6c9aaf3e4fea282e2",
+    "verification_v10/code/search_extensions.py": "b5ce3e8a25eab6328314b2b0371d2a46337e266a8bb08d15c58d5d5786ee25ad",
+    "verification_v10/code/replay_extensions.py": "84903153914991b3cf07871f289af03776a9ebfdefe7324ab37722aebade93a9",
+    "verification_v10/results/obstructions.json": "3bca9ac63793f58917fd2e763cd406dabda09b0b4ae29825d0b567a85675ec1e",
+    "verification_v10/results/root_cnd_directions.json": "fe4cea46904284486196474758abf06fb2837498326d2f2b1d8854cb77f6bcba",
+    "verification_v10/results/extension_trace.jsonl": "a49a0834cb5c4357880f4525eb98a3bbadcbdb7ad332cdf04f4a92416b106a01",
+    "verification_v10/results/extension_replay.json": "f062ad860fda4fb1522ffa710ec502cf683378dccb895ad7f33605cc7885f354",
+    "verification_v10/results/basic_skeletons_upto18.g6": "2d15714b383f3b528f46473fe6afdfef73d48b29bc4c750a3916ab422d8103f9",
+    "verification_v10/requirements.txt": "8e72014adc30c8e31590e06092f9e75d7ec6071f51f7d2e3e38362a99d719aa4",
+    "verification_v10/README.md": "dd5c57222a006189b7214d69c9a73617cbe4ebaa1579bde61f10960fbb3ba232"
+  }
+}

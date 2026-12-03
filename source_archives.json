@@ -1,0 +1,2103 @@
+[
+  {
+    "archive": "code261013.zip",
+    "sha256": "536d4433845550a8e4c09342910e3ae2c5b33957ab568f5abc7633a31805e371",
+    "bytes": 840668,
+    "entries": [
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/COMMIT_EDITMSG",
+        "size": 54,
+        "sha256": "2d464ac48104574e470167d1bddc339307070f2cab58c48f19dfc95beb219c5e",
+        "release_path": "original_peres_code/.git/COMMIT_EDITMSG",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/config",
+        "size": 393,
+        "sha256": "3c6d3a494e7243dc1d9599cfecd855bed880691e9b49329ffc2dda5fb91fdaca",
+        "release_path": "original_peres_code/.git/config",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/description",
+        "size": 73,
+        "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee",
+        "release_path": "original_peres_code/.git/description",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/FETCH_HEAD",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_path": "original_peres_code/.git/FETCH_HEAD",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/HEAD",
+        "size": 21,
+        "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+        "release_path": "original_peres_code/.git/HEAD",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/applypatch-msg.sample",
+        "size": 478,
+        "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7",
+        "release_path": "original_peres_code/.git/hooks/applypatch-msg.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/commit-msg.sample",
+        "size": 896,
+        "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437",
+        "release_path": "original_peres_code/.git/hooks/commit-msg.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/fsmonitor-watchman.sample",
+        "size": 4726,
+        "sha256": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0",
+        "release_path": "original_peres_code/.git/hooks/fsmonitor-watchman.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/post-update.sample",
+        "size": 189,
+        "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5",
+        "release_path": "original_peres_code/.git/hooks/post-update.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/pre-applypatch.sample",
+        "size": 424,
+        "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475",
+        "release_path": "original_peres_code/.git/hooks/pre-applypatch.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/pre-commit.sample",
+        "size": 1649,
+        "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b",
+        "release_path": "original_peres_code/.git/hooks/pre-commit.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/pre-merge-commit.sample",
+        "size": 416,
+        "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53",
+        "release_path": "original_peres_code/.git/hooks/pre-merge-commit.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/pre-push.sample",
+        "size": 1374,
+        "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a",
+        "release_path": "original_peres_code/.git/hooks/pre-push.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/pre-rebase.sample",
+        "size": 4898,
+        "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3",
+        "release_path": "original_peres_code/.git/hooks/pre-rebase.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/pre-receive.sample",
+        "size": 544,
+        "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989",
+        "release_path": "original_peres_code/.git/hooks/pre-receive.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/prepare-commit-msg.sample",
+        "size": 1492,
+        "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619",
+        "release_path": "original_peres_code/.git/hooks/prepare-commit-msg.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/push-to-checkout.sample",
+        "size": 2783,
+        "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f",
+        "release_path": "original_peres_code/.git/hooks/push-to-checkout.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/sendemail-validate.sample",
+        "size": 2308,
+        "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92",
+        "release_path": "original_peres_code/.git/hooks/sendemail-validate.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/hooks/update.sample",
+        "size": 3650,
+        "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106",
+        "release_path": "original_peres_code/.git/hooks/update.sample",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/index",
+        "size": 3156,
+        "sha256": "d3e35fafeaddd9c601400cf048432b9b842c69c45fe28bc36e6a77424a979207",
+        "release_path": "original_peres_code/.git/index",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/info/exclude",
+        "size": 240,
+        "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1",
+        "release_path": "original_peres_code/.git/info/exclude",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/logs/HEAD",
+        "size": 794,
+        "sha256": "dc9adc796750d47f7da31a9537844f90f2c5f498e51d0d678b1fdc0c506ddb78",
+        "release_path": "original_peres_code/.git/logs/HEAD",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/logs/refs/heads/main",
+        "size": 794,
+        "sha256": "dc9adc796750d47f7da31a9537844f90f2c5f498e51d0d678b1fdc0c506ddb78",
+        "release_path": "original_peres_code/.git/logs/refs/heads/main",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/logs/refs/remotes/origin/main",
+        "size": 356,
+        "sha256": "97a0c1c2e659eac5d0e9b7d350034a65fea3889d8051076092153fe50c3aca99",
+        "release_path": "original_peres_code/.git/logs/refs/remotes/origin/main",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/00/bd3f959dab0857dcf90c6101ec2a6c5c92d7d3",
+        "size": 2420,
+        "sha256": "186934f64625353759500c1d331a96e2cff1dbd1dec0d67b292f26e3ddc8f209",
+        "release_path": "original_peres_code/.git/objects/00/bd3f959dab0857dcf90c6101ec2a6c5c92d7d3",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/02/8ad73e8d5599bd6cb1ad47fc041c7f66149282",
+        "size": 8326,
+        "sha256": "58cad0abb664d2e10c666ea79f04f2a10821823b3450a46c181629c4f58f8f9f",
+        "release_path": "original_peres_code/.git/objects/02/8ad73e8d5599bd6cb1ad47fc041c7f66149282",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/03/377ad37d19d37fc5de22ece65c670da3ee03e1",
+        "size": 49,
+        "sha256": "e5f3fccaa5c9e0acd20e251ea78bd6a41cc12b5049bf39f023674494c70cf441",
+        "release_path": "original_peres_code/.git/objects/03/377ad37d19d37fc5de22ece65c670da3ee03e1",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/12/aeef3d1eedaef5f74b4d9f837b8b78a921d616",
+        "size": 352,
+        "sha256": "da6038a93df9828d8a5df4e5d4569dc32f68f3b9ee0c873c2ee9e5cafc81e93f",
+        "release_path": "original_peres_code/.git/objects/12/aeef3d1eedaef5f74b4d9f837b8b78a921d616",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/1b/9c39babe41bc12dd5e269f29aa877914856e67",
+        "size": 971,
+        "sha256": "527a011c11c98bc43349c46ae6c9ab7d60c85d54123c18c1c91119d3962660ed",
+        "release_path": "original_peres_code/.git/objects/1b/9c39babe41bc12dd5e269f29aa877914856e67",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/21/c9312dd7b83d2789e5202e5160726c9feb8654",
+        "size": 404,
+        "sha256": "912239622bca4882b5011a6f46647fb26bbda8ac5a34d7ca9adf05165f5c82a2",
+        "release_path": "original_peres_code/.git/objects/21/c9312dd7b83d2789e5202e5160726c9feb8654",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/22/c0e3b384673b13240e21ab49dd446d0aadf914",
+        "size": 168,
+        "sha256": "6603a2f7e405f1df15718b089356c4ce4a10855dd5ac58f48ef29b65b4c04913",
+        "release_path": "original_peres_code/.git/objects/22/c0e3b384673b13240e21ab49dd446d0aadf914",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/2d/c3d46371ab66d0ef843a22e00098cd4731b589",
+        "size": 105,
+        "sha256": "40078d1f0ef084a8db3915afabdc8d4e2be8368e13cf3c85535ffce737ea3e08",
+        "release_path": "original_peres_code/.git/objects/2d/c3d46371ab66d0ef843a22e00098cd4731b589",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/36/ca86c20f94fd97972546fd726a71682006664a",
+        "size": 12211,
+        "sha256": "5ec8b2346d5aac48af3e135b69871b3139d047825d553eb395f2a1dc2b801e01",
+        "release_path": "original_peres_code/.git/objects/36/ca86c20f94fd97972546fd726a71682006664a",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/3c/02d5a887a325bc8d6819f6902ff2bb45d43b20",
+        "size": 1992,
+        "sha256": "a363ed44afaf6096f01b3325ce25eb2715324dd330d0f429592e2dbc183856b2",
+        "release_path": "original_peres_code/.git/objects/3c/02d5a887a325bc8d6819f6902ff2bb45d43b20",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/3f/921183003e2cfb6dc511c880beeec01d610204",
+        "size": 88,
+        "sha256": "c596676eeec68d64f7117aef2f157abbb4aba70c7e6cf39999faffc9cda7cafc",
+        "release_path": "original_peres_code/.git/objects/3f/921183003e2cfb6dc511c880beeec01d610204",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/40/66659c61bf778e5cba422470e512158930d169",
+        "size": 187,
+        "sha256": "ee43026f517d1bc4f49ad2b85a342c402c67a5a565afe751072c562c2d8ea5d3",
+        "release_path": "original_peres_code/.git/objects/40/66659c61bf778e5cba422470e512158930d169",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/50/2acae3f4c848e88795a6d630594ba86e7e5053",
+        "size": 75,
+        "sha256": "3be2d0fb86ec6ee6c91f18b60eab1f77f7a7553dfe5b89b988d0ddef0115f9e4",
+        "release_path": "original_peres_code/.git/objects/50/2acae3f4c848e88795a6d630594ba86e7e5053",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/51/4c10285e023a3b13906116472a1fac08bd9cd0",
+        "size": 653,
+        "sha256": "524383d48cf502bc18be9c6cfb8375ad2e7ceaa9bc2229bdd396a00432673164",
+        "release_path": "original_peres_code/.git/objects/51/4c10285e023a3b13906116472a1fac08bd9cd0",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/57/0cc52ff7fad2f6b33a552b94088b3dfa819345",
+        "size": 2997,
+        "sha256": "036646078408f9bfd9a246cebae64226355091ec6042232c2229df1e704e16c8",
+        "release_path": "original_peres_code/.git/objects/57/0cc52ff7fad2f6b33a552b94088b3dfa819345",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/57/e5cf25f86f494ed977ddc9e51a8b4ce804419a",
+        "size": 44,
+        "sha256": "384d8ae25292bf71108620bd51815ec58563b5cd1180b86d9d737f41a6bc7add",
+        "release_path": "original_peres_code/.git/objects/57/e5cf25f86f494ed977ddc9e51a8b4ce804419a",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/61/39501ccdd0d7355133a4148bd6bd6fe91b9b3b",
+        "size": 3230,
+        "sha256": "09b4f4cf17a1ae571e7a6a2c94c2381bcb53b4367fe305fbc45565a0f7994192",
+        "release_path": "original_peres_code/.git/objects/61/39501ccdd0d7355133a4148bd6bd6fe91b9b3b",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/63/1530129733f172e452ba62f1f8d4d1866875da",
+        "size": 117,
+        "sha256": "dbcda2cbf3892b6739d5d2e589c4447acdc2da2fbe0b14cbca9d2f733d3734d8",
+        "release_path": "original_peres_code/.git/objects/63/1530129733f172e452ba62f1f8d4d1866875da",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/63/3c6b6b8edc63b2ca7131d8d3f30159b9c7f740",
+        "size": 91,
+        "sha256": "ff3170d9c8a30c6acec5133d3162628dd2e91fb405c7f6fdde79854346a15447",
+        "release_path": "original_peres_code/.git/objects/63/3c6b6b8edc63b2ca7131d8d3f30159b9c7f740",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/66/00acce986aad339968c9766b326f02399b3bf7",
+        "size": 70,
+        "sha256": "13cb3d70646fafe2c3b712fa0aa19b2ba607ba0f647dd5b87687423f4bb4e0ef",
+        "release_path": "original_peres_code/.git/objects/66/00acce986aad339968c9766b326f02399b3bf7",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/72/aa45cb64347216e31220951bceb13d9f4acf5f",
+        "size": 73,
+        "sha256": "5a598c5e3cbd02d91e364e0d0cf8f51e54d966a5bbde95b16c3e8f7de5a23cdf",
+        "release_path": "original_peres_code/.git/objects/72/aa45cb64347216e31220951bceb13d9f4acf5f",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/74/82f2ae8799416d1883a5bfee0f907bbfd9401f",
+        "size": 185,
+        "sha256": "9a6fc19a8c69e83af256edd9b8837e3e029160c8e9584c9fcaf6b6077c0c0843",
+        "release_path": "original_peres_code/.git/objects/74/82f2ae8799416d1883a5bfee0f907bbfd9401f",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/7a/145cf342004a15fe067a1c025ac7c072966036",
+        "size": 2013,
+        "sha256": "a7b5d7d59f87cd1281df00c814892967a01f5c5a4ee9204bdc91b9c7fd15e5dc",
+        "release_path": "original_peres_code/.git/objects/7a/145cf342004a15fe067a1c025ac7c072966036",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/7f/63ada6660396512911dd9059621f8efb0750e2",
+        "size": 169,
+        "sha256": "9591000e1c02a91aa7c24419584f7a4278139700615d13055ecc15cb1fe54a37",
+        "release_path": "original_peres_code/.git/objects/7f/63ada6660396512911dd9059621f8efb0750e2",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/8c/bbfdddf977959f17012b4d85e77e962707b456",
+        "size": 206,
+        "sha256": "cbd77521f7ae00b8adf3bf0237c0f254945fcaa59fc77ef745b02c501125747d",
+        "release_path": "original_peres_code/.git/objects/8c/bbfdddf977959f17012b4d85e77e962707b456",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/9c/80973a7467950ab7ce53cc7363ce1a5cad867a",
+        "size": 4165,
+        "sha256": "d4811e3617bb2fbb2e8edd10ba5bb611c697c6023b46cbb73d2c503d2dbc700f",
+        "release_path": "original_peres_code/.git/objects/9c/80973a7467950ab7ce53cc7363ce1a5cad867a",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/9d/0b9a4c9f2aa4b919441e30e9491abd8c1c9157",
+        "size": 47,
+        "sha256": "31d289ba6e1a5b79d42fafc9bcae3aa03a60f95fd46df0d97925c250b88dbe9a",
+        "release_path": "original_peres_code/.git/objects/9d/0b9a4c9f2aa4b919441e30e9491abd8c1c9157",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/a2/6ae37ff2bbfa019c623840023c1033df324158",
+        "size": 254,
+        "sha256": "960246493f8dab1b43b935808c9b1c79bbf9e1790dfd21822dd40e0a0829c067",
+        "release_path": "original_peres_code/.git/objects/a2/6ae37ff2bbfa019c623840023c1033df324158",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/a3/345b1a698ac13823c068ec999f0907cd259a96",
+        "size": 156,
+        "sha256": "c6d41c97b7711fa02c7d59f897ccc5539d93dc60f0e12592e93b8b895ad13637",
+        "release_path": "original_peres_code/.git/objects/a3/345b1a698ac13823c068ec999f0907cd259a96",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/ad/0b50e37ea620ae7cee5cadbda351837479a60c",
+        "size": 90,
+        "sha256": "eb803d01cbf636164bda992e737279c2709f1871065046fefaefc8938e57c815",
+        "release_path": "original_peres_code/.git/objects/ad/0b50e37ea620ae7cee5cadbda351837479a60c",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/b0/4c3376d889bdc41e36ca4d1ca51d4d652598b1",
+        "size": 1828,
+        "sha256": "c2b4f9edd33c9564f498915039cee694d724e3f3315f5e124603dcb040996024",
+        "release_path": "original_peres_code/.git/objects/b0/4c3376d889bdc41e36ca4d1ca51d4d652598b1",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/b4/1f9cd2bd21340e2a947fe34db5cbef9bb30fc6",
+        "size": 62,
+        "sha256": "37aaba8989ce4c4e3050cca3df60e1816e3ed6fa1e3a351403618fead35fdf22",
+        "release_path": "original_peres_code/.git/objects/b4/1f9cd2bd21340e2a947fe34db5cbef9bb30fc6",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/b5/547da76c5eb50bab88f64bbbab3684e0619eba",
+        "size": 404,
+        "sha256": "61c367a90799a3808fbbd248dff625f903cbdb7e941b5aa5e22a44eeb0568fed",
+        "release_path": "original_peres_code/.git/objects/b5/547da76c5eb50bab88f64bbbab3684e0619eba",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/b9/248fe838010db4458aac5f6a0d159941340b4a",
+        "size": 316384,
+        "sha256": "eb52b70285e060dbcf489e910f75a392876d4d46f45d4ba57428a58853769a14",
+        "release_path": "original_peres_code/.git/objects/b9/248fe838010db4458aac5f6a0d159941340b4a",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/bd/3d9bf021f3395dbbec63158323a2a977b7dd00",
+        "size": 160,
+        "sha256": "46d043157e05494d825b38d366906906f430ccb7e2975343e8699612078be3e2",
+        "release_path": "original_peres_code/.git/objects/bd/3d9bf021f3395dbbec63158323a2a977b7dd00",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/be/2247cbe4d688fc5a5f81dbdc07c857b32dd3e9",
+        "size": 54,
+        "sha256": "87a612ef7215fe4148330a63cbe7054e1ba81203b3d25cec3c9b1952eac4d92b",
+        "release_path": "original_peres_code/.git/objects/be/2247cbe4d688fc5a5f81dbdc07c857b32dd3e9",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/bf/33db16705c009ef7c934e02a8b51a0aa30c623",
+        "size": 66,
+        "sha256": "9c390e96ae0c31d137661d574b924ef0480d0802ebd573acca7ea950eb79dc6a",
+        "release_path": "original_peres_code/.git/objects/bf/33db16705c009ef7c934e02a8b51a0aa30c623",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/bf/8fe5ebfc9e2e6ef8f9c1af8b09ba4576aac1e4",
+        "size": 1919,
+        "sha256": "daca4c01c5c20f55b7ba8dd13f10ce6dbd2ee9d24b12196fbd2b893490e50f9f",
+        "release_path": "original_peres_code/.git/objects/bf/8fe5ebfc9e2e6ef8f9c1af8b09ba4576aac1e4",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/c6/8e498dadc6a28d27c523bcf0c4ee7d10f08900",
+        "size": 187,
+        "sha256": "c56c511ea92402a5b8cc624b9a2f9ae6c1d18317910063c4899d2a9335818560",
+        "release_path": "original_peres_code/.git/objects/c6/8e498dadc6a28d27c523bcf0c4ee7d10f08900",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/cd/29d7279ce596b5d8345a8dbb99b50eb06bf954",
+        "size": 6718,
+        "sha256": "1a457b50e87694b0abc252e978789f4af22953b0e3a3a810a3717543a7087f71",
+        "release_path": "original_peres_code/.git/objects/cd/29d7279ce596b5d8345a8dbb99b50eb06bf954",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/d3/0dc91ed9014ce596601d55c19aa1916a0657be",
+        "size": 961,
+        "sha256": "33f4975f68106034903002067d7b0380c8e9419e6bd04ecc6d4c101f7e995a21",
+        "release_path": "original_peres_code/.git/objects/d3/0dc91ed9014ce596601d55c19aa1916a0657be",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/d8/3b4cfd905630efcb8c0af4088d7107a25617bf",
+        "size": 185,
+        "sha256": "bda79822ffa92ed6d9227a4ca8010e2f024042e548906c30928f024daa25e97c",
+        "release_path": "original_peres_code/.git/objects/d8/3b4cfd905630efcb8c0af4088d7107a25617bf",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/df/204d3fe67e4b937baf6c361e3e11fcb4bb8aa1",
+        "size": 7932,
+        "sha256": "5b3c9657d1a0252a5c55cf26c7b86ce05ab400b92022966c8ef754bc4135aed1",
+        "release_path": "original_peres_code/.git/objects/df/204d3fe67e4b937baf6c361e3e11fcb4bb8aa1",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/df/5df501205ebd03d3edaa1726d2b49980f912ea",
+        "size": 168,
+        "sha256": "4498bc3b76cab056360ae359c2b6de70bd33c95b352f24d9a45829801ec8b43d",
+        "release_path": "original_peres_code/.git/objects/df/5df501205ebd03d3edaa1726d2b49980f912ea",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/e0/0f1d7dca40e88522fde72fd9ae45440c13a7e8",
+        "size": 191,
+        "sha256": "2c24688490a0d9bcb199a69937b33662e572a0edf0b0620a84595b5eaee2ef32",
+        "release_path": "original_peres_code/.git/objects/e0/0f1d7dca40e88522fde72fd9ae45440c13a7e8",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/e1/94547fbdee265ec84f68fa9f6b3b9c516e2d2d",
+        "size": 7989,
+        "sha256": "da1886a70f3cb863f6a6c50a26383f7613ecff3f5818af91027a6718658f911c",
+        "release_path": "original_peres_code/.git/objects/e1/94547fbdee265ec84f68fa9f6b3b9c516e2d2d",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/e8/138a239456b5cd3edb2be06b0520526b180ad9",
+        "size": 269,
+        "sha256": "d456892015c9093f75f9ae599b21d319f3663c73c167ada3490099c5817efa8d",
+        "release_path": "original_peres_code/.git/objects/e8/138a239456b5cd3edb2be06b0520526b180ad9",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/f9/cf8feec03789d7e43fe9750a1f5f0e5e2bbc65",
+        "size": 2681,
+        "sha256": "ab69d5bf69a2444a6b82f9b4d2bd32b7dbb739f67856282bb626ac40aa545f33",
+        "release_path": "original_peres_code/.git/objects/f9/cf8feec03789d7e43fe9750a1f5f0e5e2bbc65",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/objects/fa/dacfba7a72f74fb439c21b69b85191907d7585",
+        "size": 1088,
+        "sha256": "b27082af9a508a516b507f6cd58d461291ed898a7f0fccb04d36d1c34b1e2919",
+        "release_path": "original_peres_code/.git/objects/fa/dacfba7a72f74fb439c21b69b85191907d7585",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/refs/heads/main",
+        "size": 41,
+        "sha256": "1ff8035a8a93a34ab0fb55e5dbd7178b2a8e9efff6093fe6b964c89424b73630",
+        "release_path": "original_peres_code/.git/refs/heads/main",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.git/refs/remotes/origin/main",
+        "size": 41,
+        "sha256": "1ff8035a8a93a34ab0fb55e5dbd7178b2a8e9efff6093fe6b964c89424b73630",
+        "release_path": "original_peres_code/.git/refs/remotes/origin/main",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/.gitignore",
+        "size": 94,
+        "sha256": "95ab3e23b970f2f0a81f644ea3e92f8d496d1be4d12fedff26e166e248cefad5",
+        "release_path": "original_peres_code/.gitignore"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/cluster_run.sh",
+        "size": 131,
+        "sha256": "dbda69f9f15eb6c22199101aa41739c3f2512838b6c1de089c3b8894bd299eb7",
+        "release_path": "original_peres_code/cluster_run.sh"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/exact_dual.py",
+        "size": 1613,
+        "sha256": "2dc708af35883cd025684dcaf8406f640a4ca03b89c138f8a8de841143e20217",
+        "release_path": "original_peres_code/common/exact_dual.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/theta_exact.py",
+        "size": 5572,
+        "sha256": "c710f7a7518d783bb351dd6aa2023dffa1a668e172f73b2f54fdb1a0b346d393",
+        "release_path": "original_peres_code/common/theta_exact.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/theta_solver.py",
+        "size": 4912,
+        "sha256": "76fe504ee939fc419d82f961c6a1730da0bc5226d469c9feeecd204605226c63",
+        "release_path": "original_peres_code/common/theta_solver.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/__init__.py",
+        "size": 51,
+        "sha256": "95935e98c80836ebb0a5ec79ad379b0e225c994b28cd1cfde6d4870d9a3845e3",
+        "release_path": "original_peres_code/common/__init__.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/__pycache__/exact_dual.cpython-313.pyc",
+        "size": 2247,
+        "sha256": "5ff0f43a92e5ce2da3d2ac796ca2a9e64df6fd0164c65ab8002d2a1f04d5a6e8",
+        "release_path": "original_peres_code/common/__pycache__/exact_dual.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/__pycache__/theta_exact.cpython-313.pyc",
+        "size": 8181,
+        "sha256": "e9c460df2afb4ac1e3ef83677795a4f49d08e66551100b0ba01b6c9df3e29155",
+        "release_path": "original_peres_code/common/__pycache__/theta_exact.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/__pycache__/theta_solver.cpython-313.pyc",
+        "size": 7874,
+        "sha256": "332cc76db7ff1145090d4493752ffc228d507e87be26b3e09f5d79a8da3d28f7",
+        "release_path": "original_peres_code/common/__pycache__/theta_solver.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/common/__pycache__/__init__.cpython-313.pyc",
+        "size": 255,
+        "sha256": "9a1bf5b6c5f344ee63f673c9d97881ddb14d5b9e4cccdfb367cc9386a51fc8a9",
+        "release_path": "original_peres_code/common/__pycache__/__init__.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/expected/basic_counts.csv",
+        "size": 260,
+        "sha256": "76419800fc25362d4dde8e80fa84811172eb0327934f6dd46be38020997f6d75",
+        "release_path": "original_peres_code/expected/basic_counts.csv"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/expected/basic_graphs_upto_n18_D7.g6",
+        "size": 560782,
+        "sha256": "e91c4caf07ec9e0b48684381fc58c8ded0041fb650dfc0da0b19cf613073b957",
+        "release_path": "original_peres_code/expected/basic_graphs_upto_n18_D7.g6"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/expected/ceg18.g6",
+        "size": 29,
+        "sha256": "11c5595bb8216196e695fe16c40c38f7d01cc3c5fea4e73d924551b0132d3e81",
+        "release_path": "original_peres_code/expected/ceg18.g6"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/expected/extra_edge_statistics.json",
+        "size": 494,
+        "sha256": "dcf15aa6470c562c91c5605ef55f1e800db2517a411c1ee68d6442a1e30a55ea",
+        "release_path": "original_peres_code/expected/extra_edge_statistics.json"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/expected/ghz_graphs.g6",
+        "size": 50,
+        "sha256": "05416c4b46f86238244b521b53f263388cfb59dfb639a7e6237e1683924762df",
+        "release_path": "original_peres_code/expected/ghz_graphs.g6"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/expected/obstructions.g6",
+        "size": 89,
+        "sha256": "38fd2c1ea809193254316e2de3e54d5e5ffcd0b53e78c93ae943a505955ac972",
+        "release_path": "original_peres_code/expected/obstructions.g6"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/basic_graphs.py",
+        "size": 12514,
+        "sha256": "9aef416e16b313b2f7cca9d4acb3cd2ede842a7f979518e516d6afdd59b1e526",
+        "release_path": "original_peres_code/four_dimensional_search/basic_graphs.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/extra_edges.py",
+        "size": 6399,
+        "sha256": "d979854e097a77b9b9c489e838a747a03e2f2072a21b4e103e5419b1435fc21e",
+        "release_path": "original_peres_code/four_dimensional_search/extra_edges.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/extra_edge_core.py",
+        "size": 41287,
+        "sha256": "ec4744926875aec5154ad80201a24a8d8921a256ef8123de9217a02ce783762d",
+        "release_path": "original_peres_code/four_dimensional_search/extra_edge_core.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/graph_tools.py",
+        "size": 5732,
+        "sha256": "d6d8d5b2272a25366806b42039890fbdcb591a0e4d11ea44022dfdb57afd6242",
+        "release_path": "original_peres_code/four_dimensional_search/graph_tools.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/__init__.py",
+        "size": 60,
+        "sha256": "5c53c144311fae6dada164ed852c1013260facd24584c16979e3391c739f7566",
+        "release_path": "original_peres_code/four_dimensional_search/__init__.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/__pycache__/basic_graphs.cpython-313.pyc",
+        "size": 20492,
+        "sha256": "2a13c1669e0dff82d7af2a375ca91c5d7a6f4937081f498bc02b6648c1a46bed",
+        "release_path": "original_peres_code/four_dimensional_search/__pycache__/basic_graphs.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/__pycache__/graph_tools.cpython-313.pyc",
+        "size": 8090,
+        "sha256": "4b20b213d754e8f190bef14b4b9c3cb0a1cb7b1d25612a9bde52a773cd530566",
+        "release_path": "original_peres_code/four_dimensional_search/__pycache__/graph_tools.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/four_dimensional_search/__pycache__/__init__.cpython-313.pyc",
+        "size": 281,
+        "sha256": "6d1a1db2d2183a1e36ffac3916a22188935e801374778a7748134d6abc983291",
+        "release_path": "original_peres_code/four_dimensional_search/__pycache__/__init__.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/ghz_search/core.py",
+        "size": 19849,
+        "sha256": "136ade9335964367cb286c8672f47c9b6dd0734c824ef04f7f72509e063bf7cd",
+        "release_path": "original_peres_code/ghz_search/core.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/ghz_search/search.py",
+        "size": 7898,
+        "sha256": "638c0253b3e9f2d31b510937f67677e3f5c25b06bafa3e1be899e315ac8f1959",
+        "release_path": "original_peres_code/ghz_search/search.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/ghz_search/__init__.py",
+        "size": 34,
+        "sha256": "7fafab29c39ecacf0bada49506aee3cab2aae258bb20180da4e20e02068dfba9",
+        "release_path": "original_peres_code/ghz_search/__init__.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/ghz_search/__pycache__/core.cpython-313.pyc",
+        "size": 29226,
+        "sha256": "544ff754eb740f350a431fa0007e30bfd4cc83e532bd07e3745232a1a884e73f",
+        "release_path": "original_peres_code/ghz_search/__pycache__/core.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/ghz_search/__pycache__/search.cpython-313.pyc",
+        "size": 12244,
+        "sha256": "fddc564c6d64d9b436bd3ecd4c8ebe52b82c9a10ba3d790874e8761e3fe8a1dd",
+        "release_path": "original_peres_code/ghz_search/__pycache__/search.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/ghz_search/__pycache__/__init__.cpython-313.pyc",
+        "size": 242,
+        "sha256": "91aa4229964a26d630ccf190dc96ff451c02df74420edf322270f443d41694d3",
+        "release_path": "original_peres_code/ghz_search/__pycache__/__init__.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/gram_analysis/analyze.py",
+        "size": 8707,
+        "sha256": "0f62f080cd2dfc3ba2d6cb64213b61c9015963b10d8df2e6a5b775d99c27ab6d",
+        "release_path": "original_peres_code/gram_analysis/analyze.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/gram_analysis/__init__.py",
+        "size": 58,
+        "sha256": "c0bd39cb2a43637ba12b4457c7c4dc0d6e54586ee8651bba8f45811ded289a9c",
+        "release_path": "original_peres_code/gram_analysis/__init__.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/gram_analysis/__pycache__/analyze.cpython-313.pyc",
+        "size": 12902,
+        "sha256": "b7a3c73825c81675df480428294350f8adc69dbfd7b0e2678b0e0ea1e243a140",
+        "release_path": "original_peres_code/gram_analysis/__pycache__/analyze.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/gram_analysis/__pycache__/__init__.cpython-313.pyc",
+        "size": 269,
+        "sha256": "039507515cbb16fb64925741bdba083c5400f5abfe4d66e40e68b18bef1d6811",
+        "release_path": "original_peres_code/gram_analysis/__pycache__/__init__.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/obstruction_search/geometry.py",
+        "size": 27990,
+        "sha256": "063e3be0b98e853e16ebf83662130f31051bcee90639f454d4d83a028b2d376f",
+        "release_path": "original_peres_code/obstruction_search/geometry.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/obstruction_search/real_solver.py",
+        "size": 21718,
+        "sha256": "047afe8e702deb2a98df45d360ab1d32164bb4c6aedf8563e8c7cffcbf9cc87b",
+        "release_path": "original_peres_code/obstruction_search/real_solver.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/obstruction_search/search.py",
+        "size": 563,
+        "sha256": "a6fc6ccdd288e3bc6c591298f39b5fc0b176137c0b3029c1201bdd1d1583745b",
+        "release_path": "original_peres_code/obstruction_search/search.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/obstruction_search/search_core.py",
+        "size": 25985,
+        "sha256": "0db8c2eb0c044f6c0c1132f32018bf0ee7dd7c4b76e532829a80754f51a8f83d",
+        "release_path": "original_peres_code/obstruction_search/search_core.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/obstruction_search/__init__.py",
+        "size": 49,
+        "sha256": "549e914396009d082fb0b4637d8e7f32ae9ebff07d3ee494b6cab6f80d203751",
+        "release_path": "original_peres_code/obstruction_search/__init__.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/README.md",
+        "size": 5787,
+        "sha256": "eac39eaf06ab63adc2a5e5437626db52507bb844ac5647e6ee67e2eb1f0adb8b",
+        "release_path": "original_peres_code/README.md"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/reproduce.py",
+        "size": 2577,
+        "sha256": "1d9abb724b081fdde6ce4f9aea9d3cb79f2c19e298583138b061050c5e40ea98",
+        "release_path": "original_peres_code/reproduce.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/requirements.txt",
+        "size": 39,
+        "sha256": "cb3ea443d4eb78d830b5396afe224f82f40b74f6a52e0d57f743dd87d27fbc35",
+        "release_path": "original_peres_code/requirements.txt"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/tests/smoke_test.py",
+        "size": 2072,
+        "sha256": "5d29e5222d1f4aad40011444e059890d17206d79c82b3b89df3e0d1229897fc4",
+        "release_path": "original_peres_code/tests/smoke_test.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/tests/__init__.py",
+        "size": 61,
+        "sha256": "0114cc9c71cb2b73b686c260df0d3b784f39ef57a4458090d3e6766263402584",
+        "release_path": "original_peres_code/tests/__init__.py"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/tests/__pycache__/smoke_test.cpython-313.pyc",
+        "size": 4256,
+        "sha256": "55808ae306791e49c0db21ba974c0b6673be1578c09dbe6e5b0bbbaafd5eaf5d",
+        "release_path": "original_peres_code/tests/__pycache__/smoke_test.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/tests/__pycache__/__init__.cpython-313.pyc",
+        "size": 264,
+        "sha256": "53bc10d5f94540d9201fbddbbb4cbcceaf043f6903565b8c0500f0601f683d5c",
+        "release_path": "original_peres_code/tests/__pycache__/__init__.cpython-313.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "2026-09-28_reproducible_code_v2/VERSION.md",
+        "size": 1605,
+        "sha256": "a1ca91bbf7e97847a42d0c578b4c09f04f2ea3cb6d971e825c59e29d1562a434",
+        "release_path": "original_peres_code/VERSION.md"
+      }
+    ]
+  },
+  {
+    "archive": "ks3-independent-review.zip",
+    "sha256": "6ee1978c2dd3b569de2cf17a4f53b69bbdd9879f9551974ee0420c732175c284",
+    "bytes": 20207,
+    "entries": [
+      {
+        "path": "independent_review/START_HERE.txt",
+        "size": 3665,
+        "sha256": "1eb906b833e63c7ef3c086f77efa8ed0663cdf0ce7b1b04dd4f1c27b062dbaa2",
+        "release_path": "legacy_ks3_independent_review/START_HERE.txt"
+      },
+      {
+        "path": "independent_review/proof.txt",
+        "size": 8949,
+        "sha256": "4c310194305ad3dc0865f68a522b00559584856a74b3a4b83a28c0e094888608",
+        "release_path": "legacy_ks3_independent_review/proof.txt"
+      },
+      {
+        "path": "independent_review/verify.cpp",
+        "size": 14687,
+        "sha256": "7c0f229a6bbfa6910ecd9410513ab19d87baf67c2d07a12912b8dbd9313f6862",
+        "release_path": "legacy_ks3_independent_review/verify.cpp"
+      },
+      {
+        "path": "independent_review/SHA256SUMS",
+        "size": 866,
+        "sha256": "efc7dd2598c8fe4fc699847674b795b6c64b0ca1b4c05c54e5caa4093b100343",
+        "release_path": "legacy_ks3_independent_review/SHA256SUMS"
+      },
+      {
+        "path": "independent_review/reference/README.txt",
+        "size": 4238,
+        "sha256": "20990b33743b7208a699f4bd877a9010807b5d0037d311314976e21fac366fa0",
+        "release_path": "legacy_ks3_independent_review/reference/README.txt"
+      },
+      {
+        "path": "independent_review/reference/survivor.g6",
+        "size": 25,
+        "sha256": "9b7805053bab6423a9f7251532a6049b45123d002e52451dc6c6062212f0701f",
+        "release_path": "legacy_ks3_independent_review/reference/survivor.g6"
+      },
+      {
+        "path": "independent_review/reference/census.cpp",
+        "size": 4314,
+        "sha256": "41e048f151ec950ad107fca9c7cc4265fc0de1ecf524b0b1778f6d62b2a4b3cd",
+        "release_path": "legacy_ks3_independent_review/reference/census.cpp"
+      },
+      {
+        "path": "independent_review/reference/direct.cpp",
+        "size": 8049,
+        "sha256": "bcea6e610cb073a0f733581a28aa2914301e21715f7668288732c71dda67052b",
+        "release_path": "legacy_ks3_independent_review/reference/direct.cpp"
+      },
+      {
+        "path": "independent_review/reference/check_survivors.py",
+        "size": 2585,
+        "sha256": "b3ee27b877e00c2fe1d85649b3647efba4f769674c3643ab84829b6f723460bc",
+        "release_path": "legacy_ks3_independent_review/reference/check_survivors.py"
+      },
+      {
+        "path": "independent_review/reference/verify.stdout.txt",
+        "size": 279,
+        "sha256": "bf22099dec0432a8cd4b770048c66c98aea5bc09f2a06e0a5e4ae77671582fa8",
+        "release_path": "legacy_ks3_independent_review/reference/verify.stdout.txt"
+      },
+      {
+        "path": "independent_review/reference/verify.stderr.txt",
+        "size": 305,
+        "sha256": "f60da841f77d2456dc4197d34ec722470ab9dbbd46f32a1834c13711fc8eb6d3",
+        "release_path": "legacy_ks3_independent_review/reference/verify.stderr.txt"
+      }
+    ]
+  },
+  {
+    "archive": "lbpc21_dimension6_uniqueness_reproducible.zip",
+    "sha256": "21589e46a2f2dd9cd15a497d2c6ab8cce0a6375ab35937fd774c59e06d8fb60b",
+    "bytes": 10989731,
+    "entries": [
+      {
+        "path": "lbpc21_reproducibility/README.md",
+        "size": 4466,
+        "sha256": "ed8a206c8a7564f61953c58f8d224c9635d21d8c58a1804856ffe0e7ba4ede2f",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/README.md",
+        "distributed_sha256": "78656e88fa67d2c1bc229e58ac470e5ee06ff0422a3dcde33445baee651d3a35",
+        "change_scope": "Code-only distribution navigation or checksum metadata; computational algorithms and evidence unchanged"
+      },
+      {
+        "path": "lbpc21_reproducibility/SHA256SUMS",
+        "size": 6969,
+        "sha256": "2ef13e2774fbc5789382d66c6bcebc2449afefe46312a475e2e0cb8a1e6be943",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/SHA256SUMS",
+        "distributed_sha256": "1835a2746e68ad4b38fcf46f3bbf74953e4674b79d7bf758f776a26f3a09beaa",
+        "change_scope": "Code-only distribution navigation or checksum metadata; computational algorithms and evidence unchanged"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/independent_extensions/coverage.md",
+        "size": 4545,
+        "sha256": "d2a51e07e98f8c91d6b5edc4159e148b4cb05ebeba011e773787ea6c02089799",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/independent_extensions/coverage.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/independent_extensions/independent.log",
+        "size": 200,
+        "sha256": "ee0e9e45e632778b77cee2cfde9d5b26dc85204ae67ef4a82f1365d6dc6a6449",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/independent_extensions/independent.log"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/independent_extensions/independent_extensions.py",
+        "size": 6017,
+        "sha256": "94115ed05e6beb382b33b7371b0023325b1493d4a09ac6116c41bcbf0fd4b5cd",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/independent_extensions/independent_extensions.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/moment_witnesses/README.md",
+        "size": 3266,
+        "sha256": "0a374d9f45f074bbd417378f043312b521be9a8f541ccaa30005d8362fc10bfb",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/moment_witnesses/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/moment_witnesses/certificates.json.gz",
+        "size": 125536,
+        "sha256": "1252acd8687067844a90f98be70daed488a23440814c0b8128ef362a96201eb5",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/moment_witnesses/certificates.json.gz"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/moment_witnesses/check.py",
+        "size": 5003,
+        "sha256": "874c1d9fb446f0a989fcda12b601110a52bf9518c71b1661e76c3333e52b1056",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/moment_witnesses/check.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/moment_witnesses/generate.py",
+        "size": 4742,
+        "sha256": "e3bd1bbe330a9b4de8f901ea55c9269dccfbb849fc49eb1cf4e625a8406bdce3",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/moment_witnesses/generate.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/second_search/README.md",
+        "size": 1356,
+        "sha256": "967232ab9a9cc3ccd9fb4e0cf3c8b46f2b6e382f6e16f195820f3361b7e74517",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/second_search/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/second_search/completed.txt",
+        "size": 506,
+        "sha256": "5b20c29860874b85306734bc3af6f3ee36798dc10f6ce00af16837e62fc20c84",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/second_search/completed.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/checks/second_search/replay.py",
+        "size": 5877,
+        "sha256": "721984fcd6e7817515ccd726f1fa26b7667901c60a1565e8730bd12aa3d36f4e",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/second_search/replay.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/coordinates/README.md",
+        "size": 1830,
+        "sha256": "50f6795e09d66111e932fcaac83ff6d08bd16ba47da84be0c9032bf879d8fd85",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/coordinates/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/coordinates/check.py",
+        "size": 2439,
+        "sha256": "51125e75da411966da7569d0652bdcc18cedc276fb32a6319f6d16df1c8321be",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/coordinates/check.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/coordinates/derive.py",
+        "size": 2837,
+        "sha256": "28332b1f2b1651ad3a55a5bb26d96974101190135328a1f73a060911825f86f5",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/coordinates/derive.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/coordinates/rays.txt",
+        "size": 325,
+        "sha256": "4119728021491766d594fa3594329940fce7d4756bb578e01bb3dd59f337de7d",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/coordinates/rays.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/coordinates/report.txt",
+        "size": 287,
+        "sha256": "de6494ec22e7f43cf27374e05598139b3406b5de67078bf9b8364a7ea8459546",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/coordinates/report.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/direct/README.md",
+        "size": 7090,
+        "sha256": "7ce6b18447270b03da5ffa3aab54fb76adf2486a31a96d09b3646360e9d1088c",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/direct/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/direct/basic10.cpp",
+        "size": 5931,
+        "sha256": "285475f60c49e713f19ec23d9bae686547acb88d50121265211241791fa17e72",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/direct/basic10.cpp"
+      },
+      {
+        "path": "lbpc21_reproducibility/direct/extension.inc",
+        "size": 4661,
+        "sha256": "222aafb008fc44fd568151779c0833742c2dc25b6a25f8669498a9942dd89681",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/direct/extension.inc"
+      },
+      {
+        "path": "lbpc21_reproducibility/direct/replay.py",
+        "size": 3065,
+        "sha256": "a281dbd4a9f70f3619cfb8dfa82dd0a775f7da175bb463d6abbba350c8fa1d87",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/direct/replay.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/direct/terminals.rows.gz",
+        "size": 52443,
+        "sha256": "ba100157f1f4a5388d6d527cec57290c99805ebda7fa5ce8efdb2f9f48718dc6",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/direct/terminals.rows.gz"
+      },
+      {
+        "path": "lbpc21_reproducibility/direct/verdicts.tsv",
+        "size": 23347,
+        "sha256": "ad7bf9c872cf090545c80ba1680ec6cd56ea35454dc56207cb6d1ee0693b6ec8",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/direct/verdicts.tsv"
+      },
+      {
+        "path": "lbpc21_reproducibility/direct/verify.py",
+        "size": 7327,
+        "sha256": "f0b655d249b9967fcc0e9adeed6326769a2c3f1b9c6d64cf77be172ec592c584",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/direct/verify.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/gram_witnesses/README.md",
+        "size": 1904,
+        "sha256": "d8cc3e606030d38f7070461416c01fd34c889baa85e25e925a0527704a982265",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/gram_witnesses/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/gram_witnesses/gram_check.py",
+        "size": 5365,
+        "sha256": "0cda7bbb1ea3a99d36cc34e94034691b8e653494d46e81d39dad99d9d1a45248",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/gram_witnesses/gram_check.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/gram_witnesses/report.txt",
+        "size": 657,
+        "sha256": "1acf1ae12986e054e51240f8f571cbaddd064dc09eb368b6a14e1bbf346eee9e",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/gram_witnesses/report.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/gram_witnesses/templates.json",
+        "size": 4948,
+        "sha256": "263ec0760cd5516e5653e4667c2a0deb0ba5bd537adc32b6d13f8e5d019ab1fc",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/gram_witnesses/templates.json"
+      },
+      {
+        "path": "lbpc21_reproducibility/logs/environment.txt",
+        "size": 183,
+        "sha256": "c565bafce63aa762f58cb101d10fab5e3ef74b365ad6693b51ff65e49de09440",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/logs/environment.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/logs/full.log",
+        "size": 4875,
+        "sha256": "6c044c3da4883dfe7ec9d15037c4dcc821ee839e08087cf07b06496a8f5281b9",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/logs/full.log"
+      },
+      {
+        "path": "lbpc21_reproducibility/logs/quick.log",
+        "size": 1629,
+        "sha256": "937a7dfb15a5d5dc6f595cb84bd1dcdc9a57f225572a2a139d1912a8b68e7e8a",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/logs/quick.log"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/basic.cpp",
+        "size": 5931,
+        "sha256": "d4f634cc996f6ecf6adc703cde10b51f698581173b03985a1757f3946c32dd09",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/basic.cpp"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/basic_independent.cpp",
+        "size": 5211,
+        "sha256": "351d29ce4c8eee879ea21e36470848b7f9b338265f55bf9910a72f4a8de6098f",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/basic_independent.cpp"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/check_geometry.py",
+        "size": 5664,
+        "sha256": "0ee97d7560ffb5d073333c8a962601317c42279d8fb20c3b7b74c5c876794777",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/check_geometry.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/expected/degree9_candidates.txt",
+        "size": 301,
+        "sha256": "6af9d7fc077f5872afdd88cff75a782386f36278ce91107ee86af66cba2981f8",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/expected/degree9_candidates.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/expected/degree9_roots.txt",
+        "size": 10270,
+        "sha256": "d76719401d58773455f20f77e021e70942938d9a5576792d14bccb31f7539155",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/expected/degree9_roots.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/expected/replay-output.txt",
+        "size": 357,
+        "sha256": "f5e3c892de7fccca21846b76bd2f8600a15211ea29d0699d078f010a0e985aa3",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/expected/replay-output.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/extension.inc",
+        "size": 4653,
+        "sha256": "f79e8cefa7a190464fec1fa5f1e4548979c633940b08475b17eeef5d1db1b288",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/extension.inc"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/extension_labeled.inc",
+        "size": 4715,
+        "sha256": "44a0533796435501425f2f6e8583035fb0398efcc4d8fbdacb5fc51cdbe8ea1e",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/extension_labeled.inc"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/lower_bound/README.md",
+        "size": 4928,
+        "sha256": "a1a1b9abaf3290714b681cc81114c6b11708539ff3dc2e8b5581cb9f7cc6d787",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/lower_bound/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/lower_bound/lower_bound_counts.tsv",
+        "size": 476,
+        "sha256": "660cdcffa210ecd2c0d9291d97a7b334bb67fa5dc036a9d39adb6fd031121081",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/lower_bound/lower_bound_counts.tsv"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/lower_bound/lower_bound_witnesses.json",
+        "size": 1504,
+        "sha256": "12faa76c08b61e05a40df33699d953d714b0f6adfb0327a5426f9bc972f0ccc6",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/lower_bound/lower_bound_witnesses.json"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/lower_bound/replay_lower_bound.log",
+        "size": 1659,
+        "sha256": "c043670d1840bbc2247754be267ca88a3233c577c4bb2d8a7fd7834e48b0042f",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/lower_bound/replay_lower_bound.log"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/lower_bound/replay_lower_bound.py",
+        "size": 6849,
+        "sha256": "9b753ba2e1457fec8a7195858ad23b83d3c1bb8e3883e401b79e05b35131a21e",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/lower_bound/replay_lower_bound.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/original_search/replay.sh",
+        "size": 767,
+        "sha256": "06b39c98c5fc328e8cf88d3f0d8e8269d0fa570c2c7aa5a36c56cc4a6979192c",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/original_search/replay.sh"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/appendix_E_original.pdf",
+        "size": 237529,
+        "sha256": "e981fcb3e77dc60b2e2345e9c7334761f617374906ccec9c248900dc25f2b619",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/appendix_E_original.pdf",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/appendix_E_original.tex",
+        "size": 6057,
+        "sha256": "ea018b11c8627bc5234dd7ebd4b735e940573979869704932c1278595bb92dbf",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/appendix_E_original.tex",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/appendix_E_standalone.tex",
+        "size": 619,
+        "sha256": "8b41d9c6fe75805f52985f066365088eae6a02540a1dd40106207a3ed34843a6",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/appendix_E_standalone.tex",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/geometry_audit_zh.md",
+        "size": 5164,
+        "sha256": "fbca154a1af2aed9224c8a0df3d00bb7228eb7152d02df169e15ebf5c65d7a15",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/geometry_audit_zh.md",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/manuscript_dependencies.tex",
+        "size": 29409,
+        "sha256": "c2ac4c62e1fa535c976bbee1f255e6bea9defcade0043c67bf23d39690a477ab",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/manuscript_dependencies.tex",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/original_proof_note.md",
+        "size": 6883,
+        "sha256": "d7106e28ede2fb225957a724906e535a0896a1153767819b5455e879675f928d",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/original_proof_note.md",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/proof_zh.md",
+        "size": 9053,
+        "sha256": "48e960cd80f48593357b8bb238291e231228e4fc4922303da028b17016bde40a",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/proof_zh.md",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/proof_zh.pdf",
+        "size": 298454,
+        "sha256": "8cc8708eff88b9470e1c84e9bc52b9f4f150e22154d4ca814ad9f6428168667d",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/proof_zh.pdf",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/proof/residual_gram.md",
+        "size": 1646,
+        "sha256": "49ed75aee5851d0d413dacc1fda02e061f164fdb0c0ca37986becc6fcb840203",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/proof/residual_gram.md",
+        "omitted": "Manuscript/proof document retained locally outside GitHub at the authors request; computational sources and evidence remain distributed"
+      },
+      {
+        "path": "lbpc21_reproducibility/provenance/sources.md",
+        "size": 1016,
+        "sha256": "9870e44dc2aa790c9be8b3f25a6eb20cdb8ce855c913a7f0784d646d235cc340",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/provenance/sources.md",
+        "distributed_sha256": "a55586f60a4c0512f063b64109a71ab06dbeddd6fca234689ab5335addcc7fae",
+        "change_scope": "Code-only distribution navigation or checksum metadata; computational algorithms and evidence unchanged"
+      },
+      {
+        "path": "lbpc21_reproducibility/replay.sh",
+        "size": 2479,
+        "sha256": "66b16178fb1ad0a1966f380c23682c003ff46c39ae760287fa76776a401ce75d",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/replay.sh"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/README.md",
+        "size": 7504,
+        "sha256": "62b6ac36db41980ff0d0ed05da778d50e84613c8ac629fd07e7522d0cc742152",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/dual.jsonl",
+        "size": 22177,
+        "sha256": "3c9a5dbf5d3dd8479e0deafdbce2b79cf4a168175dbdc332333a0806bf0c39ab",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/dual.jsonl"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/expected_census.txt",
+        "size": 102,
+        "sha256": "ea8d16b56dadcb1b6548a0dfb35da4c9fdd599a1fb29cb84132aa5b80c5e45bf",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/expected_census.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/expected_sha256.txt",
+        "size": 146,
+        "sha256": "349ee8085fbb1353a04acb9767afa30f2a7496115c6c45cb60fe850251e1eaa0",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/expected_sha256.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/grams/H1.txt",
+        "size": 437,
+        "sha256": "3bf1a97f8b09ccff70bf1c5dae8d47e3d8649c94e7ba10e51b31819135dd5f18",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/grams/H1.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/grams/H2.txt",
+        "size": 437,
+        "sha256": "3bf1a97f8b09ccff70bf1c5dae8d47e3d8649c94e7ba10e51b31819135dd5f18",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/grams/H2.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/grams/H3.txt",
+        "size": 439,
+        "sha256": "c2c9c0b54feb45a89f38f94c0b5f47eb6809abe5f56b60e8644deee5a82e8d0c",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/grams/H3.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/grams/H4.txt",
+        "size": 436,
+        "sha256": "ed24c3c67ae12069359a23549f64699eec7dc75f417bdf333e604631f15e43a1",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/grams/H4.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/grams/H5.txt",
+        "size": 388,
+        "sha256": "24542fa6cd64f6e9bc11f7d5755ddb526d7f728c2ca771519ce432db28918c6b",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/grams/H5.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/linear.cpp",
+        "size": 1995,
+        "sha256": "82444f932c908839c14073fa4cb6da6497046a5c6dffb41c5d95a4252fd1bebe",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/linear.cpp"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/replay-reference.txt",
+        "size": 799,
+        "sha256": "592c9033b5b69ebf48892cdb622718ad9bdcde3b9dddf4ec6549e768c9ae8d75",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/replay-reference.txt"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/replay.sh",
+        "size": 948,
+        "sha256": "c3ebf085afe1b2b083db74ef60d8c83052f4d80c02e9c9501e40e4b57af5a350",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/replay.sh"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/scan.cpp",
+        "size": 2706,
+        "sha256": "ec33399f1e6da173e51befec614b3f3b2041b0ce11a89fec52bf36ca5aa81383",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/scan.cpp"
+      },
+      {
+        "path": "lbpc21_reproducibility/ten_event_audit/verify.py",
+        "size": 4691,
+        "sha256": "ef586d6df463ef64111adeca14d1fcedf14a82f70bfe0838b0ba8be8281909b2",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/verify.py"
+      },
+      {
+        "path": "lbpc21_reproducibility/vendor/COPYRIGHT",
+        "size": 2234,
+        "sha256": "e7e1cb03b4962e46e38084f24ef134dd7582a7f9e19e9cd81145ed6c71bea51c",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/vendor/COPYRIGHT"
+      },
+      {
+        "path": "lbpc21_reproducibility/vendor/README.md",
+        "size": 658,
+        "sha256": "51a11ce8c4ee13563f9963620f20d2182135264f531479aa424ecf23e4aa5c12",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/vendor/README.md"
+      },
+      {
+        "path": "lbpc21_reproducibility/vendor/nauty2_9_3.tar.gz",
+        "size": 5496724,
+        "sha256": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/vendor/nauty2_9_3.tar.gz"
+      },
+      {
+        "path": "lbpc21_reproducibility/vendor/sympy_mpmath_sources.zip",
+        "size": 6838988,
+        "sha256": "147ff5ed0d91ad8d6a9eeee650db3a1e7fd2fabb20c96665dceb67f412ce89ca",
+        "release_path": "lbpc21_dimension6_uniqueness/lbpc21_reproducibility/vendor/sympy_mpmath_sources.zip"
+      }
+    ]
+  },
+  {
+    "archive": "verification_v10.zip",
+    "sha256": "a380becbe1bea9b800f0f9457be3f0f6cb2a60fc0d53b36fd0030085385f8488",
+    "bytes": 24376329,
+    "entries": [
+      {
+        "path": "verification_v10/tests/test_ghz.py",
+        "size": 3529,
+        "sha256": "09d6ed1e74b6498be011f9006d2b8641f762db62ba762d12f13f806b774ee7d6",
+        "release_path": "verification_v10/tests/test_ghz.py"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_ceg.cpython-314.pyc",
+        "size": 4050,
+        "sha256": "47b2d31ea3e9bc83c9fde4fde970e4f889bdc3d0bd0b7c3ce4f8a908ccfd6060",
+        "release_path": "verification_v10/tests/__pycache__/test_ceg.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_obstructions.cpython-314.pyc",
+        "size": 6355,
+        "sha256": "f483bedfb66125e3a8b29807fa6bfa831d36bc926b80171d121bdfc8bea4b0f8",
+        "release_path": "verification_v10/tests/__pycache__/test_obstructions.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_ghz.cpython-314.pyc",
+        "size": 7556,
+        "sha256": "106d947f162795dd5421b611709584fbd51529521319fa20258a00e245b083a1",
+        "release_path": "verification_v10/tests/__pycache__/test_ghz.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_lbpc.cpython-314.pyc",
+        "size": 3254,
+        "sha256": "a65ec1e59faced8f4f1a9cdf401ecb4522490fed01d1c84d9b82b34c342e703f",
+        "release_path": "verification_v10/tests/__pycache__/test_lbpc.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_runner.cpython-314.pyc",
+        "size": 2699,
+        "sha256": "11e7d91898fb838dab5a97cd9dc073a921268180ea47368d53958b5d17c8ec58",
+        "release_path": "verification_v10/tests/__pycache__/test_runner.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_skeleton_generator.cpython-314.pyc",
+        "size": 13385,
+        "sha256": "e9f14d1e51c3f126d11be0fd284df35746a935b10d4a6cc836374d425cbccd04",
+        "release_path": "verification_v10/tests/__pycache__/test_skeleton_generator.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_skeleton_catalog_audit.cpython-314.pyc",
+        "size": 3827,
+        "sha256": "d74e0e38d857f0b5a3726bb74cdaa5aab8d96f5c95f9629ce76ddf64cd73cb6a",
+        "release_path": "verification_v10/tests/__pycache__/test_skeleton_catalog_audit.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_theta.cpython-314.pyc",
+        "size": 6182,
+        "sha256": "3c5a56ba430cb1bbb40a68e38178cbad67eabbe025fcbc69b1c97b603df4a7df",
+        "release_path": "verification_v10/tests/__pycache__/test_theta.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_extensions.cpython-314.pyc",
+        "size": 8548,
+        "sha256": "a3d05bb41ce97e7d9892c3ae78f90f8b89facffa5c42a00360f1f77c786f3600",
+        "release_path": "verification_v10/tests/__pycache__/test_extensions.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_global_screen.cpython-314.pyc",
+        "size": 6297,
+        "sha256": "037c4deaaf011f8d01edc5fb0f0e10d1e6d9825c9cfd352f9497b5e150203531",
+        "release_path": "verification_v10/tests/__pycache__/test_global_screen.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_theta_search.cpython-314.pyc",
+        "size": 4155,
+        "sha256": "c7a9f7e7f97c2708a1be60c9be11f9957ca93240f56fbb749a91c5d61fd9dce9",
+        "release_path": "verification_v10/tests/__pycache__/test_theta_search.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_gram_filter.cpython-314.pyc",
+        "size": 14501,
+        "sha256": "44b3522e34c711a1df3d3829622917c290dff2d4ad34add1ed1f923b20383dde",
+        "release_path": "verification_v10/tests/__pycache__/test_gram_filter.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_extension_replay.cpython-314.pyc",
+        "size": 3894,
+        "sha256": "020b60fd363319b8c19004093b2130f040527f90117b52ccc0c9ac4cf23702ab",
+        "release_path": "verification_v10/tests/__pycache__/test_extension_replay.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_affine_certificate.cpython-314.pyc",
+        "size": 6831,
+        "sha256": "a2961a0a7549ed28e465af5859bc3b7418d64c6fc80d745d6dce8134545ce361",
+        "release_path": "verification_v10/tests/__pycache__/test_affine_certificate.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_global_followup.cpython-314.pyc",
+        "size": 3328,
+        "sha256": "e7a5f194f2f305f96ba247700ccc769f86b25465157d1e0f240ce9835553e069",
+        "release_path": "verification_v10/tests/__pycache__/test_global_followup.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/__pycache__/test_replay_global_ghz.cpython-314.pyc",
+        "size": 8422,
+        "sha256": "ef8bc26b13f1f8d5eb3c26effe13069cad2fbf4c5bf6ff941c52575b29f73421",
+        "release_path": "verification_v10/tests/__pycache__/test_replay_global_ghz.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/tests/test_ceg.py",
+        "size": 1465,
+        "sha256": "3c975027ac815623c5702a4cfbc5ea9083186c97f43904d92750f025b79a993b",
+        "release_path": "verification_v10/tests/test_ceg.py"
+      },
+      {
+        "path": "verification_v10/tests/test_obstructions.py",
+        "size": 2714,
+        "sha256": "b97b9649d251fdb396623de27314afdbc157df3d5a06b7a7dd37f2586627c0f8",
+        "release_path": "verification_v10/tests/test_obstructions.py"
+      },
+      {
+        "path": "verification_v10/tests/test_theta.py",
+        "size": 3333,
+        "sha256": "30121e94108cad3f0d13541f44b2f52636611199b234d59456770bc69044bd2d",
+        "release_path": "verification_v10/tests/test_theta.py"
+      },
+      {
+        "path": "verification_v10/tests/test_global_screen.py",
+        "size": 2413,
+        "sha256": "a484c0acf70dbefd4c69f08c5024911bc82c83959f42c952461526be91627c98",
+        "release_path": "verification_v10/tests/test_global_screen.py"
+      },
+      {
+        "path": "verification_v10/tests/test_gram_filter.py",
+        "size": 7098,
+        "sha256": "3d3195c0fb70569b42e1f3c2d3aec7cc35920a87d7d5d3646a91b16207533298",
+        "release_path": "verification_v10/tests/test_gram_filter.py"
+      },
+      {
+        "path": "verification_v10/tests/test_lbpc.py",
+        "size": 1013,
+        "sha256": "bc595198d476a52bdd36677fd268fe79dee94cf48b5919e87d3275a972d28729",
+        "release_path": "verification_v10/tests/test_lbpc.py"
+      },
+      {
+        "path": "verification_v10/tests/test_skeleton_generator.py",
+        "size": 5444,
+        "sha256": "012f5ed9faa00b6f14e6fc77a1be8b46686350d84aac5b4d580b177b94aed538",
+        "release_path": "verification_v10/tests/test_skeleton_generator.py"
+      },
+      {
+        "path": "verification_v10/tests/test_runner.py",
+        "size": 1118,
+        "sha256": "0803816068e90f6af0558245a29c8fcfe0f8d9927374aa647516bd252e7e799f",
+        "release_path": "verification_v10/tests/test_runner.py"
+      },
+      {
+        "path": "verification_v10/tests/test_skeleton_catalog_audit.py",
+        "size": 1497,
+        "sha256": "0e0cac9b57fd1528a96a6796d0330e9bbde0e9f9315ee6ed544d060e9f13bf92",
+        "release_path": "verification_v10/tests/test_skeleton_catalog_audit.py"
+      },
+      {
+        "path": "verification_v10/tests/test_theta_search.py",
+        "size": 2024,
+        "sha256": "f8eb9e694c1b1a499db4ace5e8b7835b4b762f342306da1dfe37073458c1ca7b",
+        "release_path": "verification_v10/tests/test_theta_search.py"
+      },
+      {
+        "path": "verification_v10/tests/test_extensions.py",
+        "size": 2761,
+        "sha256": "5444117ba5144dd448d2e4882156e5dbae6c8b9128895fd66b2f76f29b3dda5a",
+        "release_path": "verification_v10/tests/test_extensions.py"
+      },
+      {
+        "path": "verification_v10/tests/test_extension_replay.py",
+        "size": 1782,
+        "sha256": "a70e23e7495841afff2462268b6f15761763d39e80211f0c58acbee4e7f49378",
+        "release_path": "verification_v10/tests/test_extension_replay.py"
+      },
+      {
+        "path": "verification_v10/tests/test_affine_certificate.py",
+        "size": 2930,
+        "sha256": "d8080c451f0ed1becb07eb08e04153292940733df24cc19b3e3dc08b407efe2a",
+        "release_path": "verification_v10/tests/test_affine_certificate.py"
+      },
+      {
+        "path": "verification_v10/tests/test_global_followup.py",
+        "size": 1512,
+        "sha256": "e9dbd58164bc64b45e2e36b0862a878933cc999933a7ed0b8f004510bc8a2523",
+        "release_path": "verification_v10/tests/test_global_followup.py"
+      },
+      {
+        "path": "verification_v10/tests/test_replay_global_ghz.py",
+        "size": 4024,
+        "sha256": "51c17038542b7c24abaaec2f5a0f2a1f3a55b9bfd1e3f098ab1a514d168e5fa3",
+        "release_path": "verification_v10/tests/test_replay_global_ghz.py"
+      },
+      {
+        "path": "verification_v10/data/ghz_templates.json",
+        "size": 2237,
+        "sha256": "4d4a5f697a3ab7d86b8eed49d6a3016374331339823e2e924d338d48e2bb28df",
+        "release_path": "verification_v10/data/ghz_templates.json"
+      },
+      {
+        "path": "verification_v10/data/ceg18.json",
+        "size": 1108,
+        "sha256": "3d4442a2cfd20deab58e9df6b75a5d433236c2fb867657cd7abda2bc1a35ff8b",
+        "release_path": "verification_v10/data/ceg18.json"
+      },
+      {
+        "path": "verification_v10/data/obstructions.json",
+        "size": 1405,
+        "sha256": "dbf8dec0dabb747ef78982e42195d60daeb7756536d98a11a7e8bbab6d52fe5d",
+        "release_path": "verification_v10/data/obstructions.json"
+      },
+      {
+        "path": "verification_v10/data/generated/connected_n10_d2_D6.g6.gz",
+        "size": 9354539,
+        "sha256": "d31025a944e44759aa534dea24240fd95ac80b8c73f581f33deef893a89f9999",
+        "release_path": "verification_v10/data/generated/connected_n10_d2_D6.g6.gz"
+      },
+      {
+        "path": "verification_v10/data/generated/connected_n10_d2_D7.g6.gz",
+        "size": 19177280,
+        "sha256": "cdfe0b0faa6871fae6ef4ba5328423767789b3df54d2dbc2320deb0fce1a2c73",
+        "release_path": "verification_v10/data/generated/connected_n10_d2_D7.g6.gz"
+      },
+      {
+        "path": "verification_v10/data/generated/basic_skeletons_upto18.g6",
+        "size": 560783,
+        "sha256": "2d15714b383f3b528f46473fe6afdfef73d48b29bc4c750a3916ab422d8103f9",
+        "release_path": "verification_v10/data/generated/basic_skeletons_upto18.g6"
+      },
+      {
+        "path": "verification_v10/data/claim_inventory.json",
+        "size": 20790,
+        "sha256": "282abbc06f3be6d18848a4a72438477ec190fb72c9db67c90a048bec1f85f309",
+        "release_path": "verification_v10/data/claim_inventory.json"
+      },
+      {
+        "path": "verification_v10/data/lbpc21.json",
+        "size": 1722,
+        "sha256": "b60ee7313d4bd24c79654c8588cbf27829bf042be8fd1084a87ffe1e42bbdd62",
+        "release_path": "verification_v10/data/lbpc21.json"
+      },
+      {
+        "path": "verification_v10/data/README.md",
+        "size": 3814,
+        "sha256": "5705ef0ab1a485bbd6dc7f72030b03f759e652017cb7bb9e0fe9a4d7ae69e46f",
+        "release_path": "verification_v10/data/README.md"
+      },
+      {
+        "path": "verification_v10/data/extension_ceg_identification.json",
+        "size": 519,
+        "sha256": "70e26e89d7618c4203e189e569d2826ce7bc154ec73910f93fab78c44d73a245",
+        "release_path": "verification_v10/data/extension_ceg_identification.json"
+      },
+      {
+        "path": "verification_v10/docs/PLAN.md",
+        "size": 3059,
+        "sha256": "aa026d163c1cda09b309135c8dda049d7b946d07c8e88289454f0773348a7bd6",
+        "release_path": "verification_v10/docs/PLAN.md"
+      },
+      {
+        "path": "verification_v10/docs/RELEASE_CHECKLIST.md",
+        "size": 2075,
+        "sha256": "d7a85ce4497294e0bb8046ff54c838d977699464014fa9fea5aaaa51a37d47de",
+        "release_path": "verification_v10/docs/RELEASE_CHECKLIST.md"
+      },
+      {
+        "path": "verification_v10/code/ghz.py",
+        "size": 18853,
+        "sha256": "bde1027f7443e6a97aac1862406f5b728c81e92257b18c8b5b3a06777f4febdd",
+        "release_path": "verification_v10/code/ghz.py"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/ceg.cpython-314.pyc",
+        "size": 17826,
+        "sha256": "e7778a378856fcf13182e52364f2240a40c2ca76fa5ff95ed367c4ab78342b53",
+        "release_path": "verification_v10/code/__pycache__/ceg.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/obstructions.cpython-314.pyc",
+        "size": 13402,
+        "sha256": "916d1107f9ebaa8a160622d96d4356297ef8a143b870f0fa165dfec907b989f0",
+        "release_path": "verification_v10/code/__pycache__/obstructions.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/ghz.cpython-314.pyc",
+        "size": 40096,
+        "sha256": "1bc0b91393f55d7178f5a1c245c5e7eca37a8d6237dcf8118f07b96854e9e424",
+        "release_path": "verification_v10/code/__pycache__/ghz.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/lbpc.cpython-314.pyc",
+        "size": 16522,
+        "sha256": "85a3188c7f8363405862b4da2b5a503e587788f51295668a3a76a6cf739f2b05",
+        "release_path": "verification_v10/code/__pycache__/lbpc.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/theta_search.cpython-314.pyc",
+        "size": 9381,
+        "sha256": "c3be18dd941db7b9fd9f401842352fbf807ecde537e510853272afa7de2b7faa",
+        "release_path": "verification_v10/code/__pycache__/theta_search.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/search_extensions.cpython-314.pyc",
+        "size": 20685,
+        "sha256": "2a2ee2e292cb499cca73b37d0a42b759881cd2aea829821b2085561a951badcb",
+        "release_path": "verification_v10/code/__pycache__/search_extensions.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/census.cpython-314.pyc",
+        "size": 5532,
+        "sha256": "fd8422a0c0787ef656b26f5f46241810bd9e399a4e5e012dc677d2b72395e907",
+        "release_path": "verification_v10/code/__pycache__/census.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/theta.cpython-314.pyc",
+        "size": 21055,
+        "sha256": "eb82f2cd952091d8ac41fc5b0e90a42f2f795df88534f6e5346fd6fb78fe987c",
+        "release_path": "verification_v10/code/__pycache__/theta.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/replay_extensions.cpython-314.pyc",
+        "size": 11499,
+        "sha256": "5477b34e186ed1a618c3456dc1483ff5c80ef305d3c4c687d0bd82fe11899696",
+        "release_path": "verification_v10/code/__pycache__/replay_extensions.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/affine_certificate.cpython-314.pyc",
+        "size": 11073,
+        "sha256": "40c291f6e47fa94c38154c18b3b874670e7bae3a0a2bca74d65918830b9f49a0",
+        "release_path": "verification_v10/code/__pycache__/affine_certificate.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/audit_skeleton_catalog.cpython-314.pyc",
+        "size": 7920,
+        "sha256": "c8da2e6d699041a5899854dec66f4934153bc7393353dac997b98b3a21e20e4d",
+        "release_path": "verification_v10/code/__pycache__/audit_skeleton_catalog.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/global_ghz.cpython-314.pyc",
+        "size": 12113,
+        "sha256": "a82f4a71ed33107617891b0cd92ab51c4628b28c504893706cba3bd3189456dd",
+        "release_path": "verification_v10/code/__pycache__/global_ghz.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/replay_global_ghz.cpython-314.pyc",
+        "size": 18275,
+        "sha256": "553c5dd6fcaa8e1c0eadef1159c52e06439f750abc62bcee05fd3e63f29fa0e6",
+        "release_path": "verification_v10/code/__pycache__/replay_global_ghz.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/__pycache__/uniqueness.cpython-314.pyc",
+        "size": 9280,
+        "sha256": "7119d9d112d31c7f34c0fe0abcca602b81e22f4ab81cf86a8c6f5ac70f7845e1",
+        "release_path": "verification_v10/code/__pycache__/uniqueness.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/code/ceg.py",
+        "size": 7920,
+        "sha256": "414ff7202a870d3b1458855eeb47366fefe8134022e7f143924d28f424e1261a",
+        "release_path": "verification_v10/code/ceg.py"
+      },
+      {
+        "path": "verification_v10/code/obstructions.py",
+        "size": 8771,
+        "sha256": "6b38257ea6e12853730395e7b7dddd2aa407aca1860c102cf3425d04e0c796dc",
+        "release_path": "verification_v10/code/obstructions.py"
+      },
+      {
+        "path": "verification_v10/code/theta.py",
+        "size": 10355,
+        "sha256": "ba60b93d90b2a89f1748ca1ae4b2d7c1492ab64e178c45b6a16f1d8320e00f89",
+        "release_path": "verification_v10/code/theta.py"
+      },
+      {
+        "path": "verification_v10/code/census.py",
+        "size": 3388,
+        "sha256": "cc581cc1e436e501d6b27fa8dafd0822b0564fd50a412e2f0a8873ffa1b2321a",
+        "release_path": "verification_v10/code/census.py"
+      },
+      {
+        "path": "verification_v10/code/screen_ghz.cpp",
+        "size": 8283,
+        "sha256": "c9034d5eef771a84df1a241ca8dd32f2102c27034b25bde86d58b84f79df6121",
+        "release_path": "verification_v10/code/screen_ghz.cpp"
+      },
+      {
+        "path": "verification_v10/code/gram_filter.hpp",
+        "size": 18597,
+        "sha256": "7e26b645eabd5b42b7a836307c48357b4b1844e552966223fa103bd110ebb110",
+        "release_path": "verification_v10/code/gram_filter.hpp"
+      },
+      {
+        "path": "verification_v10/code/lbpc.py",
+        "size": 7106,
+        "sha256": "cf4b9c52d87dadeb7e0ccf035383dd093454382e83ee580b7eb8663c005d5a01",
+        "release_path": "verification_v10/code/lbpc.py"
+      },
+      {
+        "path": "verification_v10/code/generate_skeletons.cpp",
+        "size": 9157,
+        "sha256": "00b9dd9a7f6cdb783f1a068065195f256474c2bd9c896bd86fd0ed7bd44e3a6e",
+        "release_path": "verification_v10/code/generate_skeletons.cpp"
+      },
+      {
+        "path": "verification_v10/code/audit_skeleton_catalog.py",
+        "size": 4133,
+        "sha256": "3b515c114c1d0295a2a6b67c6d0664a0e4993835f5326b808ca6d4d14b4a54a7",
+        "release_path": "verification_v10/code/audit_skeleton_catalog.py"
+      },
+      {
+        "path": "verification_v10/code/theta_search.py",
+        "size": 4590,
+        "sha256": "33ea2b7382afa7cae062481e7301579e31b611286ff581d6c9aaf3e4fea282e2",
+        "release_path": "verification_v10/code/theta_search.py"
+      },
+      {
+        "path": "verification_v10/code/search_extensions.py",
+        "size": 10365,
+        "sha256": "b5ce3e8a25eab6328314b2b0371d2a46337e266a8bb08d15c58d5d5786ee25ad",
+        "release_path": "verification_v10/code/search_extensions.py"
+      },
+      {
+        "path": "verification_v10/code/global_ghz.py",
+        "size": 7097,
+        "sha256": "fb3871aa62856488104f495ecc847e31be2450bb070c7ec07a7e50ca20b20f1c",
+        "release_path": "verification_v10/code/global_ghz.py"
+      },
+      {
+        "path": "verification_v10/code/replay_extensions.py",
+        "size": 7635,
+        "sha256": "84903153914991b3cf07871f289af03776a9ebfdefe7324ab37722aebade93a9",
+        "release_path": "verification_v10/code/replay_extensions.py"
+      },
+      {
+        "path": "verification_v10/code/uniqueness.py",
+        "size": 5447,
+        "sha256": "32a50b2b2c2a299c1c8397a39ad620feb6c2370e6327b24cf1186fd50332ecea",
+        "release_path": "verification_v10/code/uniqueness.py"
+      },
+      {
+        "path": "verification_v10/code/affine_certificate.py",
+        "size": 5905,
+        "sha256": "f89e1e6b7882ca8570de838138deb519bf2c4b4b1e3336d19cbc55fa2277299d",
+        "release_path": "verification_v10/code/affine_certificate.py"
+      },
+      {
+        "path": "verification_v10/code/replay_global_ghz.py",
+        "size": 10288,
+        "sha256": "2d8e788120dc32524894a481c2d7dfaec676af109e3ec925295cffcb512047d6",
+        "release_path": "verification_v10/code/replay_global_ghz.py"
+      },
+      {
+        "path": "verification_v10/code/make_manifest.py",
+        "size": 1535,
+        "sha256": "46d70aac1290b0e56ac087875fd41062e413a84927e86d9d6ed2c1110584c655",
+        "release_path": "verification_v10/code/make_manifest.py"
+      },
+      {
+        "path": "verification_v10/results/ghz_exact.json",
+        "size": 370271,
+        "sha256": "aa8cecbc0ae2a0ff0fa192993d2ed026fc3c70f73c6c196b259a8efefc1dbbbe",
+        "release_path": "verification_v10/results/ghz_exact.json"
+      },
+      {
+        "path": "verification_v10/results/census.json",
+        "size": 1339,
+        "sha256": "4d17aa1c475022da34f74561218a4d7e4259be83dd49a80ee2f279fa16571bb3",
+        "release_path": "verification_v10/results/census.json"
+      },
+      {
+        "path": "verification_v10/results/skeleton_generation.json",
+        "size": 481,
+        "sha256": "a91404d73d1e9b534b4a32fb683d2e8ce53b17ec963d4ddb746285c685c186b6",
+        "release_path": "verification_v10/results/skeleton_generation.json"
+      },
+      {
+        "path": "verification_v10/results/ghz.json",
+        "size": 370271,
+        "sha256": "aa8cecbc0ae2a0ff0fa192993d2ed026fc3c70f73c6c196b259a8efefc1dbbbe",
+        "release_path": "verification_v10/results/ghz.json"
+      },
+      {
+        "path": "verification_v10/results/ceg.json",
+        "size": 22835,
+        "sha256": "2d238aa15dcfe347d08cac52e5603ce6589f73c8762ce7d393b8130dd477b089",
+        "release_path": "verification_v10/results/ceg.json"
+      },
+      {
+        "path": "verification_v10/results/obstructions.json",
+        "size": 39965,
+        "sha256": "3bca9ac63793f58917fd2e763cd406dabda09b0b4ae29825d0b567a85675ec1e",
+        "release_path": "verification_v10/results/obstructions.json"
+      },
+      {
+        "path": "verification_v10/results/lbpc.json",
+        "size": 13867,
+        "sha256": "db2dddb6946b7edc99fa946dbf8d4a39a40cc587dccfaa858e18c25e7b785429",
+        "release_path": "verification_v10/results/lbpc.json"
+      },
+      {
+        "path": "verification_v10/results/root_cnd_directions.json",
+        "size": 2195594,
+        "sha256": "fe4cea46904284486196474758abf06fb2837498326d2f2b1d8854cb77f6bcba",
+        "release_path": "verification_v10/results/root_cnd_directions.json"
+      },
+      {
+        "path": "verification_v10/results/extension_trace.jsonl",
+        "size": 4120380,
+        "sha256": "a49a0834cb5c4357880f4525eb98a3bbadcbdb7ad332cdf04f4a92416b106a01",
+        "release_path": "verification_v10/results/extension_trace.jsonl"
+      },
+      {
+        "path": "verification_v10/results/extension_search.json",
+        "size": 562,
+        "sha256": "99e5d2bc0f3613723f4698577c7cee0dc153aa3bd75c7fa55428ca196c134b05",
+        "release_path": "verification_v10/results/extension_search.json"
+      },
+      {
+        "path": "verification_v10/results/theta.json",
+        "size": 45320,
+        "sha256": "4b7c6cbd0f28e97d78d8dcb51f19517509a8a58d7aec5ec46bc3872744f7e2ca",
+        "release_path": "verification_v10/results/theta.json"
+      },
+      {
+        "path": "verification_v10/results/environment.json",
+        "size": 3957,
+        "sha256": "dc3fe78a8e6aae8586a95337de2a07c8f81f3ab3cc4a3932aaa143ad9b4ae019",
+        "release_path": "verification_v10/results/environment.json"
+      },
+      {
+        "path": "verification_v10/results/summary.json",
+        "size": 59830,
+        "sha256": "f46c6aaf086f22b4cda783e1e38dc45d0813a60b1f1e3c1876f1804adb3c9cc0",
+        "release_path": "verification_v10/results/summary.json"
+      },
+      {
+        "path": "verification_v10/results/COVERAGE.md",
+        "size": 3805,
+        "sha256": "b4eb557987f3c92cf330e33f510ee38241d443082c337c3a5fd475ea9040d80a",
+        "release_path": "verification_v10/results/COVERAGE.md"
+      },
+      {
+        "path": "verification_v10/results/global_ghz_candidates.jsonl",
+        "size": 110920,
+        "sha256": "b9c3293ca4188a608ca952fd396c317a3711449e504399fc555e0b67ec46685d",
+        "release_path": "verification_v10/results/global_ghz_candidates.jsonl"
+      },
+      {
+        "path": "verification_v10/results/global_ghz_screen.json",
+        "size": 323,
+        "sha256": "cc7528a567a6ff372f76cbbfcaf307c3edd900cfe06c0a824484f376ef1de315",
+        "release_path": "verification_v10/results/global_ghz_screen.json"
+      },
+      {
+        "path": "verification_v10/results/extension_replay.json",
+        "size": 730,
+        "sha256": "f062ad860fda4fb1522ffa710ec502cf683378dccb895ad7f33605cc7885f354",
+        "release_path": "verification_v10/results/extension_replay.json"
+      },
+      {
+        "path": "verification_v10/results/global_ghz_decisions.jsonl.gz",
+        "size": 565432,
+        "sha256": "7329e78d90de724fae3b09569a83f74f36bfeb75b5cb0b70b3bbfb0965907ab1",
+        "release_path": "verification_v10/results/global_ghz_decisions.jsonl.gz"
+      },
+      {
+        "path": "verification_v10/results/global_ghz.json",
+        "size": 4637,
+        "sha256": "08eedb7a4744874b42d8c2943fee29f50725982bac5aeaf1013b13a29dd860ec",
+        "release_path": "verification_v10/results/global_ghz.json"
+      },
+      {
+        "path": "verification_v10/results/skeleton_generator.log",
+        "size": 2286,
+        "sha256": "85ddbe365d724173df7d42c195a4a51532cf4a1b1509fd6acedf8232fb9a1748",
+        "release_path": "verification_v10/results/skeleton_generator.log"
+      },
+      {
+        "path": "verification_v10/results/basic_skeletons_upto18.g6",
+        "size": 560783,
+        "sha256": "2d15714b383f3b528f46473fe6afdfef73d48b29bc4c750a3916ab422d8103f9",
+        "release_path": "verification_v10/results/basic_skeletons_upto18.g6"
+      },
+      {
+        "path": "verification_v10/results/toolchain.json",
+        "size": 495,
+        "sha256": "dfd006ed3c8a12f587f8e221d95b571623a3e73d2715f2094e6322c269789939",
+        "release_path": "verification_v10/results/toolchain.json"
+      },
+      {
+        "path": "verification_v10/results/global_ghz_replay.json",
+        "size": 7545,
+        "sha256": "47a5699d5387ee553586287c81b97fadbd62aab80e78dff2ac53df9a9b85d90b",
+        "release_path": "verification_v10/results/global_ghz_replay.json"
+      },
+      {
+        "path": "verification_v10/results/skeleton_catalog_audit.json",
+        "size": 882,
+        "sha256": "d00f134b8a01f85487e3da172caf79e671322e406371c3e7ffd14e5920a187e9",
+        "release_path": "verification_v10/results/skeleton_catalog_audit.json"
+      },
+      {
+        "path": "verification_v10/results/uniqueness.json",
+        "size": 2432731,
+        "sha256": "085fbb9ac7332dc38a792be2f0a3bfe892684cc692ada4f6674230050e0235e3",
+        "release_path": "verification_v10/results/uniqueness.json"
+      },
+      {
+        "path": "verification_v10/results/test_summary.json",
+        "size": 570,
+        "sha256": "f2e8aefe9e4a42f279bb883a8c3b8aead44f41a5b31822cc5594925628b0f1f1",
+        "release_path": "verification_v10/results/test_summary.json"
+      },
+      {
+        "path": "verification_v10/reports/proof_audit.md",
+        "size": 21349,
+        "sha256": "cced050b3cbbe14b854aa0c0c1d4ceaae0d775f1da273f264fec27179d9ffe51",
+        "release_path": "verification_v10/reports/proof_audit.md"
+      },
+      {
+        "path": "verification_v10/reports/ceg_obstructions_audit.md",
+        "size": 5336,
+        "sha256": "dcdee7b420e74a4b779a70707a2090d2cf31a66ac46ef752300a857e12a9ceea",
+        "release_path": "verification_v10/reports/ceg_obstructions_audit.md"
+      },
+      {
+        "path": "verification_v10/reports/ghz_audit.md",
+        "size": 12616,
+        "sha256": "5800e87510c0661d2f4576bf668036ecb58fbcd2b78304e73c5d479555b2c639",
+        "release_path": "verification_v10/reports/ghz_audit.md"
+      },
+      {
+        "path": "verification_v10/reports/lbpc_audit.md",
+        "size": 3303,
+        "sha256": "2525124af0be06c5f2fa0b30facd096172ff07e5c299ca6c424f78ff41be74ad",
+        "release_path": "verification_v10/reports/lbpc_audit.md"
+      },
+      {
+        "path": "verification_v10/reports/independent_review.md",
+        "size": 14575,
+        "sha256": "baaf4e837f447dc02ce7e719590cc77777698d260c6f2b0b9b56020ec11ed266",
+        "release_path": "verification_v10/reports/independent_review.md"
+      },
+      {
+        "path": "verification_v10/reports/extension_audit.md",
+        "size": 9357,
+        "sha256": "9e8c743867fd705c3aa9b911d44255117a8a3481cc07a5c14751ff985b848442",
+        "release_path": "verification_v10/reports/extension_audit.md"
+      },
+      {
+        "path": "verification_v10/reports/VERIFICATION_REPORT.md",
+        "size": 10755,
+        "sha256": "ce0654e792f3ccb42fd92fd126d91f9efbd44e6ee97db5cf04fbed78eb5445fe",
+        "release_path": "verification_v10/reports/VERIFICATION_REPORT.md"
+      },
+      {
+        "path": "verification_v10/verify.py",
+        "size": 5414,
+        "sha256": "6d6d4008df2007a1ec6086811fc123f352616100306316ed3fd9bd7f00b3ca32",
+        "release_path": "verification_v10/verify.py"
+      },
+      {
+        "path": "verification_v10/requirements.txt",
+        "size": 116,
+        "sha256": "8e72014adc30c8e31590e06092f9e75d7ec6071f51f7d2e3e38362a99d719aa4",
+        "release_path": "verification_v10/requirements.txt"
+      },
+      {
+        "path": "verification_v10/.gitignore",
+        "size": 33,
+        "sha256": "78ff7fd40cbcaf24a0101d286f36d50d2b1ed9082d09924473d8c1d80e5d9f24",
+        "release_path": "verification_v10/.gitignore"
+      },
+      {
+        "path": "verification_v10/README.md",
+        "size": 4029,
+        "sha256": "dd5c57222a006189b7214d69c9a73617cbe4ebaa1579bde61f10960fbb3ba232",
+        "release_path": "verification_v10/README.md"
+      },
+      {
+        "path": "verification_v10/__pycache__/verify.cpython-314.pyc",
+        "size": 10880,
+        "sha256": "ecda354d8b7da4dc5af78eb5932e17e32d8f7d80a419de348d3688229053aad9",
+        "release_path": "verification_v10/__pycache__/verify.cpython-314.pyc",
+        "omitted": "nested Git metadata or interpreter cache; not needed for reproduction"
+      },
+      {
+        "path": "verification_v10/requirements-search.txt",
+        "size": 169,
+        "sha256": "5af97771ebbf324617dfa99ce64146e3c1bec0c899fcd32406c6da786357b160",
+        "release_path": "verification_v10/requirements-search.txt"
+      },
+      {
+        "path": "verification_v10/SHA256SUMS",
+        "size": 7620,
+        "sha256": "533d566f028f764d3ce0edf271d4a2417c333bb7c95990b09dee410ecf8a109c",
+        "release_path": "verification_v10/SHA256SUMS"
+      }
+    ]
+  }
+]

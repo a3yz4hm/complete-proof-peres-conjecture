@@ -1,0 +1,5 @@
+UNCOLOURABLE 3120 4448 8896 17792 34305 2307 4614 9228 16426 32852 4249 73761 66626 67716 98568 82448 63488 
+Three-ray contexts: {1,5,11} {2,6,9} {3,7,10} {4,8,11}
+Two-ray contexts: {1,6} {2,7} {3,8} {4,9} {5,10}
+State-row coefficients: 0 0 0 0 0 0 0 0 0 0 2
+Right-hand side: -1

@@ -1,0 +1,27 @@
+Reconstructed and checked 100 retained-family decisions
+Reconstructed and checked 200 retained-family decisions
+Reconstructed and checked 300 retained-family decisions
+Reconstructed and checked 400 retained-family decisions
+Reconstructed and checked 500 retained-family decisions
+Reconstructed and checked 600 retained-family decisions
+Reconstructed and checked 700 retained-family decisions
+Reconstructed and checked 800 retained-family decisions
+Reconstructed and checked 900 retained-family decisions
+Reconstructed and checked 1000 retained-family decisions
+Reconstructed and checked 1100 retained-family decisions
+Reconstructed and checked 1200 retained-family decisions
+Reconstructed and checked 1300 retained-family decisions
+Reconstructed and checked 1400 retained-family decisions
+Reconstructed and checked 1500 retained-family decisions
+Reconstructed and checked 1600 retained-family decisions
+{
+  "candidate_families": 1654,
+  "decision_families": 1654,
+  "verified_decisions": 1654,
+  "classifications": {
+    "affine_psd_dual": 1649,
+    "unique_psd": 5
+  },
+  "positive_families": 5,
+  "failures": 0
+}

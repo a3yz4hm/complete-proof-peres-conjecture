@@ -1,0 +1,172 @@
+No KS set in complex dimension three has fewer than 19 rays
+
+This is a computer-assisted proof by closed-neighborhood deletion,
+enumeration up to graph isomorphism, and an exact contradiction in the
+state row of the residual Gram matrix.
+
+1. Reduce to small residual graphs
+
+Suppose a KS set of at most 18 distinct rays in C^3 exists. Take a
+vertex-minimal induced KS subgraph G in the same ambient dimension.
+Every vertex lies in a triangle. Otherwise a valid 0-1 assignment after
+deletion of that vertex could be extended by assigning it 0. Every
+vertex has degree at least three. A degree-two vertex is in exactly one
+triangle, and its two neighbors are adjacent. After deleting the vertex,
+their values sum to at most one, so one minus that sum extends the
+assignment to the original graph. Triangles are exactly the complete
+contexts in dimension three.
+
+Any two distinct rays span a two-dimensional space, with a unique
+orthogonal ray. Thus two vertices have at most one common neighbor, and
+G contains no four-cycle, even as a non-induced subgraph.
+
+Let D denote the maximum degree. To see that D >= 4, suppose D <= 3.
+Two triangles sharing a vertex would share an edge since there are at
+most three neighbors at any vertex. Two triangles sharing an edge
+give a four-cycle. The triangles therefore partition the vertices,
+and the edges outside the triangles form a matching. Associate one
+resource with each edge of this matching, shared by its two endpoints,
+and a separate resource with each unmatched vertex. Any t triangles
+have 3t vertex incidences and collectively have at least 3t/2 distinct
+resources, since each resource is used by at most two vertices. Hall's
+theorem supplies a distinct resource for each triangle. Choose the
+corresponding vertex in each triangle and assign 1 to these vertices
+and 0 to all others. No edge outside the triangles can join two chosen
+vertices, since its endpoints share a resource. This gives a valid
+assignment and is a contradiction.
+
+Choose a vertex v of degree D and denote by R the graph after deleting
+v and its neighbors, with k = |V(R)|. Each vertex of R has at most one
+neighbor in N(v), since two such neighbors would give a four-cycle
+through v. Therefore every vertex of R has degree at least two in R.
+The graph on N(v) is a matching, since a neighbor adjacent to two
+other neighbors would give a four-cycle through v. If R were empty,
+each vertex of N(v) would therefore have degree at most two in G.
+Thus 3 <= k <= 13 and
+4 <= D <= 17-k. The upper bounds follow from |V(G)| = 1+D+k <= 18.
+
+2. Screen the residual contexts
+
+Take h to be a unit vector on the ray v. Every residual ray is distinct
+from v and has nonzero overlap with h. A triangle through v is
+satisfied by assigning 1 to v and 0 to its neighbors. Every other
+triangle contains at most one neighbor of v, so its residual context
+has size two or three. The size-three contexts are exactly the triangles
+of R. For each size-two context {a,b}, h lies in the span of the two
+orthogonal rays a and b. With a fixed, b is the unique direction
+orthogonal to a in the plane spanned by a and h. Thus the size-two
+contexts form a matching. Their edges lie in no triangle of R,
+since its third ray would be orthogonal to h. Both endpoints must
+have residual degree at most D-1 because they have a neighbor in
+N(v) that completes their triangle.
+
+The residual contexts cover all vertices of R, because the original
+triangles cover G. A stable set in R meeting every residual context
+would give a valid 0-1 assignment on G by assigning 1 to v and the
+stable set and assigning 0 to all other vertices. Stability allows
+at most one selected vertex in each context, so meeting the context
+is equivalent to selecting exactly one of its vertices.
+
+For each k, geng generates every four-cycle-free graph of order k
+with minimum degree at least two and maximum degree at most 17-k,
+including disconnected graphs. For each input graph the checker
+collects the edges eligible for a size-two context. Each maximal stable
+set that meets all triangles contributes a clause requiring a selected
+pair disjoint from that set. Maximal stable sets suffice because any
+stable set that meets all selected contexts can be extended to a
+maximal one. Each vertex outside all triangles contributes a clause
+requiring a selected pair incident to it.
+
+The checker branches on an unsatisfied clause and adds one available
+pair from it, keeping the chosen pairs disjoint. For any matching
+satisfying all clauses, whenever the current choice is a subset of it,
+at least one branch extends within it. Hence some emitted matching
+is a subset of the true residual pairs of every possible KS graph.
+The completion search can recover any omitted pairs, so stopping
+at a satisfying submatching preserves coverage of the search.
+
+3. Complete around v and check assignments on G
+
+For each emitted matching, the checker tries each possible D from
+max(4, maximum degree of R) through 17-k. Each residual vertex either
+has no neighbor in N(v) or belongs to the group of its unique neighbor
+there. The two endpoints of every selected pair must belong to the
+same group, which represents the ray completing their triangle.
+Residual degree two makes attachment mandatory and residual degree
+D forbids it. Each of the D groups is nonempty, since an empty group
+would give a neighbor of v of degree at most two. A group has size
+at most D-1, and no two of its vertices share a neighbor in R,
+as that would give a four-cycle.
+In particular, one group can accommodate at most floor((D-1)/2)
+selected pairs, giving an immediate bound on the total number of pairs.
+
+Edges within N(v) form a matching. A matched group has size at
+most D-2 by the degree bound. An unmatched group must contain a
+residual edge so that its vertex in N(v) belongs to a triangle.
+At least one pair of neighbors of v must be matched to put v in a
+triangle. A residual edge joining the two groups of a matched pair
+would make a four-cycle, so the checker excludes this case. It enumerates all
+group assignments and all matchings obeying these conditions.
+Groups are labeled in the order in which they first acquire a vertex
+or selected pair. This removes label permutations and retains every
+possible grouping. Thus the full graph of any hypothetical KS set
+in the proof is among the completions checked, up to relabeling.
+
+For every completion, the checker calculates whether there is a
+stable set meeting every triangle. It checks the same question in
+two ways, by maximal stable sets and by recursively selecting one
+vertex of each triangle that has yet to be met. It also checks the
+degree bounds, absence of four-cycles, and support of every vertex
+by a triangle for each completed graph.
+
+  Residual       Input       Emitted       Completion    Uncolourable
+  order k        graphs      families      checks        checks
+  3 through 9        163            0              0               0
+  10                 546           51            157               0
+  11               3,147          363          4,720               1
+  12              21,818        5,360         39,536               0
+  13             111,455        2,483              0               0
+  Total          137,129        8,257         44,413               1
+
+Completion checks count the visits to full graphs. Multiple visits to
+the same graph are allowed. The sole uncolourable completion has 17
+vertices and D=5.
+
+4. Exclude the remaining graph by a Gram equation
+
+In the remaining graph label the eleven residual vertices 1 to 11.
+The inherited three-ray contexts are
+
+  {1,5,11}, {2,6,9}, {3,7,10}, {4,8,11}.
+
+The inherited two-ray contexts are
+
+  {1,6}, {2,7}, {3,8}, {4,9}, {5,10}.
+
+For unit representatives r_i of the residual rays, put
+p_i = |<r_i|h>|^2. In the project
+notation, p_i is both G_ii and G_{i,k+1} of the state-event Gram matrix.
+For each context its event probabilities sum to one. Sum the four
+triangle equations and subtract the five pair equations. Vertices
+1 through 10 cancel, leaving 2p_11 = -1. This contradicts p_11 >= 0.
+The checker reconstructs these contexts from the completed graph
+and verifies this signed sum with integer arithmetic. All possible
+completions are thereby excluded, proving m_3 >= 19 over C.
+
+Reproduce
+
+Run these commands from this directory in Bash with g++ and nauty's
+geng on PATH.
+
+  set -o pipefail
+  ks_build=$(mktemp -d)
+  g++ -O2 -std=c++17 -Wall -Wextra -Werror -pedantic verify.cpp -o "$ks_build/verify"
+  (for ks_k in {3..13}; do
+      geng -f -d2 -D"$((17-ks_k))" "$ks_k" || exit
+   done) | "$ks_build/verify"
+
+The program requires the prescribed input census and exits with an error
+if an uncolourable completion lacks the exact Gram contradiction.
+For each residual order it prints input, surviving residuals, emitted
+families, group partitions visited, completion checks, uncolourable
+checks, and exact exclusions. The certificate uses one-based labels.

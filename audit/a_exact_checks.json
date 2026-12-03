@@ -1,0 +1,30 @@
+{
+  "scope": "Appendix A rational factors and newly displayed span/complement identities; no all-graph enumeration",
+  "checks": [
+    {
+      "id": "H1",
+      "rank": 4,
+      "added_identities_passed": true
+    },
+    {
+      "id": "H2",
+      "rank": 4,
+      "added_identities_passed": true
+    },
+    {
+      "id": "H3",
+      "rank": 4,
+      "added_identities_passed": true
+    },
+    {
+      "id": "H4",
+      "rank": 4,
+      "added_identities_passed": true
+    },
+    {
+      "id": "H5",
+      "rank": 6,
+      "added_identities_passed": true
+    }
+  ]
+}

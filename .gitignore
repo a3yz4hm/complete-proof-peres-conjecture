@@ -1,0 +1,34 @@
+# Local runtime environments and generated outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+/results/current/
+/results/local*/
+check-output/
+build/
+.nauty/
+
+# Manuscript and writing assets are kept outside this code repository.
+/paper/
+/editorial/
+/writing_skill_reference/
+*.tex
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.eps
+*.cls
+*.sty
+*.bib
+*.bst
+*.bbl
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc

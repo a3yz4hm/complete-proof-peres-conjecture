@@ -1,0 +1,74 @@
+Independent review of the three-dimensional KS lower bound
+
+Review request
+
+Audit the claim that every finite Kochen–Specker set of distinct rays
+in C^3 contains at least 19 rays. Treat an orthogonality graph as having
+one vertex per ray and all orthogonality edges. A valid 0–1 assignment
+gives at most one 1 to the endpoints of each edge and exactly one 1 to
+the vertices of every complete context. In dimension three, complete
+contexts are the triangles of the full orthogonality graph. A KS set is
+one for which there is no valid assignment.
+
+proof.txt states the proposed proof. verify.cpp implements the finite
+enumeration and checks the exact contradiction for each uncolourable
+completion. Both files are copies of the proof under review. The
+reference directory contains the earlier audit and its replay files.
+Record your own mathematical findings and reproduction results before
+consulting that directory.
+
+Questions to resolve independently
+
+1. Does vertex minimality justify the degree and triangle-coverage
+   restrictions in C^3? Derive the upper bound on the residual order
+   after deleting a maximum-degree vertex and its neighbors. Check the
+   empty and disconnected residual cases.
+2. Which contexts are inherited by the residual? Prove the restrictions
+   on the two-ray contexts and their completing vertices. Check that
+   every realisable counterexample has a branch through the residual
+   assignment search, even when the emitted matching is a proper
+   subset of the inherited pairs.
+3. Map each filter in verify.cpp to a necessary condition on a graph
+   of distinct rays in C^3. Check group assignment, the edges among the
+   deleted neighbors, degree limits, symmetry reduction, and all
+   early exits. Confirm that every full completion allowed by the proof
+   receives a 0–1 assignment test.
+4. Check the census itself. Confirm that the graph generator covers
+   every required graph up to isomorphism. Where feasible, regenerate
+   the census differently and compare canonical graph sets at each
+   order. Check assignment feasibility with a separate implementation.
+5. Reconstruct the inherited contexts from the edges of each
+   uncolourable completion. Derive the probability equations and check
+   their signed sum using exact integers. Confirm the argument over the
+   complex field using the manuscript's KS definition above.
+
+Replay the supplied verifier
+
+From this directory in Bash, with a C++17 compiler and nauty's geng
+available on PATH, run
+
+  set -euo pipefail
+  sha256sum -c SHA256SUMS
+  review_build=$(mktemp -d)
+  c++ -O2 -std=c++17 -Wall -Wextra -Werror -pedantic verify.cpp -o "$review_build/verify"
+  (for k in {3..13}; do
+      geng -q -f -d2 -D"$((17-k))" "$k" || exit
+   done) | "$review_build/verify" > "$review_build/verify.stdout" 2> "$review_build/verify.stderr"
+  printf 'Replay files are in %s\n' "$review_build"
+
+Record the generator and compiler versions, pipeline exit status,
+statistics by residual order, and any surviving certificate data.
+The verifier expects the graph6 stream from the exhaustive generator.
+Its per-order record count serves as a sanity check.
+
+Report
+
+- Give a verdict on the claim and state which parts you established
+  mathematically and which computations you reproduced.
+- Document any gap using a file and line reference, the relevant
+  invariant, and a concrete missed case or inconsistent calculation
+  where available. Distinguish proof gaps from presentation and tooling
+  issues.
+- Supply replay commands and output for any independent check. Report
+  the number of residual isomorphism classes, completion visits,
+  uncolourable cases, and exact exclusions.

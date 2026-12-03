@@ -1,0 +1,13 @@
+{
+  "command": ["python", "-m", "unittest", "discover", "-s", "verification_v10/tests", "-v"],
+  "working_directory": "Parent of verification_v10",
+  "python": "3.14.10",
+  "tests_run": 71,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 26.771,
+  "exit_code": 0,
+  "source_binding": "The delivered SHA256SUMS binds the tested files. Production input/code hashes are also recorded in environment.json.",
+  "note": "Observed fresh unittest run; this test result does not erase the deliberately failing manuscript-accounting check in summary.json."
+}

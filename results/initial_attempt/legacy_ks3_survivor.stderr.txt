@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\ProgramFiles\Project\KS_Research_Archive\01_versions\02_autor_ks_snapshot_2026-09-17\output\appendix_release_20261203\reproducibility\legacy_ks3_independent_review\reference\check_survivors.py", line 54, in <module>
+    official = read_survivor("original-independent.out", "UNCOLOURABLE", 1)
+  File "D:\ProgramFiles\Project\KS_Research_Archive\01_versions\02_autor_ks_snapshot_2026-09-17\output\appendix_release_20261203\reproducibility\legacy_ks3_independent_review\reference\check_survivors.py", line 22, in read_survivor
+    records = [line.split()[fields:] for line in Path(file_name).read_text().splitlines()
+                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\ProgramFiles\Python\Lib\pathlib\_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ProgramFiles\Python\Lib\pathlib\_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ProgramFiles\Python\Lib\pathlib\_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'original-independent.out'

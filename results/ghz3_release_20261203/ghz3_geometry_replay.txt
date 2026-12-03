@@ -1,0 +1,3 @@
+11 {'polynomial': 4} unresolved = 0
+12 {'polynomial': 141, 'rational certificate': 16, 'rank four': 1} unresolved = 0
+13 {'polynomial': 3675, 'rational certificate': 592} unresolved = 0

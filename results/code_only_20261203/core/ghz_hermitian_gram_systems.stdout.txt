@@ -1,0 +1,25 @@
+H1 real=66 imaginary=55 rank=4 extra_zeros=['4A', '78']
+H2 real=66 imaginary=55 rank=4 extra_zeros=['78']
+H3 real=66 imaginary=55 rank=4 extra_zeros=[]
+H4 real=66 imaginary=55 rank=4 extra_zeros=[]
+H5 real=66 imaginary=55 rank=6 extra_zeros=[]
+H1 -> H4: 123456789A -> 183546927A
+  149 -> 157
+  157 -> 149
+  25A -> 48A
+  268 -> 268
+  36A -> 36A
+  379 -> 379
+  48 -> 25
+H2 -> H4: 123456789A -> 183546927A
+  149 -> 157
+  157 -> 149
+  25A -> 48A
+  268 -> 268
+  36A -> 36A
+  379 -> 379
+  48 -> 25
+H3: 1 spanning tests, rank 4
+H4: 10 spanning tests, rank 4
+H5: 10 spanning tests, rank 6
+All five labeled Hermitian systems and their span/closure witnesses passed.

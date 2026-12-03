@@ -1,0 +1,214 @@
+{
+  "original_archive": {
+    "path": null,
+    "bytes": 3761859,
+    "sha256": "9c1276effc323571eddcad81a24aa17571400f41c2102ad0726c5bdecade3c73",
+    "original_filename": "g3_lower_bound_14_reproducible.zip",
+    "distributed_on_github": false,
+    "retained_byte_identical_locally": true,
+    "distribution_note": "Contains a manuscript excerpt; retained locally outside GitHub"
+  },
+  "maintained_package": "g3_lower_bound_14/",
+  "checked_archive": {
+    "path": "g3_lower_bound_14_checked.zip",
+    "purpose": "Code-only maintained computation package, excluding manuscript excerpt, with validation guard and current manifest"
+  },
+  "original_manifest_entries": 20,
+  "current_manifest_entries": 21,
+  "changed_original_files": [
+    "g3_lower_bound_14/SHA256SUMS",
+    "g3_lower_bound_14/README.md",
+    "g3_lower_bound_14/g3/certificates.py"
+  ],
+  "additional_files": [
+    "g3_lower_bound_14/SHA256SUMS.original",
+    "g3_lower_bound_14/PATCH_NOTES.md"
+  ],
+  "change_scope": "Explicit certificate-tag input-domain validation and regenerated maintained checksum manifest; supplied certificate data and combinatorial enumeration algorithms unchanged; manuscript excerpt excluded, navigation and current checksums updated for code-only distribution",
+  "regression": {
+    "valid_rational_certificates": 608,
+    "malformed_inputs_rejected": 23,
+    "report": "results/ghz3_release_20261203/ghz3_verifier_regression.json"
+  },
+  "entries": [
+    {
+      "archive_path": "g3_lower_bound_14/SHA256SUMS",
+      "release_path": "g3_lower_bound_14/SHA256SUMS",
+      "original_size": 1639,
+      "original_sha256": "ef70adae578d676283eaa4868ca08b733111830aa4cbfbf6c744fe98e521e1d5",
+      "current_sha256": "cd4f544b2e000157a4b67df83a62b1bd1938218fc082bf91a8fc377b7d44b809",
+      "unchanged": false
+    },
+    {
+      "archive_path": "g3_lower_bound_14/README.md",
+      "release_path": "g3_lower_bound_14/README.md",
+      "original_size": 3315,
+      "original_sha256": "546a9cedc2779ad55d5e73c15a0da6a1c3e6d588ce9dcf1091bffda9c6bfd852",
+      "current_sha256": "2584aa3b6e54bad335f4ae66f9525c08c03c3fcdb413eede83394da3630379b8",
+      "unchanged": false
+    },
+    {
+      "archive_path": "g3_lower_bound_14/check_catalogue.py",
+      "release_path": "g3_lower_bound_14/check_catalogue.py",
+      "original_size": 2357,
+      "original_sha256": "b6f06837c29f3298baa98d7285a7836e72f81d665138741c64cc207591e1f367",
+      "current_sha256": "b6f06837c29f3298baa98d7285a7836e72f81d665138741c64cc207591e1f367",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/README.md",
+      "release_path": "g3_lower_bound_14/g3/README.md",
+      "original_size": 6823,
+      "original_sha256": "d8c5bd420e97f66d45281bc4dcbb15e89ef8c041f31232566005243a93bbc8ca",
+      "current_sha256": "d8c5bd420e97f66d45281bc4dcbb15e89ef8c041f31232566005243a93bbc8ca",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/cases11",
+      "release_path": "g3_lower_bound_14/g3/cases11",
+      "original_size": 313,
+      "original_sha256": "da700cb2c325d5b21bc02a70761e9ed6ceb6a40a1f4b06e280ced79817bb66cf",
+      "current_sha256": "da700cb2c325d5b21bc02a70761e9ed6ceb6a40a1f4b06e280ced79817bb66cf",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/cases12",
+      "release_path": "g3_lower_bound_14/g3/cases12",
+      "original_size": 14281,
+      "original_sha256": "42c0dfcd58f1252d93097fbae33168a5c75b53b69da023c46c110128fa3dee21",
+      "current_sha256": "42c0dfcd58f1252d93097fbae33168a5c75b53b69da023c46c110128fa3dee21",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/cases13",
+      "release_path": "g3_lower_bound_14/g3/cases13",
+      "original_size": 426250,
+      "original_sha256": "dbaac76b3fa396928e0f299fbb5fbb37af64db382161879830ee93ffe9889cfb",
+      "current_sha256": "dbaac76b3fa396928e0f299fbb5fbb37af64db382161879830ee93ffe9889cfb",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/cert12.json",
+      "release_path": "g3_lower_bound_14/g3/cert12.json",
+      "original_size": 3387,
+      "original_sha256": "4ba5b932c2bf162894a0dce7ce40f2d267e015543f5a29ba677440f60997d2dd",
+      "current_sha256": "4ba5b932c2bf162894a0dce7ce40f2d267e015543f5a29ba677440f60997d2dd",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/cert13.json",
+      "release_path": "g3_lower_bound_14/g3/cert13.json",
+      "original_size": 309420,
+      "original_sha256": "db815c4084718274f7b5ac47b80223fb962d63f9e9be433961e2e9b4290410c9",
+      "current_sha256": "db815c4084718274f7b5ac47b80223fb962d63f9e9be433961e2e9b4290410c9",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/certificates.py",
+      "release_path": "g3_lower_bound_14/g3/certificates.py",
+      "original_size": 811,
+      "original_sha256": "2ba959891c5d60e2d2ff0b49c27e3f7b1e10f6b91f31fac1279da2222826e2f1",
+      "current_sha256": "ba906caff29bc84e1b475f98c412e7a66e01611b5f0c5fe9b2239a37227cea07",
+      "unchanged": false
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/enumerate.cpp",
+      "release_path": "g3_lower_bound_14/g3/enumerate.cpp",
+      "original_size": 3796,
+      "original_sha256": "d4f4874eea2e59160a8ef339e3119d0b849f1a4c258a4556596bcd4da41f636e",
+      "current_sha256": "d4f4874eea2e59160a8ef339e3119d0b849f1a4c258a4556596bcd4da41f636e",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/geometry.py",
+      "release_path": "g3_lower_bound_14/g3/geometry.py",
+      "original_size": 2131,
+      "original_sha256": "901700d6e7d0746229d26119ba9f857b4b4ac6ca9d9d4312f745b1d212c4e1e1",
+      "current_sha256": "901700d6e7d0746229d26119ba9f857b4b4ac6ca9d9d4312f745b1d212c4e1e1",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/gram.py",
+      "release_path": "g3_lower_bound_14/g3/gram.py",
+      "original_size": 1890,
+      "original_sha256": "a0fb7a44a28b306ae8e2252e0ce24494d3199e7315d8ba8692c434b3de7518b4",
+      "current_sha256": "a0fb7a44a28b306ae8e2252e0ce24494d3199e7315d8ba8692c434b3de7518b4",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/verified_run.txt",
+      "release_path": "g3_lower_bound_14/g3/verified_run.txt",
+      "original_size": 371,
+      "original_sha256": "6e7e2d57e214ba94757a68f4510e908718f882f5191bfb8dbcdfb64fc8e54d4e",
+      "current_sha256": "6e7e2d57e214ba94757a68f4510e908718f882f5191bfb8dbcdfb64fc8e54d4e",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/g3/verify.py",
+      "release_path": "g3_lower_bound_14/g3/verify.py",
+      "original_size": 2736,
+      "original_sha256": "ca3a4312baebef6f62cf73fdf4cd404ec2bbbb533177eb4fd66607575623fdcc",
+      "current_sha256": "ca3a4312baebef6f62cf73fdf4cd404ec2bbbb533177eb4fd66607575623fdcc",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/independent_g3.cpp",
+      "release_path": "g3_lower_bound_14/independent_g3.cpp",
+      "original_size": 3491,
+      "original_sha256": "de00ded086b598f417d4955070ab6deec653bcaa8f8adec7018805ef933cfdae",
+      "current_sha256": "de00ded086b598f417d4955070ab6deec653bcaa8f8adec7018805ef933cfdae",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/logs/full_replay.txt",
+      "release_path": "g3_lower_bound_14/logs/full_replay.txt",
+      "original_size": 1228,
+      "original_sha256": "9cc4fc3a58459ba9950fb4dcefc47b34feeff3478f39772a204ec72527c9f778",
+      "current_sha256": "9cc4fc3a58459ba9950fb4dcefc47b34feeff3478f39772a204ec72527c9f778",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/proof/v12_g3_excerpt.tex",
+      "release_path": "g3_lower_bound_14/proof/v12_g3_excerpt.tex",
+      "original_size": 7710,
+      "original_sha256": "1f03f4f0bd4e436485050c6c8edefbf015b7e96d53627d0c6aa9d84c0b301e6b",
+      "current_sha256": null,
+      "unchanged": false,
+      "omitted": "Manuscript excerpt retained locally outside GitHub"
+    },
+    {
+      "archive_path": "g3_lower_bound_14/replay.sh",
+      "release_path": "g3_lower_bound_14/replay.sh",
+      "original_size": 567,
+      "original_sha256": "6e018779ca490179856464b133e4fe712d635dfe3855ae37829a567b065dfce3",
+      "current_sha256": "6e018779ca490179856464b133e4fe712d635dfe3855ae37829a567b065dfce3",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/triangle_filter.py",
+      "release_path": "g3_lower_bound_14/triangle_filter.py",
+      "original_size": 1459,
+      "original_sha256": "9681e3e185daf4cabcb6f3debcdc530eb1e3eb064990bba5423a1c9efbd066e5",
+      "current_sha256": "9681e3e185daf4cabcb6f3debcdc530eb1e3eb064990bba5423a1c9efbd066e5",
+      "unchanged": true
+    },
+    {
+      "archive_path": "g3_lower_bound_14/vendor/nauty2_9_3.tar.gz",
+      "release_path": "g3_lower_bound_14/vendor/nauty2_9_3.tar.gz",
+      "original_size": 5496724,
+      "original_sha256": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+      "current_sha256": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+      "unchanged": true
+    }
+  ],
+  "maintained_checked_zip": {
+    "path": "g3_lower_bound_14_checked.zip",
+    "sha256": "f78ed1015b087c446ce603865be66d164732661b48b9b6374338cebc8dfa274a",
+    "bytes": 3764307,
+    "entries": 22,
+    "current_manifest_entries": 21
+  },
+  "excluded_original_files": [
+    "g3_lower_bound_14/proof/v12_g3_excerpt.tex"
+  ]
+}

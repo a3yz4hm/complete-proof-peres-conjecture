@@ -1,0 +1,24 @@
+pending 0
+6 1
+7 0
+8 1
+9 1
+10 5
+11 8
+12 10
+13 42
+14 111
+15 245
+16 612
+17 1386
+18 3247
+19 7986
+20 21433
+21 57966
+Extension totals 57966 35045495 1211467 10647984 1982
+SHA256 of 57966 canonical root records 3714d13e97bd475679e21f78d5bfd0d6f5cd1871960919a311909f5e8be216a9
+Primary terminal visits 1065
+Second terminal visits 1982
+Isomorphism classes in each search 1065
+Classes unique to either search 0
+SHA256 of sorted labelg terminal classes dcccfc7455a6dca73b7d76ba86d04079bf6fda144f0b822cb8d5fcaab1bc1203

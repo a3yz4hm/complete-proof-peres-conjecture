@@ -1,0 +1,21 @@
+{
+  "basic_graphs": 14826,
+  "root_partition": {
+    "cnd_obstruction": 13802,
+    "global_theta": 26,
+    "local_theta": 42,
+    "entered_extension_search": 956
+  },
+  "search_statistics": {
+    "states": 34514,
+    "branching_states": 5327,
+    "prune_ghz": 27043,
+    "prune_isomorphic": 1493,
+    "prune_exact_duplicate": 514,
+    "prune_global_theta": 26,
+    "prune_local_theta": 105,
+    "prune_unblockable_colouring": 5,
+    "terminal_uncolourable": 1
+  },
+  "returned_candidates": 1
+}

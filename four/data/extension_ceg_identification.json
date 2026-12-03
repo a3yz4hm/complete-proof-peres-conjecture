@@ -1,0 +1,9 @@
+{
+  "candidate_graph6": "Q{fcw@@CXA@HWISKd@ooj@{?FKG",
+  "candidate_vertex_labels": "0-based graph6 decoding order",
+  "target_vertex_labels": "1-based manuscript coordinate order",
+  "candidate_to_manuscript": {"0":1,"1":2,"2":3,"3":4,"4":5,"5":10,"6":11,"7":18,"8":12,"9":13,"10":14,"11":15,"12":7,"13":6,"14":9,"15":8,"16":16,"17":17},
+  "edges": 54,
+  "complete_contexts": 9,
+  "verification": "NetworkX GraphMatcher isomorphism to context-supported graph reconstructed from exact manuscript integer coordinates"
+}

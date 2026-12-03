@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "full_catalogues_requested": true,
+  "scope": "GHZ proofs on at most 13 distinct event rays over C, Gram rank at most three; no existence claim at 14",
+  "checks": [
+    {
+      "id": "current_source_integrity",
+      "status": "pass",
+      "manifest_files": 21,
+      "checked_zip_sha256": "f78ed1015b087c446ce603865be66d164732661b48b9b6374338cebc8dfa274a",
+      "failures": []
+    },
+    {
+      "id": "enumeration_and_geometry",
+      "status": "pass",
+      "exit_code": 0,
+      "elapsed_seconds": 31.198,
+      "script": "g3_lower_bound_14/g3/verify.py",
+      "stdout": "enumeration_and_geometry.stdout.txt",
+      "stderr": "enumeration_and_geometry.stderr.txt"
+    },
+    {
+      "id": "triangle_filter",
+      "status": "pass",
+      "exit_code": 0,
+      "elapsed_seconds": 0.259,
+      "script": "g3_lower_bound_14/triangle_filter.py",
+      "stdout": "triangle_filter.stdout.txt",
+      "stderr": "triangle_filter.stderr.txt"
+    },
+    {
+      "id": "independent_catalogue",
+      "status": "pass",
+      "exit_code": 0,
+      "elapsed_seconds": 3.222,
+      "script": "g3_lower_bound_14/check_catalogue.py",
+      "stdout": "independent_catalogue.stdout.txt",
+      "stderr": "independent_catalogue.stderr.txt"
+    }
+  ]
+}
