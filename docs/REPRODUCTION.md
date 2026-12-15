@@ -29,13 +29,27 @@ legacy three-dimensional survivor. Optional flags replay the 92 exact v10 core
 checks, all 1,654 stored GHZ retained-family decisions, and all 25,122 CEG18
 extension records. `results/release_20261203/release_checks.json` records the actual run.
 
-The earlier release checks are finite certificate replays. The CEG18/LBPC21
-full graph enumerations, order-24 three-dimensional KS searches and cited
-mathematical proofs were not rerun. The newly supplied GHZ3 computation was
+The December 3 release checks were finite certificate replays. They did not
+rerun the full CEG18/LBPC21 graph enumerations or the order-24 KS searches.
+For the subsequent order-24 replay, see Appendix B.2 below. The newly supplied GHZ3 computation was
 rerun from both enumeration sources, and all its stored exact exclusions were
 checked. See [GHZ3_VERIFICATION.md](GHZ3_VERIFICATION.md) for the stages, count
 conventions and checker patch. A successful exit code does not certify every
 statement in the manuscript.
+
+## Appendix B.2 at maximum degree at most four
+
+Run this separate check from the repository root on Linux or WSL.
+
+```sh
+bash ks3_b2_degree4/replay.sh
+```
+
+The [replay](../ks3_b2_degree4/README.md) builds the bundled nauty 2.9.3,
+regenerates 7,093 triangle skeletons and checks 6,548 universal witnesses.
+It reruns the 545 remaining searches and compares all five output files
+with the [reference data](../ks3_b2_degree4/results/). The SAT proof counts
+below refer to the original v12 archive.
 
 ## Directory and manuscript-name correspondence
 

@@ -4,12 +4,20 @@
 the supplied v12 manuscript. Manuscript excerpt files are kept outside GitHub.
 Search domains and reconstruction commands are in [RECONSTRUCTION.txt](../RECONSTRUCTION.txt).
 
+For the current Appendix B.2, see the [independent replay](../ks3_b2_degree4/README.md)
+and its [census](../ks3_b2_degree4/results/census.tsv). With the degree capped
+at four, 6,548 of the 7,093 skeletons have a universal stable transversal.
+A uniform edge search rules out uncolorable completions for the remaining 545.
+The v12 JSON preserves the historical split of those 545 cases into 543 SAT
+proofs and two separate cases. The new search does not use those proofs.
+
 The large **m3 >= 25** computational archive is distributed separately because
 of its size and is available from the authors on request. It covers the
 order-23/order-24 outputs, 7,632 SAT proofs (7,089+543), 91 through-order-23
 terminal identities, 1,996 high-degree terminal class certificates and
-validation records. Those KS3 census totals remain transcribed; the full
-computation was not rerun in this release.
+validation records. The v12 counts describe that archive. Only the subset
+identified above and the 10 universal witnesses for degree cap five were
+rechecked here.
 
 The complete GHZ3 computational package is included at
 [g3_lower_bound_14](../g3_lower_bound_14/README.md) and in its

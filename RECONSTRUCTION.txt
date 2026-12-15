@@ -127,6 +127,16 @@ SAT clauses enforce degrees, no four-cycle, preserved triangles, and at least
 one blocking edge for every stable transversal. Geometric clauses and symmetry
 restrictions require their own exact checks and orbit-coverage records.
 
+KS order 24, Delta<=4 (Appendix B.2): run from the repository root
+
+  bash ks3_b2_degree4/replay.sh
+
+Of 7,093 skeletons, 6,548 have a stable transversal containing no admissible
+pair. For each of the remaining 545, choose a surviving transversal and
+branch on each admissible edge within it. Update vertex degrees, distances
+and surviving transversals after each addition. The search finds no
+uncolorable completion. See ks3_b2_degree4/README.md for the full procedure.
+
 KS order 24, Delta>=6: k=23-Delta with 6<=Delta<=11. Enumerate full inherited
 matchings, attachment groups and neighbor matchings. Apply largest-probability
 submatching restrictions, forbidden injective subgraph maps and exact geometric

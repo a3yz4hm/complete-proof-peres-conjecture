@@ -6,6 +6,11 @@ results. Manuscript LaTeX sources, figures, PDFs, document templates, writing
 generators and editorial/build records are kept outside this GitHub release.
 The local paper release is preserved separately.
 
+The [Appendix B.2 replay](ks3_b2_degree4/README.md) covers all 7,093 triangle
+skeletons on 24 vertices for maximum degree at most four. A single stable
+transversal suffices for 6,548 skeletons. Branching on admissible edges rules
+out uncolorable completions for the other 545.
+
 The large computational archive for **m3 >= 25** is distributed separately
 because of its size and is available from the authors on request. The full
 search was not rerun in preparing this release. The complete computational
@@ -14,7 +19,15 @@ included. See [material availability](docs/MATERIAL_AVAILABILITY.md).
 
 ## Run the checks
 
-Use Python 3.12 or later without `-O`, from the repository root:
+For Appendix B.2, run the following command from the repository root on
+Linux or WSL. It builds the bundled nauty source and compares all five
+regenerated files with the [reference results](ks3_b2_degree4/results/).
+
+```sh
+bash ks3_b2_degree4/replay.sh
+```
+
+For the other checks, use Python 3.12 or later without `-O` from the repository root.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -46,6 +59,7 @@ Linux/WSL source-search commands, runtime requirements and replay limits.
 |---|---|
 | [g3_lower_bound_14](g3_lower_bound_14/README.md), [checked ZIP](g3_lower_bound_14_checked.zip) | GHZ3 generators, full candidate lists, exact exclusions and maintained certificate-tag validator; manuscript excerpt excluded |
 | [GHZ3 verification](docs/GHZ3_VERIFICATION.md) | Actual catalogue comparisons, 4,429 exact exclusions, count conventions and validation patch |
+| [Appendix B.2](ks3_b2_degree4/README.md) | Triangle skeletons, stable transversals and [545 branch searches](ks3_b2_degree4/results/branches.tsv) for maximum degree at most four |
 | [legacy_ks3_independent_review](legacy_ks3_independent_review/START_HERE.txt), [original ZIP](ks3-independent-review.zip) | Complete earlier m3 >= 19 computational review packet; its three cross-check `.out` files are generated outputs |
 | [LBPC21 package](lbpc21_dimension6_uniqueness/lbpc21_reproducibility/README.md) | Search sources, terminal records, exact certificates, coordinates and ten-event audit; manuscript/proof document folder excluded |
 | [four](four/README.md), [compact ZIP](ks_v12_small_verification.zip) | CEG18 source, basic catalogue, complete stored extension trace and exact checker |

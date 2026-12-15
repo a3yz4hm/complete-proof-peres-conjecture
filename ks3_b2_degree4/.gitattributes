@@ -1,0 +1,2 @@
+# Preserve byte comparisons on Windows checkouts used from WSL.
+* text eol=lf

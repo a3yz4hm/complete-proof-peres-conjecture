@@ -5,10 +5,17 @@
 
 - `m3 >= 19` 的[原始独立复核包](ks3-independent-review.zip)及[展开目录](legacy_ks3_independent_review/START_HERE.txt)完整保留。
 - `g3 >= 14` 的完整计算材料见[展开目录](g3_lower_bound_14/README.md)和[维护版 ZIP](g3_lower_bound_14_checked.zip)。两套枚举一致，全部 4,429 个较大候选已精确排除。维护版包含证书标签输入校验补丁；原完整 ZIP 含手稿摘录，仅在本地保留。
+- [附录 B.2](ks3_b2_degree4/README.md) 提供 24 个顶点、最大度不超过 4 的复核代码和结果。7,093 个骨架中，6,548 个可由固定的稳定横贯直接排除，其余 [545 个](ks3_b2_degree4/results/branches.tsv) 均由逐边分支搜索排除。
 - `m3 >= 25` 的完整计算归档因体积较大单独保存，可向作者索取。本次未重跑其全量枚举。
 - 六维材料见 [LBPC21](lbpc21_dimension6_uniqueness/lbpc21_reproducibility/README.md)，四维材料见 [four](four/README.md)。计算源码、候选和证书保持，论文文档已从分发版移除。
 
-在仓库根目录运行，使用 Python 3.12 或以上且不要加 `-O`：
+在 Linux 或 WSL 下从仓库根目录运行以下命令，即可重跑附录 B.2 中最大度不超过 4 的全部搜索，并逐字节比对五份结果文件。
+
+```sh
+bash ks3_b2_degree4/replay.sh
+```
+
+其他复核命令也在仓库根目录运行，使用 Python 3.12 或以上且不要加 `-O`。
 
 ```sh
 python -m pip install -r requirements.txt
