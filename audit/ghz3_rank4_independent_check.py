@@ -80,5 +80,7 @@ report = {'scope':'12-event case 123; full 13x13 event/state Hermitian equations
           'representation_conventions':{'edges':'orthogonality','field':'C',
           'full_input_graph':'faithful','fixed-edge equations':'may allow extra zeros',
           'excluded_dimension':'ambient dimension / Hermitian Gram rank at most 3'}}
-(HERE/'ghz3_rank4_independent_check.json').write_text(json.dumps(report,indent=2)+'\n')
+out = Path(__file__).resolve().parents[1] / "results" / "current" / "audit"
+out.mkdir(parents=True, exist_ok=True)
+(out / "ghz3_rank4_independent_check.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(report,indent=2))

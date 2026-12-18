@@ -79,5 +79,7 @@ report = {
     "completion": {"rays":21,"gram_rank":6,"orthogonal_pairs":orthogonal_count,"bases":7},
     "certificate_statistics": {"exclusions":1064,"multipliers":28164,"maximum_rows":99,"maximum_multiplier_magnitude":8},
 }
-(HERE / "de_exact_checks.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
+out = Path(__file__).resolve().parents[1] / "results" / "current" / "audit"
+out.mkdir(parents=True, exist_ok=True)
+(out / "de_exact_checks.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(report, indent=2))

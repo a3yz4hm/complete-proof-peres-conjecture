@@ -1993,7 +1993,9 @@
         "path": "verification_v10/results/global_ghz_replay.json",
         "size": 7545,
         "sha256": "47a5699d5387ee553586287c81b97fadbd62aab80e78dff2ac53df9a9b85d90b",
-        "release_path": "verification_v10/results/global_ghz_replay.json"
+        "release_path": "verification_v10/results/global_ghz_replay.json",
+        "distributed_sha256": "408d10209211b3475da45f83d0c0635713f405419be5a112e2c9bd8c28d12b16",
+        "change_scope": "Use repository-relative paths in the stored follow-up report and update its manifest. Inputs and checks are unchanged."
       },
       {
         "path": "verification_v10/results/skeleton_catalog_audit.json",
@@ -2096,7 +2098,9 @@
         "path": "verification_v10/SHA256SUMS",
         "size": 7620,
         "sha256": "533d566f028f764d3ce0edf271d4a2417c333bb7c95990b09dee410ecf8a109c",
-        "release_path": "verification_v10/SHA256SUMS"
+        "release_path": "verification_v10/SHA256SUMS",
+        "distributed_sha256": "d656ee224b5fcf01bd67afa4e5f5c62fb03015558cb65e395c6e5d33e0fdb8dc",
+        "change_scope": "Use repository-relative paths in the stored follow-up report and update its manifest. Inputs and checks are unchanged."
       }
     ]
   }

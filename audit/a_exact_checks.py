@@ -31,5 +31,7 @@ for t in templates:
         assert (c.T*W*d)[0] == 0
     results.append({'id':t['id'], 'rank':A.rank(), 'added_identities_passed':True})
 report = {'scope':'Appendix A rational factors and newly displayed span/complement identities; no all-graph enumeration', 'checks':results}
-(ROOT/'audit'/'a_exact_checks.json').write_text(json.dumps(report,indent=2)+'\n')
+out = Path(__file__).resolve().parents[1] / "results" / "current" / "audit"
+out.mkdir(parents=True, exist_ok=True)
+(out / "a_exact_checks.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(report,indent=2))

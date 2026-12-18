@@ -1,4 +1,7 @@
-RECONSTRUCTION SPECIFICATION — appendix release 2026-12-03
+RECONSTRUCTION SPECIFICATION — arXiv:2612.27917v1
+
+Run commands from the repository root unless a different directory is shown.
+See docs/REPRODUCTION.md for the source builds and the standalone searches.
 
 Conventions
 ===========
@@ -25,16 +28,18 @@ every selected clique. Context collisions and exact affine Hermitian Gram tests
 exclude impossible families. The surviving five fixed graph-context systems
 have unique Gram matrices of ranks 4,4,4,4,6.
 
-Full source census/screen:
-  cd verification_v10
-  python verify.py --census --global-ghz --output NEW_OUTPUT
+Appendices A.1 and A.2, including the exact dual checks:
+  bash lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/replay.sh /path/to/geng
+
+Separate v10 source census and screen:
+  (cd verification_v10 && python verify.py --census --global-ghz --output ../results/current/v10-search)
 Requires geng/nauty, C++17, nauty development headers/library and pkg-config;
-numerical discovery dependencies are in requirements-search.txt. Preserved
-historical claim_inventory remains v10-specific; do not treat --strict as a
-v12 publication verdict. Retained-family exact replay only:
+discovery dependencies are in verification_v10/requirements-search.txt.
+Check the generated summary for skipped or unverified stages. The v10
+claim inventory refers to an earlier manuscript. To replay only the
+retained-family decisions, run
   python tools/check_release.py --ghz-followup
-The latter reconstructs 1,654 stored retained systems and their decisions; it
-does not screen the millions of rejected graph records again.
+This checks 1,654 retained systems without repeating the initial screen.
 
 2. Four-dimensional CEG18 search
 ===============================
@@ -55,7 +60,8 @@ no assignment is an uncolorable leaf. The supplied transcript has 25,122 nodes,
 
 Portable full stored-trace replay:
   python tools/check_release.py --extensions
-or, after unpacking ks_v12_small_verification.zip:
+
+The standalone compact packet uses the following command.
   python four/check_four.py
 
 Catalog-generation source is four/code/generate_skeletons.cpp; its build
@@ -66,28 +72,28 @@ transcript replay, rerunning discovery uses CVXPY/Clarabel and nauty.
 3. Six-dimensional LBPC21 search
 ===============================
 The lower-bound search covers orders 6..20 with degree cap nine and has six
-stored uncolorable terminals, all exactly excluded. The equality search uses
+stored uncolorable terminals, all exactly excluded. This is an additional
+check on the completion argument in Section 7.1. The equality search uses
 order 21 and degree cap ten: 57,966 basic roots, 734,260 original extension
 visits, and 1,065 terminal records. Integer projector-moment identities exclude
 1,064; an explicit bijection identifies the remaining graph with L(K7).
 Independent extension and second-search sources are retained separately.
 
 Full supplied Linux/WSL source replay, building bundled nauty from source:
-  cd lbpc21_dimension6_uniqueness/lbpc21_reproducibility
-  bash replay.sh full
-Stored certificate replay uses bash replay.sh quick, or the portable top-level
-tools/check_release.py. Full source enumeration was not rerun in this release.
-The final standard Hermitian C6 coordinates and H5-derived Gram rigidity are
-checked by distinct programs. Their purposes must be distinguished: existence
-and KS parity do not by themselves establish global uniqueness.
+  (cd lbpc21_dimension6_uniqueness/lbpc21_reproducibility && bash replay.sh full)
+
+The second order-21 search is separate:
+  python lbpc21_dimension6_uniqueness/lbpc21_reproducibility/checks/second_search/replay.py
+For stored certificates run python tools/check_release.py.
+Separate programs check the coordinates in C^6 and the uniqueness of
+the Gram matrix derived from H5. Parity proves uncolorability. Uniqueness
+also requires the graph classification and completion argument.
 
 4. Three-dimensional GHZ and KS searches
 ======================================
-The current v12 search specification and reported totals are recorded in
-theory_core/census_claims_v12.json; reconstruction domains are stated below.
-The KS3 totals are transcriptions of the supplied manuscript. The newly
-included g3>=14 package regenerates and checks the GHZ3 census independently
-of those KS3 totals.
+The preprint counts are summarized in theory_core/README.md. The file
+theory_core/census_claims_v12.json preserves the counts from an earlier
+draft. In particular, the degree-four case in B.2 is now handled uniformly.
 
 GHZ domain: connected four-cycle-free graphs on 3..13 vertices with minimum
 degree >=2; all triangles plus a matching of nontriangle pair contexts covering
@@ -97,9 +103,9 @@ exclusions and rational affine Gram certificates. An exceptional order-12
 case requires a unique Hermitian Gram matrix of rank four.
 
 Complete GHZ3 material: g3_lower_bound_14/ (maintained) and the checked ZIP;
-the original complete ZIP contains a manuscript excerpt and is retained locally, outside GitHub.
-Original lists at orders 11,12,13 contain 4,158,4267 candidates. Applying the
-triangle-comparison rule leaves 4,144,3732. Every record of the larger lists
+see g3_source_archive.json for its provenance. At orders 11, 12 and 13,
+the original lists contain 4, 158 and 4,267 candidates, respectively.
+The triangle comparison leaves 4, 144 and 3,732. Every record of the larger lists
 is exactly excluded. The second generator uses geng -q -c -d2 -f n and
 compares colored marked-graph multisets, including multiplicity, via labelg.
 Both enumerations were rerun through n=13 in this release.
@@ -108,11 +114,12 @@ Both enumerations were rerun through n=13 in this release.
   python tools/check_ghz3.py --full --nauty-dir /absolute/path/to/nauty2_9_3
 
 The first command checks integrity, stored geometry and triangle counts;
-the second also regenerates both catalogues and requires G++ and nauty 2.9.3.
+the second also regenerates both catalogues and requires G++ with C++20
+support and nauty 2.9.3.
 The expanded checker contains the documented certificate-tag domain guard.
 See docs/GHZ3_VERIFICATION.md for original/maintained manifests and actual logs.
 
-KS orders <=23: residual R with 3<=k<=18 and
+KS orders <=23: residual R with 4<=k<=18 and
   max(4,Delta(R)) <= Delta <= min(k,22-k).
 Disconnected residuals are included; minimum residual degree >=2. Inherited
 pairs form a matching covering vertices outside triangles; paired endpoints
@@ -126,6 +133,9 @@ Reconstruct triangle skeletons; extra edges join vertices at distance >=4.
 SAT clauses enforce degrees, no four-cycle, preserved triangles, and at least
 one blocking edge for every stable transversal. Geometric clauses and symmetry
 restrictions require their own exact checks and orbit-coverage records.
+Ten skeletons admit universal witnesses. There is one SAT proof for each
+of 7,081 other skeletons. At degree exactly five, eight branches cover the
+last two skeletons, giving 7,089 SAT proofs altogether.
 
 KS order 24, Delta<=4 (Appendix B.2): run from the repository root
 
@@ -142,7 +152,7 @@ matchings, attachment groups and neighbor matchings. Apply largest-probability
 submatching restrictions, forbidden injective subgraph maps and exact geometric
 identities. The large complete data, SAT proofs, terminal certificates and
 validation records for the m3>=25 searches are distributed separately because
-of their size and are available from the authors on request. The full m3>=25
+of their size and are available from the corresponding author on request. The full m3>=25
 computation was not rerun here; the included g3>=14 computation was rerun as
 specified above.
 

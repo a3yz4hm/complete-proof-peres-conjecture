@@ -16,13 +16,13 @@ graphs and marks every pair context containing the proof state. Unspecified
 Gram inner products are left free in the relaxations. Strict probability slack
 is invoked only for an orthogonality edge whose pair is unmarked.
 The proof state is specified separately and is not included in the event count.
-This computation excludes orders at most 13; it does not establish existence
-at order 14.
+This computation excludes orders at most 13. Existence at order 14 remains open in the paper.
 
 ## Actual replay
 
-The release preparation performed the following checks, using Python 3.13.13,
-SymPy 1.14.0 and GCC/G++ 15.2.0 on Windows:
+The archived December 3 run used Python 3.13.13, SymPy 1.14.0 and
+GCC/G++ 15.2.0 on Windows. The [Linux check](../results/README.md)
+reproduced the catalogue counts and exact exclusions.
 
 | Step | Result |
 |---|---|
@@ -32,8 +32,8 @@ SymPy 1.14.0 and GCC/G++ 15.2.0 on Windows:
 | Probability/triangle comparison | Remaining counts at orders 11, 12, 13 are 4, 144, 3,732 |
 | Independent nauty-based enumeration | Orders 3–13 compared as complete colored marked-graph multisets, including multiplicities; all equal |
 
-The original generator sends a larger candidate set to exact geometry than the
-triangle-filtered census displayed in the manuscript:
+Appendix A.4 reports the counts before and after triangle comparison.
+The exact geometric checks cover the entire list before comparison.
 
 | Events | Original candidates | After triangle comparison | Polynomial exclusions | Rational Gram exclusions | Rank-four exclusion |
 |---:|---:|---:|---:|---:|---:|
@@ -81,14 +81,15 @@ python tools/check_ghz3.py
 
 This checks package integrity, all supplied geometric certificates and the
 triangle-filtered counts. To regenerate both combinatorial catalogues as well,
-with G++ available and an installed nauty 2.9.3 containing `geng` and `labelg`:
+with a C++20 compiler (G++) available and an installed nauty 2.9.3 containing `geng` and `labelg`:
 
 ```sh
 python tools/check_ghz3.py --full --nauty-dir /absolute/path/to/nauty2_9_3
 ```
 
 Fresh logs default to `results/current/ghz3/`; `--output DIRECTORY` selects
-another location. The maintained code-only package retains the Linux
-`bash replay.sh` entry point, using its current checksum list. Use the expanded version for the input-validation
-guard. The large **m3 >= 25** archive remains separately available from the
-authors on request; this GHZ package does not replace that KS computation.
+another location. For a Linux run that builds nauty automatically, use
+`bash g3_lower_bound_14/replay.sh` from the repository root. The top-level
+Python checker additionally compares all three triangle counts against the
+recorded values and saves the results. The full three-dimensional KS archive
+is [available separately](MATERIAL_AVAILABILITY.md).

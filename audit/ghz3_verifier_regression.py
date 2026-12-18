@@ -90,5 +90,7 @@ report = {'status':'PASS','scope':'All 608 shipped rational certificates and ver
           'stored_certificates_accepted':counts,'stored_term_counts':dict(tag_counts),
           'malformed_controls_rejected':len(rejections),'controls':rejections,
           'unexpected_programming_errors_propagate':True}
-(HERE/'ghz3_verifier_regression.json').write_text(json.dumps(report,indent=2)+'\n')
+out = Path(__file__).resolve().parents[1] / "results" / "current" / "audit"
+out.mkdir(parents=True, exist_ok=True)
+(out / "ghz3_verifier_regression.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(report,indent=2))

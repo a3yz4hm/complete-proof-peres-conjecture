@@ -32,3 +32,12 @@ build/
 *.fls
 *.synctex.gz
 *.toc
+
+# Local configuration and private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.DS_Store

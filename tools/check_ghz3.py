@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check the packaged g3>=14 computation; --full also regenerates both catalogues."""
 import argparse
+from ast import literal_eval
 import hashlib
 import json
 import os
@@ -11,6 +12,22 @@ import time
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / 'g3_lower_bound_14'
+
+
+def triangle_counts(output):
+    """Check each printed row of the archived triangle filter."""
+    expected = {11: {'retain': 4}, 12: {'retain': 144, 'triangle': 14},
+                13: {'retain': 3732, 'triangle': 535}}
+    observed = {}
+    for line in output.splitlines():
+        order, raw_counts = line.split(None, 1)
+        n = int(order)
+        if n in observed:
+            raise ValueError(f'Repeated triangle-filter row for order {n}')
+        observed[n] = literal_eval(raw_counts)
+    if observed != expected:
+        raise ValueError(f'Expected {expected}, received {observed}')
+    return observed
 
 
 def main():
@@ -40,6 +57,8 @@ def main():
             failures.append(relative)
         count += 1
     metadata = json.loads((ROOT / 'g3_source_archive.json').read_text(encoding='utf-8'))
+    if count != metadata['current_manifest_entries']:
+        failures.append('Unexpected number of entries in SHA256SUMS')
     archive_info = metadata['maintained_checked_zip']
     archive = (ROOT / archive_info['path']).resolve()
     if not archive.is_relative_to(ROOT) or not archive.is_file() or hashlib.sha256(archive.read_bytes()).hexdigest() != archive_info['sha256']:
@@ -56,12 +75,18 @@ def main():
                                  text=True, encoding='utf-8', errors='replace')
         (out / f'{name}.stdout.txt').write_text(process.stdout, encoding='utf-8')
         (out / f'{name}.stderr.txt').write_text(process.stderr, encoding='utf-8')
-        checks.append({'id': name, 'status': 'pass' if process.returncode == 0 else 'fail',
-                       'exit_code': process.returncode,
-                       'elapsed_seconds': round(time.monotonic() - start, 3),
-                       'script': f'g3_lower_bound_14/{script}',
-                       'stdout': f'{name}.stdout.txt', 'stderr': f'{name}.stderr.txt'})
-        print(f"{name}: {checks[-1]['status']}", flush=True)
+        check = {'id': name, 'status': 'pass' if process.returncode == 0 else 'fail',
+                 'exit_code': process.returncode,
+                 'elapsed_seconds': round(time.monotonic() - start, 3),
+                 'script': f'g3_lower_bound_14/{script}',
+                 'stdout': f'{name}.stdout.txt', 'stderr': f'{name}.stderr.txt'}
+        if name == 'triangle_filter' and process.returncode == 0:
+            try:
+                check['counts_by_order'] = triangle_counts(process.stdout)
+            except (ValueError, SyntaxError) as exc:
+                check.update(status='fail', error=str(exc))
+        checks.append(check)
+        print(f"{name}: {check['status']}", flush=True)
 
     if not failures:
         run('enumeration_and_geometry' if args.full else 'geometry', 'g3/verify.py',

@@ -1,100 +1,86 @@
-# Complete proof of the Peres conjecture: reproduction materials
+# Complete Proof of the Peres Conjecture for Contextuality
 
-This repository distributes computational source code, graph inputs, exact
-certificates, coordinate data, reproduction instructions and observed check
-results. Manuscript LaTeX sources, figures, PDFs, document templates, writing
-generators and editorial/build records are kept outside this GitHub release.
-The local paper release is preserved separately.
+**De-Ze Bu, Fu-Lin Wu, and Zhen-Peng Xu**
 
-The [Appendix B.2 replay](ks3_b2_degree4/README.md) covers all 7,093 triangle
-skeletons on 24 vertices for maximum degree at most four. A single stable
-transversal suffices for 6,548 skeletons. Branching on admissible edges rules
-out uncolorable completions for the other 545.
+[arXiv:2612.27917v1](https://arxiv.org/abs/2612.27917v1) · [Full text](https://arxiv.org/html/2612.27917v1) · [中文说明](README_zh.md)
 
-The large computational archive for **m3 >= 25** is distributed separately
-because of its size and is available from the authors on request. The full
-search was not rerun in preparing this release. The complete computational
-materials for **g3 >= 14** and the original **m3 >= 19** review packet are
-included. See [material availability](docs/MATERIAL_AVAILABILITY.md).
+This repository accompanies the proof that every Kochen–Specker (KS) set in
+complex dimension at least three contains at least 18 rays. It includes
+search programs, graph catalogues, exact certificates and scripts for
+checking the computational parts of the proof.
+
+## Find a calculation
+
+| Paper | Result | Where to start |
+|---|---|---|
+| §3, Appendices A.1–A.3 | Five realizable ten-event GHZ graph–context pairs, three faithful | [Enumeration and Gram matrices](lbpc21_dimension6_uniqueness/lbpc21_reproducibility/ten_event_audit/README.md) |
+| Appendix A.4 | At least 14 events in dimension three | [Two enumerations and 4,429 exact exclusions](docs/GHZ3_VERIFICATION.md) |
+| §5, Appendix B | At least 25 KS rays in dimension three | [Search specifications and counts](theory_core/README.md) · [Degree at most four on 24 vertices](ks3_b2_degree4/README.md) |
+| §6, Appendix C | CEG18 is the unique minimum in dimension four | [Catalogue, extension trace and checker](four/README.md) |
+| Appendix D | At least 19 rays in dimension five | [Shared Gram data and span checks](docs/CLAIM_MAP.md#appendix-d) |
+| §7, Appendix E | LBPC21 is the unique minimum in dimension six | [Searches, terminal certificates and coordinates](lbpc21_dimension6_uniqueness/lbpc21_reproducibility/README.md) |
+
+### Three-dimensional KS search
+
+The complete search archive for $m_3 \ge 25$ is too large to include here.
+It is available on request from the corresponding author, Zhen-Peng Xu.
+The repository includes a standalone reproduction of the calculation in
+Appendix B.2 for maximum degree at most four.
+The [earlier verification package](ks3-independent-review.zip) covers $m_3 \ge 19$.
+See [material availability](docs/MATERIAL_AVAILABILITY.md) for the scope of each package.
 
 ## Run the checks
 
-For Appendix B.2, run the following command from the repository root on
-Linux or WSL. It builds the bundled nauty source and compares all five
-regenerated files with the [reference results](ks3_b2_degree4/results/).
+Run the following commands from the repository root with Python 3.12 or 3.13
+in a fresh virtual environment. Keep Python assertions enabled.
+
+```sh
+python -m pip install -r requirements-extensions.txt
+python tools/check_release.py --audit-core --ghz-followup --extensions
+python tools/check_ghz3.py
+```
+
+The first checker verifies the distributed source files, then replays stored
+certificates, including all 1,654 retained GHZ decisions and the 25,122-node
+CEG18 trace. The second checks all supplied three-dimensional GHZ candidates.
+
+To regenerate all 7,093 triangle skeletons in Appendix B.2 and check the
+6,548 universal witnesses and 545 branching searches on Linux or WSL, run
 
 ```sh
 bash ks3_b2_degree4/replay.sh
 ```
 
-For the other checks, use Python 3.12 or later without `-O` from the repository root.
+The [reproduction guide](docs/REPRODUCTION.md) gives build requirements,
+commands for regenerating catalogues and expected outputs.
+The [evidence map](docs/CLAIM_MAP.md) connects each step to its inputs and
+explains how earlier manuscript versions relate to the preprint.
+[Search specifications](RECONSTRUCTION.txt) and
+[certificate checks](CERTIFICATE_FORMAT.txt) describe the mathematical tests.
 
-```sh
-python -m pip install -r requirements.txt
-python tools/check_release.py
-python tools/check_ghz3.py
+### Local results
+
+The [run summary](results/README.md) lists the checks performed for this version.
+The Python commands write `results/current/release_checks.json` and
+`results/current/ghz3/summary.json`. An exit code of zero means the requested
+checks passed. The default output directory is ignored by Git.
+Use `--output DIRECTORY` to keep a separate run.
+
+## Cite the paper
+
+```bibtex
+@misc{BuWuXu2026Peres,
+  author        = {Bu, De-Ze and Wu, Fu-Lin and Xu, Zhen-Peng},
+  title         = {Complete Proof of the {Peres} Conjecture for Contextuality},
+  year          = {2026},
+  eprint        = {2612.27917},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  doi           = {10.48550/arXiv.2612.27917},
+  url           = {https://arxiv.org/abs/2612.27917}
+}
 ```
 
-For stored v10 exact checks, GHZ retained-family decisions and the complete
-stored CEG18 extension trace:
-
-```sh
-python -m pip install -r requirements-extensions.txt
-python tools/check_release.py --audit-core --ghz-followup --extensions
-```
-
-To regenerate both GHZ3 catalogues, also install G++ and nauty 2.9.3:
-
-```sh
-python tools/check_ghz3.py --full --nauty-dir /absolute/path/to/nauty2_9_3
-```
-
-Fresh runs default to ignored `results/current/`; `--output DIRECTORY` selects
-another location. [Reproduction details](docs/REPRODUCTION.md) explain the
-Linux/WSL source-search commands, runtime requirements and replay limits.
-
-## Materials
-
-| Location | Contents |
-|---|---|
-| [g3_lower_bound_14](g3_lower_bound_14/README.md), [checked ZIP](g3_lower_bound_14_checked.zip) | GHZ3 generators, full candidate lists, exact exclusions and maintained certificate-tag validator; manuscript excerpt excluded |
-| [GHZ3 verification](docs/GHZ3_VERIFICATION.md) | Actual catalogue comparisons, 4,429 exact exclusions, count conventions and validation patch |
-| [Appendix B.2](ks3_b2_degree4/README.md) | Triangle skeletons, stable transversals and [545 branch searches](ks3_b2_degree4/results/branches.tsv) for maximum degree at most four |
-| [legacy_ks3_independent_review](legacy_ks3_independent_review/START_HERE.txt), [original ZIP](ks3-independent-review.zip) | Complete earlier m3 >= 19 computational review packet; its three cross-check `.out` files are generated outputs |
-| [LBPC21 package](lbpc21_dimension6_uniqueness/lbpc21_reproducibility/README.md) | Search sources, terminal records, exact certificates, coordinates and ten-event audit; manuscript/proof document folder excluded |
-| [four](four/README.md), [compact ZIP](ks_v12_small_verification.zip) | CEG18 source, basic catalogue, complete stored extension trace and exact checker |
-| [original_peres_code](original_peres_code/README.md), [verification_v10](verification_v10/README.md) | Supplied code, graph streams, exact data and historical computational audits |
-| [theory_core](theory_core/README.md) | Reported census totals and computation pointers; no manuscript excerpt |
-| [audit](audit/) | Executable span/completion, full Hermitian-system and malformed-certificate checks |
-| [RECONSTRUCTION.txt](RECONSTRUCTION.txt), [CERTIFICATE_FORMAT.txt](CERTIFICATE_FORMAT.txt) | Search domains, reconstruction commands and exact acceptance rules |
-| [CLAIM_MAP.md](docs/CLAIM_MAP.md) | Result-to-code correspondence and actual replay scope |
-
-The observed checks include 1,064 LBPC21 exclusions and the L(K7) survivor,
-five unique Hermitian GHZ systems of ranks (4,4,4,4,6), LBPC21 coordinates,
-92 core checks, all 1,654 stored retained-family decisions, and a CEG18 trace
-with 14,826 roots and 25,122 nodes. Both GHZ3 enumeration implementations were
-rerun through order 13, with matching marked-graph multisets and filtered
-counts (4,144,3732); all 4,429 larger-list candidates were exactly excluded.
-The other full source enumerations were not rerun. Saved computation results
-are under [results](results/). A clean online dependency installation was not
-tested; the observed environment is documented in the reproduction notes.
-
-[source_archives.json](source_archives.json) records the earlier input archive
-hashes, retained paths and intentional exclusions. [g3_source_archive.json](g3_source_archive.json)
-records the original GHZ3 input hash, maintained changes and checked ZIP hash.
-The original GHZ3 ZIP contains a manuscript excerpt and is retained locally,
-outside GitHub. The checked ZIP contains the same computational data and the
-documented validation guard, with a regenerated checksum list.
-
-Edges in constraint graphs mean orthogonality. Rays are distinct and rank one.
-Ten-event GHZ searches allow non-faithful representations over R or C with no
-imposed Gram-rank bound. Four/six-dimensional constraint searches allow
-non-faithful representations over C of Gram rank at most four/six. The final
-CEG18 closure and LBPC21 configurations are faithful over C of exact Gram
-rank four and six, respectively. GHZ3 enumerates faithful full orthogonality
-graphs over C of Gram rank at most three. Further conventions are in
-[RECONSTRUCTION.txt](RECONSTRUCTION.txt).
-
-No new project-wide license or authorship identity has been assigned. Bundled
-dependency-source copyright notices and third-party documentation are retained.
-中文导航：[README_zh.md](README_zh.md).
+For reproducibility, record the Git commit used for your calculations.
+Bundled third-party sources retain their own notices. No project-wide
+license has been specified.

@@ -10,4 +10,4 @@ Running theta...
   {'pass': 3} (0.06s)
 Checks: {'pass': 92}. Claims: {'verified': 30, 'issue': 3, 'unverified': 1}.
 Publication verification is incomplete.
-Evidence written to D:\ProgramFiles\Project\KS_Research_Archive\01_versions\02_autor_ks_snapshot_2026-09-17\output\appendix_release_20261203\reproducibility\results\current\v10_core
+Evidence written to results/current/v10_core

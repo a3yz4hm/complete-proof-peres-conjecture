@@ -1,4 +1,4 @@
-EXACT CERTIFICATE CHECKS — appendix release 2026-12-03
+EXACT CERTIFICATE CHECKS — arXiv:2612.27917v1
 
 Integers and rationals are exact. Rational strings such as "-3/7" are parsed
 symbolically. No floating-point residual is an acceptance criterion. Graph6
@@ -10,15 +10,20 @@ verification_v10/data/ghz_templates.json and the LBPC package's
 gram_witnesses/templates.json store A, b and positive rational D_squared.
 Form G=[A b]^T diag(D_squared)[A b]. Check G_hh=1, G_ih=G_ii>0,
 edge zeros, context-vector sums equal h, exact rank and noncollinearity.
-Hermitian uniqueness solves both real-symmetric and imaginary-skew systems;
-a real solution alone does not establish complex uniqueness. The affine
-follow-up records in results/global_ghz_decisions.jsonl.gz provide exact
+Hermitian uniqueness solves both real-symmetric and imaginary-skew systems.
+A real solution alone does not establish complex uniqueness. For Appendix
+A.2, the ten_event_audit verifier checks the leading principal minors of
+the dual matrices and reconstructs the surviving Gram matrices.
+See docs/CLAIM_MAP.md for the different inputs.
+
+In a separate screen, the stored follow-up records in
+verification_v10/results/global_ghz_decisions.jsonl.gz provide exact
 decisions, including PSD separators. Reconstruct their affine systems from
 the graph and selected contexts, then verify Z>=0, Tr(ZG0)<0 and
 Tr(ZBk)=0 for every affine direction Bk. Negative quadratic witnesses and
 forced-zero or noninjective events have separate exact acceptance rules.
-Use code/replay_global_ghz.py to perform the checks, rather than accepting
-the stored decision tag. Full input-universe screening is a separate task.
+Run python tools/check_release.py --ghz-followup to check the decisions.
+Screening all input graphs is a separate task.
 
 2. Weighted-theta and extension transcript
 -----------------------------------------
@@ -27,7 +32,7 @@ root index, parent and added edge. Every expanded node declares its full set
 of admissible blocking edges; each edge must have a child. Duplicate records
 include an exact isomorphism witness. CND and theta stopping conditions are
 recomputed from the recorded node. Theta certificates have rational data;
-code/theta.py checks the PSD congruence and bound for the actual node and
+verification_v10/code/theta.py checks the PSD congruence and bound for the actual node and
 weights. A certificate for another graph or weight vector cannot be reused.
 Replay also checks all roots against the catalog and the uncolorability of
 the unique candidate. It does not by itself prove catalog exhaustiveness.
@@ -78,7 +83,7 @@ subtract the five inherited-pair equations from the four retained-triangle
 equations. This gives 2*p_11=-1. The new local checker independently tests
 all 2^17 assignments and reconstructs this identity from survivor.g6.
 
-For the current v12 order-23/order-24 three-dimensional exclusions, the
+For the three-dimensional exclusions through order 24 in Appendix B, the
 manuscript specifies these exact relations for unit rank-one projectors:
   p_ij=Tr(P_i P_j), t_ijk=Re Tr(P_i P_j P_k),
   sum_(k in C) t_ijk=p_ij,
@@ -88,6 +93,6 @@ manuscript specifies these exact relations for unit rank-one projectors:
 The large archive containing the full rational combination lists, SAT
 clause/proof files, geometric side conditions and orbit coverage records for
 the m3>=25 searches is distributed separately because of its size and is
-available from the authors on request. This document summarizes the
-mathematical acceptance requirements; it does not embed that machine-readable
-archive. The current release did not replay the full m3>=25 computation.
+available from the corresponding author on request.
+The standalone degree-four replay in ks3_b2_degree4/ checks all 7,093
+skeletons without using the SAT files.

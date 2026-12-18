@@ -342,8 +342,8 @@
     "failures": 0
   },
   "inputs": {
-    "candidates": "/home/x/Downloads/KS_Set/verification_v10/results/global_ghz_candidates.jsonl",
-    "decisions": "/home/x/Downloads/KS_Set/verification_v10/results/global_ghz_decisions.jsonl.gz"
+    "candidates": "verification_v10/results/global_ghz_candidates.jsonl",
+    "decisions": "verification_v10/results/global_ghz_decisions.jsonl.gz"
   },
   "input_sha256": {
     "candidates": "b9c3293ca4188a608ca952fd396c317a3711449e504399fc555e0b67ec46685d",
